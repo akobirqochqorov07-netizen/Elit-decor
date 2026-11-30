@@ -28,6 +28,7 @@ import {
     getGallerySlides,
     getBolimNomi,
     getKatalogNomi,
+    getUnitLabel,
     type Bolim,
 } from '@/data/karnizlar';
 
@@ -280,6 +281,7 @@ function InfoPanel({
     balandlik,
     kenglik,
     ogirlik,
+    unitLabel,
 }: {
     nomi: string;
     kod: string;
@@ -291,9 +293,11 @@ function InfoPanel({
     balandlik: number | null;
     kenglik: number | null;
     ogirlik: number | null;
+    unitLabel: string;
 }) {
     const t = useTranslations('ProductDetail');
     const locale = useLocale();
+    const currencyName = locale === 'uz' ? "so'm" : locale === 'ru' ? 'сум' : 'UZS';
 
     const icons: { id: FeatureIconName; label: string }[] = [
         { id: 'eco', label: t('icon_eco') },
@@ -367,7 +371,7 @@ function InfoPanel({
                 <span className="font-bold" style={{ fontSize: '28px', color: '#152f40', lineHeight: 1 }}>
                     {narx ? `${narx.toLocaleString(numLocale)}` : <span className="text-lg font-medium text-gray-500">{t('price_on_request')}</span>}
                 </span>
-                {narx && <span className="text-sm text-gray-500 ml-1">{t('currency_pm')}</span>}
+                {narx && <span className="text-sm text-gray-500 ml-1">{currencyName}/{unitLabel}</span>}
             </div>
         </div>
     );
@@ -380,6 +384,7 @@ function OrderColumn({ item }: { item: ReturnType<typeof getKarnizByKod> }) {
     const locale = useLocale();
     const bolimNomi = item ? getBolimNomi(item.bolim, locale) : { kop: '', birlik: '' };
     const katalogNomi = item ? getKatalogNomi(item.katalog_slug, item.katalog_nomi, locale) : '';
+    const unitLabel = item ? getUnitLabel(item, locale) : 'p.m.';
     const { addItem, items } = useCart();
     const { openDrawer } = useDrawer();
     const [qty, setQty] = useState(1);
@@ -396,15 +401,22 @@ function OrderColumn({ item }: { item: ReturnType<typeof getKarnizByKod> }) {
             price: item.narx_pm,
             quantity: qty,
             imgSrc: item.rasm_kok,
-            unit: 'p.m.',
+            unit: unitLabel,
             sku: item.kod,
             katalog: item.katalog_slug,
-            olcham: formatOlcham(item.balandlik_mm, item.kenglik_mm),
+            olcham: formatOlcham(item.balandlik_mm, item.kenglik_mm, item),
         });
         setAdded(true);
         openDrawer();
         setTimeout(() => setAdded(false), 2000);
     };
+
+    const qtyText =
+        locale === 'ru'
+            ? `Количество (${unitLabel})`
+            : locale === 'en'
+              ? `Quantity (${unitLabel})`
+              : `Miqdor (${unitLabel})`;
 
     return (
         <div className="order-col flex flex-col gap-4" style={{ minHeight: '307px' }}>
@@ -413,7 +425,7 @@ function OrderColumn({ item }: { item: ReturnType<typeof getKarnizByKod> }) {
                 {/* Miqdor boshqaruvi */}
                 <div>
                     <label className="block text-xs font-semibold text-gray-600 mb-1.5">
-                        {t('qty_label')}
+                        {qtyText}
                     </label>
                     <div className="flex items-center border border-gray-300 rounded overflow-hidden w-40">
                         <button
@@ -661,7 +673,8 @@ function KarnizDetailPageInner({ slug, kod, bolim }: { slug: string; kod: string
     }
 
     const slides = getGallerySlides(item);
-    const olcham = formatOlcham(item.balandlik_mm, item.kenglik_mm);
+    const olcham = formatOlcham(item.balandlik_mm, item.kenglik_mm, item);
+    const unitLabel = getUnitLabel(item, locale);
 
     return (
         <div className="min-h-screen flex flex-col bg-white">
@@ -738,6 +751,7 @@ function KarnizDetailPageInner({ slug, kod, bolim }: { slug: string; kod: string
                             balandlik={item.balandlik_mm}
                             kenglik={item.kenglik_mm}
                             ogirlik={item.ogirlik_kg}
+                            unitLabel={unitLabel}
                         />
 
                         {/* 3. Buyurtma */}

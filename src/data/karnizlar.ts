@@ -1,14 +1,14 @@
 /**
  * src/data/karnizlar.ts
  *
- * Karnizlar katalogi uchun ma'lumotlar qatlami.
- * Asosiy manba: public/images/karnizlar/katalog.json
+ * Karnizlar va barcha katalog bo'limlari uchun ma'lumotlar qatlami.
+ * Asosiy manba: public/images/<bolim>/katalog.json
  *
  * Narx / ombor / o'lcham maydonlari null bo'lishi mumkin —
  * UI "Narx so'rang" / "—" ko'rsatadi, lekin buzilmaydi.
  */
 
-// ─── Tiplар ──────────────────────────────────────────────────────────────────
+// ─── Tiplar ──────────────────────────────────────────────────────────────────
 export type { Bolim, KarnizItem, KatalogInfo } from './types';
 import type { Bolim, KarnizItem, KatalogInfo } from './types';
 
@@ -38,7 +38,6 @@ interface RawJson {
 }
 
 // ─── Statik import ──────────────────────────────────────────────────────────
-// Next.js App Router da JSON statik import qilinadi (server-side safe)
 import rawData from '../../public/images/karnizlar/katalog.json';
 import { products } from './products';
 import karnizProfilMap from './karniz-profil.json';
@@ -46,18 +45,14 @@ import karnizProfilMap from './karniz-profil.json';
 const raw = rawData as RawJson;
 const profilMap = karnizProfilMap as Record<string, { w: number; h: number }>;
 
-// products.ts dan narx/o'lcham ma'lumotlarini slug bo'yicha indekslaymiz
 const productDataMap = new Map(products.map((p) => [p.slug, p]));
 
-// ─── Ko'rsatiladigan kod hisoblash ───────────────────────────────────────────
 function toDisplayKod(kod: string): string {
-    // "karniz-001" → "K-001"
     const match = kod.match(/karniz-(\d+)/);
     if (match) return `K-${match[1]}`;
     return kod.toUpperCase();
 }
 
-// ─── Ma'lumotlarni build qilish ───────────────────────────────────────────────
 const mahsulotMap = new Map<string, RawMahsulot>();
 for (const m of raw.mahsulotlar) {
     mahsulotMap.set(m.kod, m);
@@ -70,7 +65,6 @@ export const allKarnizlar: KarnizItem[] = raw.mahsulotlar.map((m) => {
     const h = prof?.h ?? pd?.heightMm ?? null;
     const w = prof?.w ?? pd?.depthMm ?? null;
     const maxDim = h !== null && w !== null ? Math.max(h, w) : null;
-    // 1 sm = 2500 so'm (eng katta o'lcham bo'yicha, 500 so'mga yaxlitlangan)
     const narx_pm = maxDim !== null ? Math.round(((maxDim / 10) * 2500) / 500) * 500 : (pd?.pricePerMeter ?? null);
 
     return {
@@ -86,13 +80,15 @@ export const allKarnizlar: KarnizItem[] = raw.mahsulotlar.map((m) => {
         ombor_pm: null,
         balandlik_mm: h,
         kenglik_mm: w,
+        chuqurlik_mm: w,
+        birlik: 'p.m.',
         ogirlik_kg: pd?.weightKgPerM ?? null,
         material: pd?.material ?? 'Gips G-16',
         uzunlik_m: pd?.pieceLengthM ?? 2.0,
     };
 });
 
-/** Barcha 5 ta katalog metadata */
+/** Barcha 6 ta karniz katalog metadata */
 export const allKataloglar: KatalogInfo[] = raw.kataloglar.map((k) => ({
     id: k.id,
     slug: k.slug,
@@ -101,24 +97,52 @@ export const allKataloglar: KatalogInfo[] = raw.kataloglar.map((k) => ({
 }));
 
 // ─── Helper funksiyalar ────────────────────────────────────────────────────────
-// Karnizlar va bortkarnizlar uchun umumiy: kod va katalog sluglari bo'limlararo takrorlanmaydi.
 
 import { allBortkarnizlar, allBortkataloglar } from './bortkarnizlar';
 import bortFileManifest from './bortkarniz-files.json';
+import { EXTRA_SECTIONS } from './extra-bolimlar';
+import extraFileManifest from './extra-files.json';
+
+export const ALL_BOLIMLAR: Bolim[] = [
+    'karnizlar',
+    'bortkarnizlar',
+    'naqshli-karnizlar',
+    'rozetkalar',
+    'burchaklar',
+    'sredniklar',
+    'frizlar',
+    'porezkalar',
+    'ramkalar',
+    'kupollar',
+];
+
+export function isValidBolim(val: string): val is Bolim {
+    return (ALL_BOLIMLAR as string[]).includes(val);
+}
 
 export function getAllItems(): KarnizItem[] {
-    return [...allKarnizlar, ...(allBortkarnizlar || [])];
+    const extraItems = Object.values(EXTRA_SECTIONS).flatMap((s) => s.items);
+    return [...allKarnizlar, ...(allBortkarnizlar || []), ...extraItems];
 }
 
 export function getAllKataloglar(): KatalogInfo[] {
-    return [...allKataloglar, ...(allBortkataloglar || [])];
+    const extraKats = Object.values(EXTRA_SECTIONS).flatMap((s) => s.kataloglar);
+    return [...allKataloglar, ...(allBortkataloglar || []), ...extraKats];
 }
 
 /** Bo'lim bo'yicha mahsulotlar va guruhlar */
 export function getBolimData(bolim: Bolim): { items: KarnizItem[]; kataloglar: KatalogInfo[] } {
-    return bolim === 'bortkarnizlar'
-        ? { items: allBortkarnizlar || [], kataloglar: allBortkataloglar || [] }
-        : { items: allKarnizlar, kataloglar: allKataloglar };
+    if (bolim === 'karnizlar') {
+        return { items: allKarnizlar, kataloglar: allKataloglar };
+    }
+    if (bolim === 'bortkarnizlar') {
+        return { items: allBortkarnizlar || [], kataloglar: allBortkataloglar || [] };
+    }
+    const extra = EXTRA_SECTIONS[bolim];
+    if (extra) {
+        return extra;
+    }
+    return { items: [], kataloglar: [] };
 }
 
 /** Bo'lim nomlari (UI uchun) */
@@ -126,20 +150,44 @@ export const BOLIM_NOMI_LOCALIZED: Record<string, Record<Bolim, { kop: string; b
     uz: {
         karnizlar: { kop: 'Karnizlar', birlik: 'Karniz' },
         bortkarnizlar: { kop: 'Bortkarnizlar', birlik: 'Bortkarniz' },
+        'naqshli-karnizlar': { kop: 'Naqshli karnizlar', birlik: 'Naqshli karniz' },
+        rozetkalar: { kop: 'Rozetkalar', birlik: 'Rozetka' },
+        burchaklar: { kop: 'Burchaklar', birlik: 'Burchak' },
+        sredniklar: { kop: 'Sredniklar', birlik: 'Srednik' },
+        frizlar: { kop: 'Frizlar', birlik: 'Friz' },
+        porezkalar: { kop: 'Porezkalar', birlik: 'Porezka' },
+        ramkalar: { kop: 'Dekorativ ramkalar', birlik: 'Dekorativ ramka' },
+        kupollar: { kop: 'Kupollar', birlik: 'Kupol' },
     },
     ru: {
         karnizlar: { kop: 'Карнизы', birlik: 'Карниз' },
         bortkarnizlar: { kop: 'Борткарнизы', birlik: 'Борткарниз' },
+        'naqshli-karnizlar': { kop: 'Карнизы с рисунком', birlik: 'Карниз с рисунком' },
+        rozetkalar: { kop: 'Розетки', birlik: 'Розетка' },
+        burchaklar: { kop: 'Углы', birlik: 'Угол' },
+        sredniklar: { kop: 'Средники', birlik: 'Средник' },
+        frizlar: { kop: 'Фризы', birlik: 'Фриз' },
+        porezkalar: { kop: 'Порезки', birlik: 'Порезка' },
+        ramkalar: { kop: 'Декоративные рамки', birlik: 'Декоративная рамка' },
+        kupollar: { kop: 'Купола', birlik: 'Купол' },
     },
     en: {
         karnizlar: { kop: 'Cornices', birlik: 'Cornice' },
         bortkarnizlar: { kop: 'Cove cornices', birlik: 'Cove cornice' },
+        'naqshli-karnizlar': { kop: 'Ornamental cornices', birlik: 'Ornamental cornice' },
+        rozetkalar: { kop: 'Ceiling roses', birlik: 'Ceiling rose' },
+        burchaklar: { kop: 'Corners', birlik: 'Corner' },
+        sredniklar: { kop: 'Centerpieces', birlik: 'Centerpiece' },
+        frizlar: { kop: 'Friezes', birlik: 'Frieze' },
+        porezkalar: { kop: 'Carved borders', birlik: 'Carved border' },
+        ramkalar: { kop: 'Decorative frames', birlik: 'Decorative frame' },
+        kupollar: { kop: 'Domes', birlik: 'Dome' },
     },
 };
 
 export function getBolimNomi(bolim: Bolim, locale: string = 'uz'): { kop: string; birlik: string } {
     const loc = BOLIM_NOMI_LOCALIZED[locale] || BOLIM_NOMI_LOCALIZED.uz;
-    return loc[bolim] || BOLIM_NOMI_LOCALIZED.uz[bolim];
+    return loc[bolim] || BOLIM_NOMI_LOCALIZED.uz[bolim] || { kop: bolim, birlik: bolim };
 }
 
 export const BOLIM_NOMI: Record<Bolim, { kop: string; birlik: string }> = BOLIM_NOMI_LOCALIZED.uz;
@@ -155,6 +203,20 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
         'bortkatalog-1-katta': 'Katta profil',
         'bortkatalog-2-orta': "O'rta profil",
         'bortkatalog-3-ixcham': 'Ixcham profil',
+        'nkatalog-1-katta': 'Katta profil',
+        'nkatalog-2-orta': "O'rta profil",
+        'nkatalog-3-ixcham': 'Ixcham profil',
+        'rkatalog-1-komplekt': 'Komplekt rozetkalar',
+        'rkatalog-2-klassik': 'Klassik rozetkalar',
+        'bkatalog-1-katta': 'Katta burchaklar',
+        'bkatalog-2-ixcham': 'Ixcham burchaklar',
+        'skatalog-1-katta': 'Katta sredniklar',
+        'skatalog-2-orta': "O'rta sredniklar",
+        'fkatalog-1-asosiy': 'Klassik frizlar',
+        'pkatalog-1-keng': 'Keng porezkalar',
+        'pkatalog-2-ixcham': 'Ixcham porezkalar',
+        'rmkatalog-1-asosiy': 'Dekorativ ramkalar',
+        'kpkatalog-1-asosiy': 'Meʼmoriy kupollar',
     },
     ru: {
         'katalog-1-katta': 'Большой профиль',
@@ -166,6 +228,20 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
         'bortkatalog-1-katta': 'Большой профиль',
         'bortkatalog-2-orta': 'Средний профиль',
         'bortkatalog-3-ixcham': 'Компактный профиль',
+        'nkatalog-1-katta': 'Большой профиль',
+        'nkatalog-2-orta': 'Средний профиль',
+        'nkatalog-3-ixcham': 'Компактный профиль',
+        'rkatalog-1-komplekt': 'Комплектные розетки',
+        'rkatalog-2-klassik': 'Классические розетки',
+        'bkatalog-1-katta': 'Крупные углы',
+        'bkatalog-2-ixcham': 'Компактные углы',
+        'skatalog-1-katta': 'Крупные средники',
+        'skatalog-2-orta': 'Средние средники',
+        'fkatalog-1-asosiy': 'Классические фризы',
+        'pkatalog-1-keng': 'Широкие порезки',
+        'pkatalog-2-ixcham': 'Компактные порезки',
+        'rmkatalog-1-asosiy': 'Декоративные рамки',
+        'kpkatalog-1-asosiy': 'Архитектурные купола',
     },
     en: {
         'katalog-1-katta': 'Large profile',
@@ -177,12 +253,47 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
         'bortkatalog-1-katta': 'Large profile',
         'bortkatalog-2-orta': 'Medium profile',
         'bortkatalog-3-ixcham': 'Compact profile',
+        'nkatalog-1-katta': 'Large profile',
+        'nkatalog-2-orta': 'Medium profile',
+        'nkatalog-3-ixcham': 'Compact profile',
+        'rkatalog-1-komplekt': 'Composite roses',
+        'rkatalog-2-klassik': 'Classic roses',
+        'bkatalog-1-katta': 'Large corners',
+        'bkatalog-2-ixcham': 'Compact corners',
+        'skatalog-1-katta': 'Large centerpieces',
+        'skatalog-2-orta': 'Medium centerpieces',
+        'fkatalog-1-asosiy': 'Classic friezes',
+        'pkatalog-1-keng': 'Wide carved borders',
+        'pkatalog-2-ixcham': 'Compact carved borders',
+        'rmkatalog-1-asosiy': 'Decorative frames',
+        'kpkatalog-1-asosiy': 'Architectural domes',
     },
 };
 
 export function getKatalogNomi(slug: string, fallback: string = '', locale: string = 'uz'): string {
     const loc = KATALOG_NOMI_LOCALIZED[locale] || KATALOG_NOMI_LOCALIZED.uz;
     return loc[slug] || fallback;
+}
+
+/** O'lchov birligini lokalizatsiya qilish */
+export function getUnitLabel(item: KarnizItem, locale: string = 'uz'): string {
+    const u = item.birlik || 'p.m.';
+    if (locale === 'ru') {
+        if (u === 'dona') return 'шт.';
+        if (u === 'juft') return 'пар.';
+        if (u === 'kompl.') return 'компл.';
+        return 'п.м.';
+    }
+    if (locale === 'en') {
+        if (u === 'dona') return 'pc.';
+        if (u === 'juft') return 'pair';
+        if (u === 'kompl.') return 'set';
+        return 'l.m.';
+    }
+    if (u === 'dona') return 'dona';
+    if (u === 'juft') return 'juft';
+    if (u === 'kompl.') return 'kompl.';
+    return 'p.m.';
 }
 
 /** Mahsulot sahifasi manzili */
@@ -192,28 +303,37 @@ export function getItemHref(item: KarnizItem): string {
 
 /** Galereya: 1-rasm: 3D render (ko'k/blur fon), 2-rasm: Iliq bej studiya foni */
 export function getGallerySlides(item: KarnizItem): { thumb: string; full: string }[] {
-    if (item.bolim === 'bortkarnizlar') {
+    if (item.bolim === 'karnizlar') {
         return [
-            { thumb: item.rasm_kok, full: `/images/bortkarnizlar/_cutout/${item.kod}.webp` },
-            { thumb: item.rasm_oq, full: `/images/bortkarnizlar/_cutout/${item.kod}.webp` },
+            { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3` },
+            {
+                thumb: item.rasm_oq,
+                full:
+                    item.kod === 'karniz-001'
+                        ? '/images/karnizlar/_bej/karniz-001.webp?v=2k3'
+                        : `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3`,
+            },
         ];
     }
     return [
-        { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3` },
-        {
-            thumb: item.rasm_oq,
-            full: item.kod === 'karniz-001'
-                ? '/images/karnizlar/_bej/karniz-001.webp?v=2k3'
-                : `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3`,
-        },
+        { thumb: item.rasm_kok, full: `/images/${item.bolim}/_cutout/${item.kod}.webp` },
+        { thumb: item.rasm_oq, full: `/images/${item.bolim}/_cutout/${item.kod}.webp` },
     ];
 }
 
 /** Profil chizmasi rasmi */
 export function getProfilSrc(kod: string): string {
-    return kod.startsWith('bortkarniz-')
-        ? `/images/bortkarnizlar/_profil/${kod}.webp`
-        : `/images/karnizlar/_profil/${kod}.webp?v=2k3`;
+    if (kod.startsWith('bortkarniz-')) return `/images/bortkarnizlar/_profil/${kod}.webp`;
+    if (kod.startsWith('karniz-')) return `/images/karnizlar/_profil/${kod}.webp?v=2k3`;
+    if (kod.startsWith('nkarniz-')) return `/images/naqshli-karnizlar/_profil/${kod}.webp`;
+    if (kod.startsWith('rozetka-')) return `/images/rozetkalar/_profil/${kod}.webp`;
+    if (kod.startsWith('burchak-')) return `/images/burchaklar/_profil/${kod}.webp`;
+    if (kod.startsWith('srednik-')) return `/images/sredniklar/_profil/${kod}.webp`;
+    if (kod.startsWith('friz-')) return `/images/frizlar/_profil/${kod}.webp`;
+    if (kod.startsWith('porezka-')) return `/images/porezkalar/_profil/${kod}.webp`;
+    if (kod.startsWith('ramka-')) return `/images/ramkalar/_profil/${kod}.webp`;
+    if (kod.startsWith('kupol-')) return `/images/kupollar/_profil/${kod}.webp`;
+    return `/images/karnizlar/_profil/${kod}.webp`;
 }
 
 /** Slug bo'yicha katalog topish */
@@ -236,7 +356,7 @@ export function getKarnizByKod(kod: string): KarnizItem | undefined {
     return getAllItems().find((k) => k.kod === kod);
 }
 
-/** Katalogdagi eng arzon narx (plitkalar uchun "dan NNN so'm") */
+/** Katalogdagi eng arzon narx */
 export function getMinNarx(slug: string): number | null {
     const items = getKarnizlarByKatalog(slug);
     const prices = items.map((k) => k.narx_pm).filter((p): p is number => p !== null);
@@ -244,13 +364,14 @@ export function getMinNarx(slug: string): number | null {
     return Math.min(...prices);
 }
 
-/** Mahsulot ichida oldingi/keyingi karniz (ketma-ket va aylanma tartibda) */
+/** Mahsulot ichida oldingi/keyingi mahsulot */
 export function getPrevNextInKatalog(
     katalogSlug: string,
     currentKod: string
 ): { prev: KarnizItem | null; next: KarnizItem | null } {
     const currentItem = getKarnizByKod(currentKod);
-    const bolim: Bolim = currentItem?.bolim ?? (currentKod.startsWith('bortkarniz-') ? 'bortkarnizlar' : 'karnizlar');
+    const bolim: Bolim =
+        currentItem?.bolim ?? (currentKod.startsWith('bortkarniz-') ? 'bortkarnizlar' : 'karnizlar');
     const items = getBolimData(bolim).items;
     if (items.length === 0) return { prev: null, next: null };
 
@@ -273,7 +394,19 @@ export function formatNarx(narx: number | null): string {
 }
 
 /** O'lchamni formatlash */
-export function formatOlcham(balandlik: number | null, kenglik: number | null): string {
+export function formatOlcham(
+    balandlik: number | null,
+    kenglik: number | null,
+    item?: KarnizItem
+): string {
+    if (item) {
+        if (item.diametr_mm && item.chuqurlik_mm) {
+            return `Ø${item.diametr_mm}×${item.chuqurlik_mm} mm`;
+        }
+        if (item.eni_mm && item.balandlik_mm && item.chuqurlik_mm) {
+            return `${item.eni_mm}×${item.balandlik_mm}×${item.chuqurlik_mm} mm`;
+        }
+    }
     if (balandlik === null || kenglik === null) return '—';
     return `${balandlik}×${kenglik} mm`;
 }
@@ -281,31 +414,35 @@ export function formatOlcham(balandlik: number | null, kenglik: number | null): 
 function dkCode(kod: string): string | null {
     const bort = kod.match(/^bortkarniz-(\d+)/);
     if (bort) return `BK-${bort[1]}`;
-    const match = kod.match(/karniz-(\d+)/);
+    const match = kod.match(/^karniz-(\d+)/);
     return match ? `DK-${match[1]}` : null;
 }
 
 // ─── 3D va yuklab olish fayllari ─────────────────────────────────────────────
-// Qaysi mahsulotda qaysi fayl borligi src/data/karniz-files.json va bortkarniz-files.json da.
-// Fayl joyi: public/products/<kod>/model.glb  va  public/products/<kod>/downloads/DK-XXX.<ext> (BK-XXX)
 import fileManifest from './karniz-files.json';
 
 interface KarnizFiles {
     model: boolean;
     formats: string[];
-    /** Ixtiyoriy: 3D ko'rinishdagi boshlang'ich kamera burchagi */
     orbit?: string;
+    modelUrl?: string;
+    externalUrls?: Record<string, string>;
 }
-const files = {
+const files: Record<string, KarnizFiles> = {
     ...(fileManifest as Record<string, KarnizFiles>),
     ...(bortFileManifest as Record<string, KarnizFiles>),
+    ...(extraFileManifest as Record<string, KarnizFiles>),
 };
 
 /** 3D/CAD fayl URL — fayl bo'lmasa null (UI tugmani ko'rsatmaydi) */
 export function getDownloadUrl(kod: string, ext: string): string | null {
+    const entry = files[kod];
+    if (!entry || !entry.formats.includes(ext)) return null;
+    if (entry.externalUrls && entry.externalUrls[ext]) {
+        return entry.externalUrls[ext];
+    }
     const dk = dkCode(kod);
     if (!dk) return null;
-    if (!files[kod]?.formats.includes(ext)) return null;
     return `/products/${kod}/downloads/${dk}.${ext}`;
 }
 
@@ -314,6 +451,8 @@ export function getModel3dOrbit(kod: string): string | undefined {
 }
 
 export function getModel3dUrl(kod: string): string | null {
-    if (!files[kod]?.model) return null;
+    const entry = files[kod];
+    if (!entry?.model) return null;
+    if (entry.modelUrl) return entry.modelUrl;
     return `/products/${kod}/model.glb?v=2k3`;
 }

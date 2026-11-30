@@ -2,12 +2,24 @@
 
 import { Link } from '@/navigation';
 import Image from 'next/image';
-import { useTranslations } from 'next-intl';
-import { allKarnizlar } from '@/data/karnizlar';
+import { useTranslations, useLocale } from 'next-intl';
+import { allKarnizlar, getBolimNomi } from '@/data/karnizlar';
 import { allBortkarnizlar } from '@/data/bortkarnizlar';
+import {
+    allNaqshliKarnizlar,
+    allRozetkalar,
+    allBurchaklar,
+    allSredniklar,
+    allFrizlar,
+    allPorezkalar,
+    allRamkalar,
+    allKupollar,
+} from '@/data/extra-bolimlar';
 
 export default function CategoryTiles() {
     const t = useTranslations('CatalogHub');
+    const locale = useLocale();
+
     const categories = [
         {
             id: 'karnizlar',
@@ -26,49 +38,73 @@ export default function CategoryTiles() {
             img: '/images/bortkarnizlar/bortkarniz-001-kok.jpg',
         },
         {
-            id: 'moldinglar',
-            title: t('moldinglar_title'),
-            count: null,
-            badge: t('coming_soon_badge'),
-            href: '/katalog/moldinglar/',
-            img: '/images/categories/moldinglar.jpg',
+            id: 'naqshli-karnizlar',
+            title: getBolimNomi('naqshli-karnizlar', locale).kop,
+            count: allNaqshliKarnizlar?.length ?? 22,
+            badge: null,
+            href: '/katalog/naqshli-karnizlar/',
+            img: '/images/naqshli-karnizlar/nkarniz-001-kok.jpg',
         },
         {
             id: 'rozetkalar',
             title: t('rozetkalar_title'),
-            count: null,
-            badge: t('coming_soon_badge'),
+            count: allRozetkalar?.length ?? 18,
+            badge: null,
             href: '/katalog/rozetkalar/',
-            img: '/images/categories/rozetkalar.jpg',
-        },
-        {
-            id: 'frizlar',
-            title: t('frizlar_title'),
-            count: null,
-            badge: t('coming_soon_badge'),
-            href: '/katalog/frizlar/',
-            img: '/images/categories/frizlar.jpg',
+            img: '/images/rozetkalar/rozetka-001-kok.jpg',
         },
         {
             id: 'burchaklar',
             title: t('burchaklar_title'),
-            count: null,
-            badge: t('coming_soon_badge'),
+            count: allBurchaklar?.length ?? 20,
+            badge: null,
             href: '/katalog/burchaklar/',
-            img: '/images/categories/burchaklar.jpg',
+            img: '/images/burchaklar/burchak-002-kok.jpg',
+        },
+        {
+            id: 'sredniklar',
+            title: getBolimNomi('sredniklar', locale).kop,
+            count: allSredniklar?.length ?? 10,
+            badge: null,
+            href: '/katalog/sredniklar/',
+            img: '/images/sredniklar/srednik-001-kok.jpg',
+        },
+        {
+            id: 'frizlar',
+            title: t('frizlar_title'),
+            count: allFrizlar?.length ?? 5,
+            badge: null,
+            href: '/katalog/frizlar/',
+            img: '/images/frizlar/friz-002-kok.jpg',
         },
         {
             id: 'porezkalar',
             title: t('porezkalar_title'),
-            count: null,
-            badge: t('coming_soon_badge'),
+            count: allPorezkalar?.length ?? 22,
+            badge: null,
             href: '/katalog/porezkalar/',
-            img: '/images/categories/porezkalar.jpg',
+            img: '/images/porezkalar/porezka-012-kok.jpg',
+        },
+        {
+            id: 'ramkalar',
+            title: getBolimNomi('ramkalar', locale).kop,
+            count: allRamkalar?.length ?? 1,
+            badge: null,
+            href: '/katalog/ramkalar/',
+            img: '/images/ramkalar/ramka-001-kok.jpg',
+        },
+        {
+            id: 'kupollar',
+            title: getBolimNomi('kupollar', locale).kop,
+            count: allKupollar?.length ?? 2,
+            badge: null,
+            href: '/katalog/kupollar/',
+            img: '/images/kupollar/kupol-001-kok.jpg',
         },
     ];
 
     return (
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {categories.map((c) => (
                 <Link
                     key={c.id}

@@ -1,0 +1,1002 @@
+{
+  "nkarniz-001": {
+    "h": 240,
+    "w": 270,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-002": {
+    "h": 240,
+    "w": 266,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-003": {
+    "h": 351,
+    "w": 200,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-004": {
+    "h": 370,
+    "w": 303,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-005": {
+    "h": 298,
+    "w": 298,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-006": {
+    "h": 269,
+    "w": 300,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-007": {
+    "h": 240,
+    "w": 276,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-008": {
+    "h": 294,
+    "w": 298,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-009": {
+    "h": 195,
+    "w": 308,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-010": {
+    "h": 220,
+    "w": 324,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-011": {
+    "h": 205,
+    "w": 313,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-012": {
+    "h": 154,
+    "w": 150,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-013": {
+    "h": 177,
+    "w": 188,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.006
+  },
+  "nkarniz-014": {
+    "h": 177,
+    "w": 188,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 13.94
+  },
+  "nkarniz-015": {
+    "h": 157,
+    "w": 121,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 11.273
+  },
+  "nkarniz-016": {
+    "h": 155,
+    "w": 120,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-017": {
+    "h": 130,
+    "w": 145,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 8.848
+  },
+  "nkarniz-018": {
+    "h": 122,
+    "w": 116,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 7.398
+  },
+  "nkarniz-019": {
+    "h": 122,
+    "w": 116,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 8.52
+  },
+  "nkarniz-020": {
+    "h": 30,
+    "w": 34,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.94
+  },
+  "nkarniz-021": {
+    "h": 72,
+    "w": 33,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 2.516
+  },
+  "nkarniz-022": {
+    "h": 51,
+    "w": 15,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.94
+  },
+  "rozetka-001": {
+    "h": null,
+    "w": 74,
+    "eni": null,
+    "diam": 405,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 5.68
+  },
+  "rozetka-002": {
+    "h": null,
+    "w": 66,
+    "eni": null,
+    "diam": 420,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 6.48
+  },
+  "rozetka-003": {
+    "h": null,
+    "w": 50,
+    "eni": null,
+    "diam": 493,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 5.863
+  },
+  "rozetka-004": {
+    "h": 450,
+    "w": 32,
+    "eni": 563,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 4.62
+  },
+  "rozetka-005": {
+    "h": null,
+    "w": 67,
+    "eni": null,
+    "diam": 655,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 16.12
+  },
+  "rozetka-006": {
+    "h": null,
+    "w": 44,
+    "eni": null,
+    "diam": 600,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 11.011
+  },
+  "rozetka-007": {
+    "h": null,
+    "w": 42,
+    "eni": null,
+    "diam": 766,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 12.64
+  },
+  "rozetka-008": {
+    "h": null,
+    "w": 87,
+    "eni": null,
+    "diam": 680,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 15.9
+  },
+  "rozetka-009": {
+    "h": null,
+    "w": 50,
+    "eni": null,
+    "diam": 967,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-010": {
+    "h": 870,
+    "w": 32,
+    "eni": 1329,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-011": {
+    "h": null,
+    "w": 49,
+    "eni": null,
+    "diam": 1190,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-012": {
+    "h": 1403,
+    "w": 63,
+    "eni": 1909,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-013": {
+    "h": 1439,
+    "w": 84,
+    "eni": 2211,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-014": {
+    "h": 1632,
+    "w": 73,
+    "eni": 2209,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": 0.012
+  },
+  "rozetka-015": {
+    "h": 1554,
+    "w": 94,
+    "eni": 2387,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-016": {
+    "h": 1989,
+    "w": 132,
+    "eni": 3011,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-017": {
+    "h": null,
+    "w": 66,
+    "eni": null,
+    "diam": 1238,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "rozetka-018": {
+    "h": null,
+    "w": 38,
+    "eni": null,
+    "diam": 1322,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "burchak-001": {
+    "h": 214,
+    "w": 15,
+    "eni": 220,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.26
+  },
+  "burchak-002": {
+    "h": 245,
+    "w": 39,
+    "eni": 249,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.54
+  },
+  "burchak-003": {
+    "h": 255,
+    "w": 43,
+    "eni": 255,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.78
+  },
+  "burchak-004": {
+    "h": 268,
+    "w": 21,
+    "eni": 268,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.4
+  },
+  "burchak-005": {
+    "h": 150,
+    "w": 20,
+    "eni": 200,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "juft",
+    "material": "Gips G-16",
+    "weightKg": 0.343
+  },
+  "burchak-006": {
+    "h": 181,
+    "w": 16,
+    "eni": 181,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.16
+  },
+  "burchak-007": {
+    "h": 243,
+    "w": 27,
+    "eni": 237,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "juft",
+    "material": "Gips G-16",
+    "weightKg": 0.94
+  },
+  "burchak-008": {
+    "h": 239,
+    "w": 36,
+    "eni": 255,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "juft",
+    "material": "Gips G-16",
+    "weightKg": 1.08
+  },
+  "burchak-009": {
+    "h": 416,
+    "w": 36,
+    "eni": 228,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "juft",
+    "material": "Gips G-16",
+    "weightKg": 1.96
+  },
+  "burchak-010": {
+    "h": 362,
+    "w": 23,
+    "eni": 362,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.92
+  },
+  "burchak-011": {
+    "h": 555,
+    "w": 51,
+    "eni": 385,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 3.2
+  },
+  "burchak-012": {
+    "h": 555,
+    "w": 51,
+    "eni": 385,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 3.12
+  },
+  "burchak-013": {
+    "h": 604,
+    "w": 30,
+    "eni": 601,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "burchak-014": {
+    "h": 620,
+    "w": 40,
+    "eni": 620,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 8.46
+  },
+  "burchak-015": {
+    "h": 572,
+    "w": 32,
+    "eni": 558,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 4.12
+  },
+  "burchak-016": {
+    "h": 950,
+    "w": 44,
+    "eni": 950,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 19.2
+  },
+  "burchak-017": {
+    "h": 794,
+    "w": 24,
+    "eni": 801,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "burchak-018": {
+    "h": 1113,
+    "w": 47,
+    "eni": 1113,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "burchak-019": {
+    "h": 1265,
+    "w": 39,
+    "eni": 1269,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "burchak-020": {
+    "h": 928,
+    "w": 61,
+    "eni": 962,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "srednik-001": {
+    "h": 192,
+    "w": 23,
+    "eni": 386,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.84
+  },
+  "srednik-002": {
+    "h": 188,
+    "w": 28,
+    "eni": 467,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.76
+  },
+  "srednik-003": {
+    "h": 610,
+    "w": 31,
+    "eni": 302,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 1.34
+  },
+  "srednik-004": {
+    "h": 538,
+    "w": 39,
+    "eni": 403,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 4.1
+  },
+  "srednik-005": {
+    "h": 403,
+    "w": 47,
+    "eni": 1117,
+    "diam": null,
+    "minOrder": 8,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "srednik-006": {
+    "h": 354,
+    "w": 19,
+    "eni": 246,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.16
+  },
+  "srednik-007": {
+    "h": 499,
+    "w": 18,
+    "eni": 249,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.24
+  },
+  "srednik-008": {
+    "h": 401,
+    "w": 35,
+    "eni": 415,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.3
+  },
+  "srednik-009": {
+    "h": 484,
+    "w": 20,
+    "eni": 455,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.46
+  },
+  "srednik-010": {
+    "h": 498,
+    "w": 26,
+    "eni": 626,
+    "diam": null,
+    "minOrder": 4,
+    "unit": "dona",
+    "material": "Gips G-16",
+    "weightKg": 0.52
+  },
+  "friz-001": {
+    "h": 53,
+    "w": 14,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.31
+  },
+  "friz-002": {
+    "h": 135,
+    "w": 19,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 2.619
+  },
+  "friz-003": {
+    "h": 84,
+    "w": 24,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.724
+  },
+  "friz-004": {
+    "h": 86,
+    "w": 25,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.751
+  },
+  "friz-005": {
+    "h": 103,
+    "w": 70,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 4.3
+  },
+  "ramka-001": {
+    "h": null,
+    "w": null,
+    "eni": null,
+    "diam": null,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "kupol-001": {
+    "h": null,
+    "w": 447,
+    "eni": null,
+    "diam": 2856,
+    "minOrder": 1,
+    "unit": "kompl.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "kupol-002": {
+    "h": null,
+    "w": 353,
+    "eni": null,
+    "diam": 955,
+    "minOrder": 1,
+    "unit": "dona",
+    "material": "SFG (Steklofibrogips)",
+    "weightKg": 43.3
+  },
+  "porezka-001": {
+    "h": 14,
+    "w": 11,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.114
+  },
+  "porezka-002": {
+    "h": 14,
+    "w": 16,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.205
+  },
+  "porezka-003": {
+    "h": 21,
+    "w": 16,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.253
+  },
+  "porezka-004": {
+    "h": 39,
+    "w": 13,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.557
+  },
+  "porezka-005": {
+    "h": 21,
+    "w": 13,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.273
+  },
+  "porezka-006": {
+    "h": 24,
+    "w": 10,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.144
+  },
+  "porezka-007": {
+    "h": 25,
+    "w": 13,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.306
+  },
+  "porezka-008": {
+    "h": 26,
+    "w": 16,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.37
+  },
+  "porezka-009": {
+    "h": 25,
+    "w": 11,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.255
+  },
+  "porezka-010": {
+    "h": 26,
+    "w": 13,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.372
+  },
+  "porezka-011": {
+    "h": 32,
+    "w": 14,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.464
+  },
+  "porezka-012": {
+    "h": 36,
+    "w": 17,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.475
+  },
+  "porezka-013": {
+    "h": 40,
+    "w": 32,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.68
+  },
+  "porezka-014": {
+    "h": 50,
+    "w": 29,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.978
+  },
+  "porezka-015": {
+    "h": 40,
+    "w": 35,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 1.4
+  },
+  "porezka-016": {
+    "h": 48,
+    "w": 27,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 1.4
+  },
+  "porezka-017": {
+    "h": 53,
+    "w": 20,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.769
+  },
+  "porezka-018": {
+    "h": 30,
+    "w": 20,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.899
+  },
+  "porezka-019": {
+    "h": 49,
+    "w": 24,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.62
+  },
+  "porezka-020": {
+    "h": 37,
+    "w": 27,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 1
+  },
+  "porezka-021": {
+    "h": 36,
+    "w": 18,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.711
+  },
+  "porezka-022": {
+    "h": 51,
+    "w": 13,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": 0.72
+  }
+}

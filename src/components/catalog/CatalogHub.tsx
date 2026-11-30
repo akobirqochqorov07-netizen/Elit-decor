@@ -13,7 +13,7 @@ export default function CatalogHub() {
         <div className="min-h-screen flex flex-col bg-white">
             <Header />
             <main className="flex-1">
-                <div className="mx-auto px-4 sm:px-6 py-6 sm:py-8" style={{ maxWidth: '1200px' }}>
+                <div className="mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8" style={{ maxWidth: '1440px' }}>
                     <nav className="flex items-center text-sm mb-6" style={{ color: '#4b5563' }}>
                         <Link href="/" className="hover:text-black transition-colors">
                             {t('breadcrumb_home')}

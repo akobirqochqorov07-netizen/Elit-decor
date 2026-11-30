@@ -9,7 +9,14 @@ import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
 import { useCart } from '@/context/CartContext';
 import { useDrawer } from '@/context/DrawerContext';
-import { KarnizItem, formatOlcham, getItemHref, getBolimNomi, getKatalogNomi } from '@/data/karnizlar';
+import {
+    KarnizItem,
+    formatOlcham,
+    getItemHref,
+    getBolimNomi,
+    getKatalogNomi,
+    getUnitLabel,
+} from '@/data/karnizlar';
 
 interface KarnizCardProps {
     item: KarnizItem;
@@ -20,6 +27,8 @@ export default function KarnizCard({ item }: KarnizCardProps) {
     const locale = useLocale();
     const bolimNomi = getBolimNomi(item.bolim, locale);
     const katalogNomi = getKatalogNomi(item.katalog_slug, item.katalog_nomi, locale);
+    const unitLabel = getUnitLabel(item, locale);
+    const currencyName = locale === 'uz' ? "so'm" : locale === 'ru' ? 'сум' : 'UZS';
 
     const { addItem, items } = useCart();
     const { openDrawer } = useDrawer();
@@ -27,6 +36,7 @@ export default function KarnizCard({ item }: KarnizCardProps) {
 
     const href = getItemHref(item);
     const inCart = items.some((i) => i.sku === item.kod);
+    const olchamText = formatOlcham(item.balandlik_mm, item.kenglik_mm, item);
 
     const handleAddToCart = (e: React.MouseEvent) => {
         e.preventDefault();
@@ -37,10 +47,10 @@ export default function KarnizCard({ item }: KarnizCardProps) {
             price: item.narx_pm,
             quantity: 1,
             imgSrc: item.rasm_kok,
-            unit: 'p.m.',
+            unit: unitLabel,
             sku: item.kod,
             katalog: item.katalog_slug,
-            olcham: formatOlcham(item.balandlik_mm, item.kenglik_mm),
+            olcham: olchamText,
         });
         setToast(true);
         openDrawer();
@@ -49,10 +59,10 @@ export default function KarnizCard({ item }: KarnizCardProps) {
 
     const numLocale = locale === 'uz' ? 'uz-UZ' : locale === 'ru' ? 'ru-RU' : 'en-US';
     const narxText = item.narx_pm
-        ? `${item.narx_pm.toLocaleString(numLocale)} ${t('currency_pm')}`
+        ? `${item.narx_pm.toLocaleString(numLocale)} ${currencyName} / ${unitLabel}`
         : t('price_on_request');
 
-    const olchamText = formatOlcham(item.balandlik_mm, item.kenglik_mm);
+    const hasLength = item.bolim === 'karnizlar' || item.bolim === 'bortkarnizlar' || item.uzunlik_m !== null;
 
     return (
         <div className="group relative flex flex-col h-full">
@@ -154,7 +164,7 @@ export default function KarnizCard({ item }: KarnizCardProps) {
                             width: '100%',
                         }}
                     >
-                        {/* Left: E badge & piece length */}
+                        {/* Left: E badge & piece length or unit */}
                         <div className="flex items-center gap-2.5">
                             <div
                                 className="flex items-center justify-center rounded font-bold text-xs"
@@ -170,9 +180,15 @@ export default function KarnizCard({ item }: KarnizCardProps) {
                             >
                                 E
                             </div>
-                            <span className="text-gray-200 text-xs sm:text-sm font-medium tracking-tight" title={t('standard_length')}>
-                                L = {item.uzunlik_m ?? 2.0} m
-                            </span>
+                            {hasLength ? (
+                                <span className="text-gray-200 text-xs sm:text-sm font-medium tracking-tight" title={t('standard_length')}>
+                                    L = {item.uzunlik_m ?? 2.0} m
+                                </span>
+                            ) : (
+                                <span className="text-gray-200 text-xs sm:text-sm font-medium tracking-tight">
+                                    {item.material}
+                                </span>
+                            )}
                         </div>
 
                         {/* Right: profile dimensions */}

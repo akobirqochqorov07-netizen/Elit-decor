@@ -64,12 +64,14 @@ export default function KarnizCatalogListing({ initialGroup = 'all', bolim = 'ka
             list = list.filter((item) => {
                 const kod = item.kod.toLowerCase().replace(/[-_\s]/g, '');
                 const displayKod = item.korsatiladigan_kod.toLowerCase().replace(/[-_\s]/g, '');
+                const aslKod = (item.asl_kod || '').toLowerCase().replace(/[-_\s]/g, '');
                 const numOnly = item.kod.replace(/\D/g, '');
                 const catName = item.katalog_nomi.toLowerCase();
-                const dims = `${item.balandlik_mm || ''}x${item.kenglik_mm || ''}`.toLowerCase();
+                const dims = `${item.balandlik_mm || ''}x${item.kenglik_mm || ''}x${item.chuqurlik_mm || ''}x${item.diametr_mm || ''}`.toLowerCase();
                 return (
                     kod.includes(q) ||
                     displayKod.includes(q) ||
+                    aslKod.includes(q) ||
                     numOnly.includes(q) ||
                     catName.includes(q) ||
                     dims.includes(q)
@@ -119,7 +121,7 @@ export default function KarnizCatalogListing({ initialGroup = 'all', bolim = 'ka
 
     const headingText = activeCategory
         ? t('category_title', { cat: activeCategoryName, name: bolimNomi.kop })
-        : t('interior_title', { name: bolimNomi.kop });
+        : bolimNomi.kop;
 
     return (
         <div className="min-h-screen flex flex-col bg-white">

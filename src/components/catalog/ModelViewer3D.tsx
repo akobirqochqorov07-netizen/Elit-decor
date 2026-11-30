@@ -19,6 +19,7 @@ const DEFAULT_ORBIT = '-25deg 96deg auto';
 
 export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_ORBIT }: ModelViewer3DProps) {
   const t = useTranslations('ProductPage');
+  const isEmbed = src.includes('sketchfab.com');
   const [loaded, setLoaded] = useState(false);
   const [error, setError] = useState(false);
   const scriptInjected = useRef(false);
@@ -104,6 +105,24 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
     if (document.fullscreenElement) document.exitFullscreen?.();
     else el.requestFullscreen?.().catch(() => {});
   };
+
+  if (isEmbed) {
+    return (
+      <div
+        ref={wrapRef}
+        className="relative w-full h-full"
+        style={{ background: 'radial-gradient(circle at 50% 42%, #2c343f 0%, #151a21 58%, #080a0d 100%)' }}
+      >
+        <iframe
+          src={src}
+          title={`${productName} 3D`}
+          className="w-full h-full border-0"
+          allow="autoplay; fullscreen; xr-spatial-tracking"
+          allowFullScreen
+        />
+      </div>
+    );
+  }
 
   if (error) {
     return (

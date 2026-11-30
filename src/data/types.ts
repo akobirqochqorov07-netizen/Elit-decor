@@ -3,12 +3,23 @@
  * Umumiy katalog tiplari
  */
 
-export type Bolim = 'karnizlar' | 'bortkarnizlar';
+export type Bolim =
+    | 'karnizlar'
+    | 'bortkarnizlar'
+    | 'naqshli-karnizlar'
+    | 'rozetkalar'
+    | 'burchaklar'
+    | 'sredniklar'
+    | 'frizlar'
+    | 'porezkalar'
+    | 'ramkalar'
+    | 'kupollar';
 
 export interface KarnizItem {
     bolim: Bolim;
     kod: string;
     korsatiladigan_kod: string;
+    asl_kod?: string;
     katalog_slug: string;
     katalog_nomi: string;
     rasm_kok: string;
@@ -18,6 +29,10 @@ export interface KarnizItem {
     ombor_pm: number | null;
     balandlik_mm: number | null;
     kenglik_mm: number | null;
+    eni_mm?: number | null;
+    chuqurlik_mm?: number | null;
+    diametr_mm?: number | null;
+    birlik?: string;
     ogirlik_kg: number | null;
     material: string;
     uzunlik_m: number | null;

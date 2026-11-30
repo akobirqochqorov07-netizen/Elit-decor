@@ -1,0 +1,1692 @@
+{
+  "nkarniz-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b3b/oz0r0nj8ycrp3wgb0rfr87a22z1k2fog/www.dikart.ru_Dk_253_240Hx270mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/888/pb8qxm3itw3ujx6eecooxgg0qxei7bcd/www.dikart.ru_Dk_253_240Hx270mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/274/sf1npkjqj91oil5qvkymrv0cv0l1cwd4/www.dikart.ru_Dk_253_240Hx270mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/275/jztzf1jhge66ii7nykvddn1uolkvvdv5/www.dikart.ru_Dk_253_240Hx270mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/6f6/ifn4fntkwtobzq5nqk9y8qf2w9bb10w7/www.dikart.ru_Dk_253_240Hx270mm_FBX.rar"
+    }
+  },
+  "nkarniz-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/bf8/4qqcc6r7oxqsnhyrptjvcwgqomu9j1kk/www.dikart.ru_Dk_255_240Hx266mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/bf0/47cil7vneo9ylqmlh540ypus3n2kk6s4/www.dikart.ru_Dk_255_240Hx266mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/85c/puldvsphvd3k8am7kmx1urkagrx8zeys/www.dikart.ru_Dk_255_240Hx266mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/497/xc932d4t5u9jg1xxuznnnrs05gdqmixl/www.dikart.ru_Dk_255_240Hx266mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/d52/q1co6ziaqzt22l3tdtwvv2nu6se1cgyt/www.dikart.ru_Dk_255_240Hx266mm_FBX.rar"
+    }
+  },
+  "nkarniz-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/f32/tfc3pasdp7fek5vyzf7t8j5g9xv5eflp/www.dikart.ru_Dk_101_351Hx200mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/3b5/dy7mmqh8cnlqwhz98zwwsnb6nyay08hi/www.dikart.ru_Dk_101_351Hx200mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/9f8/oqsy9dzm47qd5f42wy7vm91ywzduaphc/www.dikart.ru_Dk_101_351Hx200mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/146/dl23poc6ru9og0ztdll2n6ldvgn2e95p/www.dikart.ru_Dk_101_351Hx200mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/2b1/ifg1yyfnbm21yoem68f0k2qaad0adnok/www.dikart.ru_Dk_101_351Hx200mm_FBX.rar"
+    }
+  },
+  "nkarniz-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/aeb/06o8wl3v7pk347xzc06wylb90m7t9m7d/www.dikart.ru_Dk_1_370Hx303mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f63/25pnz4mj0hm05i2k72uc7iwmmqyyntg3/www.dikart.ru_Dk_1_370Hx303mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/b1f/poq1isv3j6oprfi1us1582yue6s8wb0t/www.dikart.ru_Dk_1_370Hx303mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/6a2/3dnyjlmotarq2qzleaellyywduuzwjld/www.dikart.ru_Dk_1_370Hx303mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/2a9/3r3o68si0j472a1lk5sq5hd95gtn3z9y/www.dikart.ru_Dk_1_370Hx303mm_FBX.rar"
+    }
+  },
+  "nkarniz-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/51c/xw0pfvr6rl1raz69or76ybga2qxru2ud/www.dikart.ru_Dk_205_294Hx298mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/349/ayapwmxofjohh2wc1j4pdqxy1qxnx9hn/www.dikart.ru_Dk_205_294Hx298mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/0c2/9vh7fwejnqops524rnskd1wn85k1237v/www.dikart.ru_Dk_205_294Hx298mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/66a/q67f15ogq93r5krg9xvzmau4x58zvfby/www.dikart.ru_Dk_205_294Hx298mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/8e7/gg1pfrmydor3cjh38irzgktw6t5nra7e/www.dikart.ru_Dk_205_294Hx298mm_FBX.rar"
+    }
+  },
+  "nkarniz-006": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/660/ybs3a7cwj29l51k5xu2clsllp7jrmbzf/www.dikart.ru_Dk_200_268Hx297mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/7fb/sd6mzxj5juzmtembyjsqt861kwghqsz9/www.dikart.ru_Dk_200_268Hx297mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/756/yyrogarax87wycnxguusum2nn1850qex/www.dikart.ru_Dk_200_268Hx297mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/67d/2w1kfnri2215cny7s62apeywxereajhr/www.dikart.ru_Dk_200_268Hx297mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/2e3/0vrnx48m7usuizhxfsaq7yqutwth84ea/www.dikart.ru_Dk_200_268Hx297mm_FBX.rar"
+    }
+  },
+  "nkarniz-007": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/eba/4ypymrspxfudhvcubdxf550o2gb0aw2o/www.dikart.ru_Dk_121_240Hx276mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/86c/88lo1zlduok32u73eycrhky81oev2mxc/www.dikart.ru_Dk_121_240Hx276mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/912/2lbz3isu7wmojvbjn4g6o3p4ay3u0nn9/www.dikart.ru_Dk_121_240Hx276mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/829/ysh3alvg2kfb2r3zea57wqjvk5d8wwd8/www.dikart.ru_Dk_121_240Hx276mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/283/nc1udqovsmrazd9nms3cq61bsrmyzo13/www.dikart.ru_Dk_121_240Hx276mm_FBX.rar"
+    }
+  },
+  "nkarniz-008": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/bb5/adnlom042gp9y1ar6mmq2w66db6kfp38/www.dikart.ru_Dk_109_294Hx298mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/c40/6dcm13l6o9crsx1w1is2syu2x9334t0a/www.dikart.ru_Dk_109_294Hx298mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/c55/bvvz6n4mlkkt5ejco1nts2k4k1i29azc/www.dikart.ru_Dk_109_294Hx298mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/36d/n8roaxh3mzp48fguys9f775tl57z3qtn/www.dikart.ru_Dk_109_294Hx298mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/ab2/jc5hg42crk8eq4a39gmxce1g6o86npno/www.dikart.ru_Dk_109_294Hx298mm_FBX.rar"
+    }
+  },
+  "nkarniz-009": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/4f0/qsyk52moy1q499b81hmsk1u81srw75cd/www.dikart.ru_Dk_202_195Hx308mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/b8e/06e1cxsnim5whfxwp43ebzik7q3asizs/www.dikart.ru_Dk_202_195Hx308mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/725/k3jjkkqo05q1o0qwlpuj2468wyu7kneo/www.dikart.ru_Dk_202_195Hx308mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/ac4/f3nzs00gn5e2au38jg1p7zok1u1iza4h/www.dikart.ru_Dk_202_195Hx308mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/a39/bk6peflu2hepxs1l0wmenrkwcvef0vs7/www.dikart.ru_Dk_202_195Hx308mm_FBX.rar"
+    }
+  },
+  "nkarniz-010": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/6e2/3430yt1zspxn13qwfal4bvu0vp2iisjy/www.dikart.ru_Dk_264V_220Hx324mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/65f/8v159k5puieqoxjagacusgmry313n4c4/www.dikart.ru_Dk_264V_220Hx324mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/eef/fbmtoujw6rbtbynbqrcbp6pgi47iucxr/www.dikart.ru_Dk_264V_220Hx324mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/eb2/239pq33dshmh96b87y8451i0sp23r13q/www.dikart.ru_Dk_264V_220Hx324mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/89d/e9gk3119n7txpmcdk73qcz735ph1c4fa/www.dikart.ru_Dk_264V_220Hx324mm_FBX.rar"
+    }
+  },
+  "nkarniz-011": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/134/dparus2ebh4dudh5kvg1ys5p9254pvg9/www.dikart.ru_Dk_259V_205Hx313mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/537/w48o0lfysb3zsid11xtynh4nn3kha8o4/www.dikart.ru_Dk_259V_205Hx313mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7d2/jg2ixmgha318b34snz857rrmvsobgixr/www.dikart.ru_Dk_259V_205Hx313mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/23a/6yfay918h32b2ftniqekkswo2qkb60eh/www.dikart.ru_Dk_259V_205Hx313mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/810/hfu3wcb8167eeoylamcg04tbs44nik43/www.dikart.ru_Dk_259V_205Hx313mm_FBX.rar"
+    }
+  },
+  "nkarniz-012": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b30/ffn49pwsfvrq7y0fsiqit37msl7vgl98/www.dikart.ru_Dk_447_154Hx150mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/5b9/lytsbixr2cghnvpo300i1pm8388xzi9u/www.dikart.ru_Dk_447_154Hx150mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/581/qewb3p35b3ei1h8umvxjhnu4tzd3j7i6/www.dikart.ru_Dk_447_154Hx150mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/792/y4om34aep3cemzcm85fmavhuf7td3z7p/www.dikart.ru_Dk_447_154Hx150mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/617/hrcn27z9oeqsxkome34edhufwvfcuq96/www.dikart.ru_Dk_447_154Hx150mm_FBX.rar"
+    }
+  },
+  "nkarniz-013": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/1c9/ym58epcpci3eukbgo1hx0hgn958chkm4/www.dikart.ru_Dk_288_177Hx188mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/902/qquqlikbflu7c9oekki4qb6oo8lxs15z/www.dikart.ru_Dk_288_177Hx188mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/8ac/qyv5ohphxdnx9friixlt4y2svchbo8n7/www.dikart.ru_Dk_288_177Hx188mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/2f7/4e1xu2vn5r8yyb06a0v246leplq79kfh/www.dikart.ru_Dk_288_177Hx188mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/0ad/fk8fl9ksdc4tldjdl0cu1b5r888grq01/www.dikart.ru_Dk_288_177Hx188mm_FBX.rar"
+    }
+  },
+  "nkarniz-014": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/ba2/o5bq9buok0gccszuyh5zzmfxrhlsfcd7/www.dikart.ru_Dk_110_177Hx188mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/5ab/0jvjb3hwiyfuoiloncnl5dt6wrq1gzt7/www.dikart.ru_Dk_110_177Hx188mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/c78/fkw5at2ubl39rczc02u6v7y11mh285q2/www.dikart.ru_Dk_110_177Hx188mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/36b/econ56239uzl12c34g09v6a5d8o4tbg5/www.dikart.ru_Dk_110_177Hx188mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/b5e/j30mjzq2ysr6bklumr3lfxzn0nemo2an/www.dikart.ru_Dk_110_177Hx188mm_FBX.rar"
+    }
+  },
+  "nkarniz-015": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/862/puejwb61mejg6vih3fsnbgciyikd4ksz/www.dikart.ru_Dk_69_157Nx121mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/072/604w0o6jqazwq4hqusamgnvm7v2utygx/www.dikart.ru_Dk_69_157Nx121mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/04e/06cw4givtxemur3tqg1l4o24gey22sot/www.dikart.ru_Dk_69_157Nx121mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/d0a/t0aucx74egxuq4tiyoazmv8zwok69quc/www.dikart.ru_Dk_69_157Nx121mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/2fb/98mfs7ab4b7c0uvoxqnvz9cr0j955on5/www.dikart.ru_Dk_69_157Nx121mm_FBX.rar"
+    }
+  },
+  "nkarniz-016": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/fd1/122rp892rj24ofpay0ztdyp7w12lui7z/www.dikart.ru_Dk_220_155Hx120mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/95d/9go52vunvyvvefqszl2r7kyak1mzhd96/www.dikart.ru_Dk_220_155Hx120mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a7c/o8inqdwpzk3feqil2br4vz2x6zzg9zm2/www.dikart.ru_Dk_220_155Hx120mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/fb7/kogh42zn3ngshxvabybuimt2zcru8ix0/www.dikart.ru_Dk_220_155Hx120mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/142/chgtwk1qb63xbxud5m13setf7fofuvo8/www.dikart.ru_Dk_220_155Hx120mm_FBX.rar"
+    }
+  },
+  "nkarniz-017": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/1b7/r15x0b0hakrqfr3hbduitf2orp30ipx0/www.dikart.ru_Dk_61_130x145mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/13f/dpfj9v136lgog8n9ujhrrrzqkbc6d0m1/www.dikart.ru_Dk_61_130x145mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/cb9/gs1mbdy0xupco3ymhva8ngmyldrsxx5z/www.dikart.ru_Dk_61_130x145mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/10d/ioi9xwo32900e5emwiivxr2tg3o3pq0v/www.dikart.ru_Dk_61_130x145mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/bbf/jrevkfq7h7x2mq0tjryjb3zvs25bs4j6/www.dikart.ru_Dk_61_130x145mm_FBX.rar"
+    }
+  },
+  "nkarniz-018": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/0d3/pifnj69h9fqz4ve1hlt2dsqmajt36thz/www.dikart.ru_Dk_194_122Hx116mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/622/cbdtx4k39k8x2nvn9nvdryt33e135187/www.dikart.ru_Dk_194_122Hx116mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/318/jioud1434gv0etc9yiakdhu62tebq2vw/www.dikart.ru_Dk_194_122Hx116mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/bbe/s1rqqq1czwzkmfdpi2p2291z9sykid0h/www.dikart.ru_Dk_194_122Hx116mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/99c/3flyyjca6l0b5k8562ojzgqfkhx083r4/www.dikart.ru_Dk_194_122Hx116mm_FBX.rar"
+    }
+  },
+  "nkarniz-019": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c22/tnkodp3dzyniemhkw9uvgjka17w905ee/www.dikart.ru_Dk_193_122Hx116mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/214/lekzvft8fy393s32shdsynaf3uvkgitk/www.dikart.ru_Dk_193_122Hx116mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/aad/awmpx9sdbx862jrqeexdm7l90w2zk31u/www.dikart.ru_Dk_193_122Hx116mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/8af/dc2olgsctdqmtrvpydi1vb7skk3tzhvf/www.dikart.ru_Dk_193_122Hx116mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c03/xonfk5vzeho7pkjwugew3zu4w7jkj2us/www.dikart.ru_Dk_193_122Hx116mm_FBX.rar"
+    }
+  },
+  "nkarniz-020": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/843/nutfijmzr1hhmjbm36rs8d8jte24t4jq/www.dikart.ru_Dk_17_30Hx34mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/e8c/i4yjow7f49q0q81f09k6st589p1z5j4p/www.dikart.ru_Dk_17_30Hx34mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/28a/whhl6jq4qm4ey25wtk7ped5hxod5oshh/www.dikart.ru_Dk_17_30Hx34mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/c53/eem676tklo2usodtk4spddku5epqc2u8/www.dikart.ru_Dk_17_30Hx34mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c27/urvuecixpww9vq22f5fujuhpojnu1h6h/www.dikart.ru_Dk_17_30Hx34mm_FBX.rar"
+    }
+  },
+  "nkarniz-021": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/9a2/kbiyjwzh64x55faj1y2bshtc9xs2hv8v/www.dikart.ru_Dk_48_72Hx33mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f55/tuktjlk3icsmx44rfqe79hpmrs2oayke/www.dikart.ru_Dk_48_72Hx33mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/204/igp85taasoj7lj81kvkw183dg97avpxl/www.dikart.ru_Dk_48_72Hx33mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/5ae/vm72rmagp0u3aq6ighzck4w0v3zw524d/www.dikart.ru_Dk_48_72Hx33mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/f06/c3bglae3orrfyj80qqcafc1l73lxlb14/www.dikart.ru_Dk_48_72Hx33mm_FBX.rar"
+    }
+  },
+  "nkarniz-022": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/bb1/w2p79n4deewdh3bce07ry7wj5op0hgv1/www.dikart.ru_Dk_28_51Hx15mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f45/0tbynmb64gitedk2iugzq9etffvp8btx/www.dikart.ru_Dk_28_51Hx15mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/e06/x0tgbftc6kq88t2dpgwvyhp1wi302dh2/www.dikart.ru_Dk_28_51Hx15mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/198/enb0afhslbvbeimfjqldlv1pstdj5xtg/www.dikart.ru_Dk_28_51Hx15mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/a63/9mb4ybbo7xliwm57g2lugz1w1myjd3w8/www.dikart.ru_Dk_28_51Hx15mm_FBX.rar"
+    }
+  },
+  "rozetka-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/452/pd65jha3ejidauyzgtdrif12r8h6nifn/www.dikart.ru_Dr_266_D405x74mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/af0/2hy8f3xf5lq8w1wvj4rf4o0k6ptc06pt/www.dikart.ru_Dr_266_D405x74mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/379/soi9mseu17fd2u68abszqtdaiif3jssx/www.dikart.ru_Dr_266_D405x74mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/c49/loh3cxj97d29pcly9ild2a1pc6yolyew/www.dikart.ru_Dr_266_D405x74mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/ca4/r4etx2ljrz79nqmo1dgxb3qmv4o4f9ll/www.dikart.ru_Dr_266_D405x74mm_FBX.rar"
+    }
+  },
+  "rozetka-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/589/g6v3x693x6y2l05qd5lmhhv03eou55o3/www.dikart.ru_Dr_151_D420x66mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ddb/etfgbh4g7d273ui7hqp7xgvj32itw26m/www.dikart.ru_Dr_151_D420x66mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/bed/w3bxn0zup8atz3ux012rv8kwp2bn02ht/www.dikart.ru_Dr_151_D420x66mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/da7/as4y9v7m5t72hkhuwyp4ckpz0w07lywo/www.dikart.ru_Dr_151_D420x66mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c6e/rqcba4to7c26xp6iv4h9p53n3gkvsu18/www.dikart.ru_Dr_151_D420x66mm_FBX.rar"
+    }
+  },
+  "rozetka-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/191/eooxxysl9y8w678g9og8nldfenj55kz9/www.dikart.ru_Dr_112_D493x50mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/de5/j4znho53fgzj9ko3og8nnxorxal20ea3/www.dikart.ru_Dr_112_D493x50mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/068/2hpf23dk3p3dj672mvnebfhg97w6ppmc/www.dikart.ru_Dr_112_D493x50mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/ec3/i4l305mld1p233v0fwdjubo26as07026/www.dikart.ru_Dr_112_D493x50mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/d9d/2ec0otrf0ts437momres7nde9ww5wiub/www.dikart.ru_Dr_112_D493x50mm_FBX.rar"
+    }
+  },
+  "rozetka-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/922/j16tizp2zainkg2x0ad2ab1hlxxqc5o7/www.dikart.ru_Dr_105_563x450x32mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/15c/pfjzs7pqy8qprenj6vxyhdcp3n0p4cf7/www.dikart.ru_Dr_105_563x450x32mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/e42/tqch3uzouf1w580pb4fb523cz3jleav1/www.dikart.ru_Dr_105_563x450x32mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/0fd/9asz87krv4nc0kqexwxdnzjxiceehtpo/www.dikart.ru_Dr_105_563x450x32mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/0d4/0ht9f2mlm3jr9c6kzil933o0yx6mzg34/www.dikart.ru_Dr_105_563x450x32mm_FBX.rar"
+    }
+  },
+  "rozetka-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/35b/88ahfw9xlxv3ugd6keyoasb1qgvujfvu/www.dikart.ru_Dr_158_D655x67mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f65/cf4xpuf5nu0h2zaz3vqyzx7f6sh2jt3e/www.dikart.ru_Dr_158_D655x67mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/14a/bhp0jyrk1i297aitks2t6frf09wemqx5/www.dikart.ru_Dr_158_D655x67mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/229/9wyhg7vwsjmr3wcrj5c93wlcyh0lcjxo/www.dikart.ru_Dr_158_D655x67mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/8d9/2y39k1ddxril06igp4hld2r9ldf2r4f3/www.dikart.ru_Dr_158_D655x67mm_FBX.rar"
+    }
+  },
+  "rozetka-006": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/40d/tds2bpjjht5ynuogxgvely6r6prmg3ym/www.dikart.ru_Dr_219_D600x44mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/d65/v87h80lx4mfat4mz1r242xkoznywi4tc/www.dikart.ru_Dr_219_D600x44mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/ea5/xggiucj3o7l8ahz9d9451x8vp9vdkdx8/www.dikart.ru_Dr_219_D600x44mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/390/u51no99znq5aicmmsg0fgkki2w2lauzn/www.dikart.ru_Dr_219_D600x44mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/37f/1tpmrapknpjty8vzt72mxkhn02j06c22/www.dikart.ru_Dr_219_D600x44mm_FBX.rar"
+    }
+  },
+  "rozetka-007": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/e9f/7pq6uy1nizui3yql6x2za0k6tt8uudjq/www.dikart.ru_Dr_37_D766x42mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/478/b6hix48ieovbdoa3xs7vzoknh93dzf3l/www.dikart.ru_Dr_37_D766x42mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/ae7/aanlck4k5zpw9tg6hrrqyqg1tla3vxo1/www.dikart.ru_Dr_37_D766x42mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/826/fw92kjf11acdv5tm4p45g5sn1uygv411/www.dikart.ru_Dr_37_D766x42mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/e40/u8lmqjxgjw7n39zabsiklrmxeg3korxy/www.dikart.ru_Dr_37_D766x42mm_FBX.rar"
+    }
+  },
+  "rozetka-008": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/9fe/xoocnjqqdt6f40smekh1kb29uhxcfo2h/www.dikart.ru_Dr_198_D680x87mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/566/1r9wth2ee4wakpt1txx7oxnwd3vf7y97/www.dikart.ru_Dr_198_D680x87mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/138/lv8j1ryusecpcw9haouefwt9vb7yjpok/www.dikart.ru_Dr_198_D680x87mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/0d0/mjg6508ozvu4ni7i2qa1gyd2u8rh3c6i/www.dikart.ru_Dr_198_D680x87mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/cff/g44rpsrvlds9hggn1w0oai1h2xap0oxr/www.dikart.ru_Dr_198_D680x87mm_FBX.rar"
+    }
+  },
+  "rozetka-009": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/82e/io61iz7mrcco73od80oa2ia6afv95hri/www.dikart.ru_Dr_207V_D967x50mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/a09/41zf1owz0vnwp3t89wl3v2hmr9nziw9e/www.dikart.ru_Dr_207V_D967x50mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/255/bl9km4y74x0ntmhik0mz140t7gfd4vbo/www.dikart.ru_Dr_207V_D967x50mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/b1b/n63tc98xoe2otf37oiolzazg88oadp28/www.dikart.ru_Dr_207V_D967x50mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/948/ya67ctarzqu4g8my29w06l4vcmc3t2v9/www.dikart.ru_Dr_207V_D967x50mm_FBX.rar"
+    }
+  },
+  "rozetka-010": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/5cf/jt642z3hqak3bvfi6x3pzcazrk5a2c96/www.dikart.ru_Dr_104V_1329x870x32mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/d45/g686vrw2mcel3giu9vb99uyt7w7niduf/www.dikart.ru_Dr_104V_1329x870x32mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/3ff/40alp85q9z0s1l9uzzhppq4m5g4v7pzy/www.dikart.ru_Dr_104V_1329x870x32mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/1ac/u315nawgxjk65f49f035cjte3lyos0kf/www.dikart.ru_Dr_104V_1329x870x32mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/d5b/0t7kuo0edbfjt6lz38kpej6xwjnxip0x/www.dikart.ru_Dr_104V_1329x870x32mm_FBX.rar"
+    }
+  },
+  "rozetka-011": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/6d4/barxbjd6xe2qs6o08nte5syv1rbkm7c9/www.dikart.ru_Dr_101V_D1190x49mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/454/wv4yg5wt9zxbjhth9xcd4qgwocwuiakm/www.dikart.ru_Dr_101V_D1190x49mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7a9/7lum2ow349d1ips2k3mbct79jweepk9x/www.dikart.ru_Dr_101V_D1190x49mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f6e/80im055rtt2bdtcx6i04hdy6zlo2ab37/www.dikart.ru_Dr_101V_D1190x49mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/2fa/4xxjw8it3m55n1r6bp5oindinbi94tio/www.dikart.ru_Dr_101V_D1190x49mm_FBX.rar"
+    }
+  },
+  "rozetka-012": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/732/faved0bwd94uyytlnu6w0o90aynxn8cg/www.dikart.ru_Dr_204V_1909x1403x63mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/61b/37ehrqh32pqyt8q9qnn45clff98pjqjo/www.dikart.ru_Dr_204V_1909x1403x63mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/baf/cwqqf01tkwkakfw2ljdgogcbc6f2r2q0/www.dikart.ru_Dr_204V_1909x1403x63mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/eff/0nu5l1658stnasnhpvxju9xq9nzcxou2/www.dikart.ru_Dr_204V_1909x1403x63mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/ad1/eh05s91n7w9s9wfk0wdhn5s4s4b9bvjn/www.dikart.ru_Dr_204V_1909x1403x63mm_FBX.rar"
+    }
+  },
+  "rozetka-013": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/799/2gu9r10vwde5wqksz4hqpjb5xtmy5p0u/www.dikart.ru_Dr_73V_2211x1439Hx84mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/9cf/yjnxmr3bm7mxsfljrhkocmjp2cdpp2tm/www.dikart.ru_Dr_73V_2211x1439Hx84mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/6dd/8qp99m1nt9982avpya2yn5b51dsdaxav/www.dikart.ru_Dr_73V_2211x1439Hx84mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/9fb/rfm7tiagljx9j4zlnq034npgxk91i3hq/www.dikart.ru_Dr_73V_2211x1439Hx84mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/367/6w0wz2bcn74y0evljloxdh7k0uqiqhwg/www.dikart.ru_Dr_73V_2211x1439Hx84mm_FBX.rar"
+    }
+  },
+  "rozetka-014": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/384/ujdxm5yqtjnsgil9wwm79qn7j824yh1s/www.dikart.ru_Dr_203_2209x1632x73mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/baa/09pxtevk4wv34jqzq2v2xcf7s6g9m60h/www.dikart.ru_Dr_203_2209x1632x73mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/ec0/5mj11swp3w1e0jzo4uiy8u2woyretgij/www.dikart.ru_Dr_203_2209x1632x73mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f7b/gg6as9ko2xg016z6dy2hduvwklacuocj/www.dikart.ru_Dr_203_2209x1632x73mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/7a8/cg8b63pqolgribanqnw15iq49p6vs3n3/www.dikart.ru_Dr_203_2209x1632x73mm_FBX.rar"
+    }
+  },
+  "rozetka-015": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c02/ywmi5gmgzj9ua2r5kghbqicyeyasxtx8/www.dikart.ru_Dr_73A_2387x1554Hx94mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/722/roy8bxruay1ob1kxka4s7cpek3o9x2o5/www.dikart.ru_Dr_73A_2387x1554Hx94mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/1ee/5bawinhhsybvu7wcwdh7vjggnvhkwnit/www.dikart.ru_Dr_73A_2387x1554Hx94mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/b6a/5m61xzpvdb7105ac61395vq3il09kuv5/www.dikart.ru_Dr_73A_2387x1554Hx94mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/a7b/epe2b72xne24i88yf0nx6ft8gr3q9y4z/www.dikart.ru_Dr_73A_2387x1554Hx94mm_FBX.rar"
+    }
+  },
+  "rozetka-016": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/94c/0wcts45n1bake7hnd23vtei9i9axeppt/www.dikart.ru_Dr_173_3011x1989x132mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/503/3k8nzitxanwh4ybphnes2apd5ud1xi3a/www.dikart.ru_Dr_173_3011x1989x132mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/31e/2zwjqt1xo7qh8q18slt6x9e6qcqrz655/www.dikart.ru_Dr_173_3011x1989x132mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/683/aimc7ca5fcxkvha7msh1dn41qkk6ceh7/www.dikart.ru_Dr_173_3011x1989x132mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/509/rccvi8gg51bkg8eza29cjho707ljw783/www.dikart.ru_Dr_173_3011x1989x132mm_FBX.rar"
+    }
+  },
+  "rozetka-017": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/a2a/esr5cwe9ugubvmcbw723vx25309haua9/www.dikart.ru_Dr_152_D1238x66mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/12d/ssrrz66c1d8x4kk1f4li20lrnyed6eug/www.dikart.ru_Dr_152_D1238x66mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/40d/2zrk4f2ztoqctlg1zpkrondicpdntyb1/www.dikart.ru_Dr_152_D1238x66mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/e11/4g7e4b2wr9on4vgwx6ej2b2o7ovvcj9g/www.dikart.ru_Dr_152_D1238x66mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/154/a006ezvydipq79okb9kfbqqoc8uo9goh/www.dikart.ru_Dr_152_D1238x66mm_FBX.rar"
+    }
+  },
+  "rozetka-018": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/71b/lwpgprmg8qltf7yjlldxc5f2iat99d5p/www.dikart.ru_Dr_160_D1322x38mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ee8/if7ixnh3xt81p1i5e83tyrxkqz9q8lnd/www.dikart.ru_Dr_160_D1322x38mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a55/e3wcbymliya2kvq3atdybxql3chr4v8t/www.dikart.ru_Dr_160_D1322x38mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/6d2/9m9rroxnghhd9vu32fpyjcbdnml7zo5p/www.dikart.ru_Dr_160_D1322x38mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/517/bsaifctpucmhg58nhvnjj16xa872ier9/www.dikart.ru_Dr_160_D1322x38mm_FBX.rar"
+    }
+  },
+  "burchak-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/59f/cna65wxi9hz5ilybw6kevy3wo2uffkxl/www.dikart.ru_Du_5_220x214x15mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/18e/52ncfu53sxh8l1uwta6aucto7v85jmmz/www.dikart.ru_Du_5_220x214x15mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/776/wh0926q3k8ogso2x7mhwcpankj16z79z/www.dikart.ru_Du_5_220x214x15mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/2b6/k3u05begjkf40ma0o93roirvyepmx2kt/www.dikart.ru_Du_5_220x214x15mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/7ee/myxl492sk85l5zfpz91gnaihomi5ruo5/www.dikart.ru_Du_5_220x214x15mm_FBX.rar"
+    }
+  },
+  "burchak-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b53/71yc73wg3w7nry0l310d22ms3usvgxfi/www.dikart.ru_Du_60_249x245Hx39mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/d68/ci44mnbo6xyvuj9yq9rd86vmu7gao565/www.dikart.ru_Du_60_249x245Hx39mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/9dd/3h04i5y2jqbgifmevdh9pznok0uut832/www.dikart.ru_Du_60_249x245Hx39mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/4f7/a2m2xlheh72skq7293e27210mhkvefj3/www.dikart.ru_Du_60_249x245Hx39mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/8c6/fic7v5utrgohifq6ca4rlplpkz4vy6zh/www.dikart.ru_Du_60_249x245Hx39mm_FBX.rar"
+    }
+  },
+  "burchak-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c05/j4wjys2l21np5930e5dub0mi6pmt18ov/www.dikart.ru_Du_78_255x255x43mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/2d6/odnav5kr4c9re8r5vbau7p3g3wduvqwb/www.dikart.ru_Du_78_255x255x43mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/ed1/5lav5pdi7mmj34992rwngjv1973x20o6/www.dikart.ru_Du_78_255x255x43mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/960/jxvvi2jvkoybtsutf3dsul5lx5lj0fw4/www.dikart.ru_Du_78_255x255x43mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/43b/rz5gtcs38j1o3cnudd91yxf0bk4qux8u/www.dikart.ru_Du_78_255x255x43mm_FBX.rar"
+    }
+  },
+  "burchak-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/953/gsy23yoezimtd1g2v7mh6vd35lgs2aqk/www.dikart.ru_Du_64_268x268x21mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/fb2/0mrbk8wu4d1jgm9fa5l2pk50lzdlinaj/www.dikart.ru_Du_64_268x268x21mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/4a7/c4iny1oztr8gz4cdrdk4toz0cp3z8x8d/www.dikart.ru_Du_64_268x268x21mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f70/lwf6xygxm8rym2xobd4hll040fuvsg9p/www.dikart.ru_Du_64_268x268x21mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/79f/cp9frrzbo8doc1we246i98ge4qo7wf0f/www.dikart.ru_Du_64_268x268x21mm_FBX.rar"
+    }
+  },
+  "burchak-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/e8a/0nweamyq5g0l85ya7bplgiix8sbmditz/www.dikart.ru_Du_19_195x146x18mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ab1/0femrswjdmxiwkb3rc7a4f53d2ryslc9/www.dikart.ru_Du_19_195x146x18mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/c23/bsa3023e9yqkod099yldt9j8k456egkv/www.dikart.ru_Du_19_195x146x18mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/80c/9fcod3bfngjg104y0wtexpul4ezkj2wa/www.dikart.ru_Du_19_195x146x18mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/a8e/lhv3u1k7g1frqzkfqki1jz5eo18oyu04/www.dikart.ru_Du_19_195x146x18mm_FBX.rar"
+    }
+  },
+  "burchak-006": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/d1e/75t18yo0ks1vd9oucmtf0230zbyulj5y/www.dikart.ru_Du_204_181x181Hx16mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/538/h8219dqukehw5sktntfakhvl94kkvset/www.dikart.ru_Du_204_181x181Hx16mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/b50/0cgjhq4fk4cu0uq7xaz829qbfgvpg3rg/www.dikart.ru_Du_204_181x181Hx16mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/ccd/st3crhio6z2i24s6chesobtxfyb3fok1/www.dikart.ru_Du_204_181x181Hx16mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/e31/qlysj6zqqk9cgy89wzftoij79i7y2w0p/www.dikart.ru_Du_204_181x181Hx16mm_FBX.rar"
+    }
+  },
+  "burchak-007": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/4c2/g5ko3qdxabbvibs070lv5h1mk2svatdn/www.dikart.ru_Du_119_237x243x27mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/779/ujn9enjyusih6kmg8m3jat2kclqa45oe/www.dikart.ru_Du_119_237x243x27mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/95b/p1bq6txfv1v9ys03yn8sie4i278lty02/www.dikart.ru_Du_119_237x243x27mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/99d/c5nop2vgwva3zbrn5s3cewtth0oxwlgh/www.dikart.ru_Du_119_237x243x27mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/775/jll5ahxftreirf489wwib4yt1zrehkfq/www.dikart.ru_Du_119_237x243x27mm_FBX.rar"
+    }
+  },
+  "burchak-008": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/374/jrj0wfhj3w9qxr62ph0njh115116cdow/www.dikart.ru_Du_90_255x239x36mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/7a8/vd3z7x2gu4l7h2f9lst59ucquevc90lu/www.dikart.ru_Du_90_255x239x36mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/4cc/pi3084212j34j186w7wop91ia435o2hm/www.dikart.ru_Du_90_255x239x36mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/933/6k1rawzxftfiuth2qhthmaqa98r2wikz/www.dikart.ru_Du_90_255x239x36mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/487/gh1b6lhnamo53669t5l7l6lwexoxute5/www.dikart.ru_Du_90_255x239x36mm_FBX.rar"
+    }
+  },
+  "burchak-009": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/d64/6chur8wg5dwqe1mh06i0n3wrqcj9byd7/www.dikart.ru_Du_24_228x416x36mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/722/v4cn2ouw3n8d7cguj40tmmph7d3vz8ue/www.dikart.ru_Du_24_228x416x36mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7a9/ob9vochkrffgg49ilgp29l2w95l6ffl5/www.dikart.ru_Du_24_228x416x36mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/401/rftle97anatiu7jcboihhqc2bgex1qoq/www.dikart.ru_Du_24_228x416x36mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/074/gczuxssuo4t5607ojkf5fq3ly28gupme/www.dikart.ru_Du_24_228x416x36mm_FBX.rar"
+    }
+  },
+  "burchak-010": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b27/vbko4auu21ldywjwxlusay4qs3luj2yj/www.dikart.ru_Du_51_362x362Hx23mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/91e/s5b95icyt3wlmu81p1mpqzxayjp3h4v3/www.dikart.ru_Du_51_362x362Hx23mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/714/vr2jnlltlud6fxa1edomkeyt1tkh617s/www.dikart.ru_Du_51_362x362Hx23mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/161/15uobfosc99ooi2v9mqsu2qgdznfjosj/www.dikart.ru_Du_51_362x362Hx23mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/77d/ewzh0npta8tue0ygeb1bx6wpxt4199xs/www.dikart.ru_Du_51_362x362Hx23mm_FBX.rar"
+    }
+  },
+  "burchak-011": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/fa0/cpj6ssudz450mnvvdbbztcmx9jtbm13k/www.dikart.ru_Du_105_levyy_555x385x51mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/74c/17aa445m39e3g88n00ypujfb1lnuw2ud/www.dikart.ru_Du_105_levyy_555x385x51mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/af4/rg0jgtyfe9npz8yzhplz7ddk4vvb5ae3/www.dikart.ru_Du_105_levyy_555x385x51mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/1b5/kucmh8soo42146csjy6uy2l2xwujq4cc/www.dikart.ru_Du_105_levyy_555x385x51mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/273/j11kkrxrwkf18zs5td9boz6lq92xhlk7/www.dikart.ru_Du_105_levyy_555x385x51mm_FBX.rar"
+    }
+  },
+  "burchak-012": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/cfa/w6rnp38ph1hp3m0sm5igonh1r9drl55b/www.dikart.ru_Du_105_pravyy_555x385x51mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f93/y30hzihyx8jzqaimg1zpld1ocz25j6yl/www.dikart.ru_Du_105_pravyy_555x385x51mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a00/pxuxkyqiboynvlcrwscamk9lbg059rpb/www.dikart.ru_Du_105_pravyy_555x385x51mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/ad2/g61ud2zwstfa249ocqabp1879qg2u1fm/www.dikart.ru_Du_105_pravyy_555x385x51mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/262/oid7bfuv4w45w90zdrzo7yop3olh2r53/www.dikart.ru_Du_105_pravyy_555x385x51mm_FBX.rar"
+    }
+  },
+  "burchak-013": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/86a/ua8g8t229tmjffz1rp6giqvs05h271a4/www.dikart.ru_Du_110V_601x604x30mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/682/5d82i2av9c5ll383kp9ias4qetszz4sz/www.dikart.ru_Du_110V_601x604x30mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/581/dc4813fv2nty8rdgbpfg30fjllddyvd6/www.dikart.ru_Du_110V_601x604x30mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/21c/7b88xav0hg8500kgobdukbgsb9ytl0uk/www.dikart.ru_Du_110V_601x604x30mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/3e7/x3icdy4dauddt6c27fi2o1e24tbhnw3a/www.dikart.ru_Du_110V_601x604x30mm_FBX.rar"
+    }
+  },
+  "burchak-014": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c43/d9alx8nppcu218letbxh2wgbb8k18dvs/www.dikart.ru_Du_97_620x620x40mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/8fa/eznm77bj1w30u9kixsahh11jz0xvaxj1/www.dikart.ru_Du_97_620x620x40mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/82b/rjlgolhlm3snnak2j1hru1ohrmttldlw/www.dikart.ru_Du_97_620x620x40mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f05/br4nbp1if02ie37po3v6lw04fgx1py7j/www.dikart.ru_Du_97_620x620x40mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/556/h3li1t29e0qllnl5qjxg07xcy2h5lu46/www.dikart.ru_Du_97_620x620x40mm_FBX.rar"
+    }
+  },
+  "burchak-015": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/a3c/jr1c7ydjl5s8jpt225g71c6dv3o8vhzp/www.dikart.ru_Du_143_558x572x32mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/20b/xaafuem1txew5pwi1dvy7zm5zpu7e0u8/www.dikart.ru_Du_143_558x572x32mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/469/xuvjlmynloj6t50rca5yzsjbaejkyj65/www.dikart.ru_Du_143_558x572x32mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/910/jq1zvi7i8vgyuk67x1tixbpvq43aj075/www.dikart.ru_Du_143_558x572x32mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/fb8/s3m6042rbsh5iohc4q9l2qssmycd81hk/www.dikart.ru_Du_143_558x572x32mm_FBX.rar"
+    }
+  },
+  "burchak-016": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/20a/rbq381bh8nyeco4uqb701tibv2dee6am/www.dikart.ru_Du_50_950x950x44mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f9a/i0pvefv3cz4q8vw3e9ki4r0x4p94m8ds/www.dikart.ru_Du_50_950x950x44mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/e1c/agsoutwfufadficv8z553d6gsnqsjkj1/www.dikart.ru_Du_50_950x950x44mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/63b/7mu2mgxajvmbyyc4gb0gxuojqoq5f1ke/www.dikart.ru_Du_50_950x950x44mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/308/0ue70g9yeis5ubofj7fl1ol4jxzus7hg/www.dikart.ru_Du_50_950x950x44mm_FBX.rar"
+    }
+  },
+  "burchak-017": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/d9f/qanrvgm6d1os1f5w525n2kqdikiu7e87/www.dikart.ru_Du_173_801x794x24mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/245/zor8it0wj6drapfr6wdvpxw2082ohztb/www.dikart.ru_Du_173_801x794x24mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/2a6/qza1p2qc54fmvfk8wbvyp6z91ogbptah/www.dikart.ru_Du_173_801x794x24mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/46e/frelve3bg5vl5l5xi02o77yc3wshmffe/www.dikart.ru_Du_173_801x794x24mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/1e0/orpjfos3d2dcobm424276j93g0gu33o5/www.dikart.ru_Du_173_801x794x24mm_FBX.rar"
+    }
+  },
+  "burchak-018": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/eb0/e5salf4nbzaq1zajcyqx3mi6y5hbrk6l/www.dikart.ru_Du_104V_1113x1113x47mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/14d/q9zltu428m4ms8mvqijnp2d1wol2hrz9/www.dikart.ru_Du_104V_1113x1113x47mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/581/9xizblvvcbbh32k6s7bivgmbxo5vyy7q/www.dikart.ru_Du_104V_1113x1113x47mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/95f/l468ezzs8qe6qu9db55kv59avvao7hng/www.dikart.ru_Du_104V_1113x1113x47mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/48e/3jgva7t4733kejco49ufddbtad62s5i3/www.dikart.ru_Du_104V_1113x1113x47mm_FBX.rar"
+    }
+  },
+  "burchak-019": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/472/xv6j5x2zf46pkvag1t82im3urb9zxe10/www.dikart.ru_Du_120_1269x1265x39mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/3f1/u6r8fy4izlup3mu2t6b5oiimwc51iflv/www.dikart.ru_Du_120_1269x1265x39mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a70/3c40rh1f2pk47hco3adu7p7v1qpxt29y/www.dikart.ru_Du_120_1269x1265x39mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/89e/11b4f98g1nb7hrucecc8p0wnkfhb5myq/www.dikart.ru_Du_120_1269x1265x39mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/b25/hxpjuge42stfvh0eh027nvwf8lrfayob/www.dikart.ru_Du_120_1269x1265x39mm_FBX.rar"
+    }
+  },
+  "burchak-020": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/704/qjf67wumezfq43k5cyv5eibgy65wi89m/www.dikart.ru_Du_100_976x930x61mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/f44/8saj0431n0hfxl95wk5xbp401lazmbh5/www.dikart.ru_Du_100_976x930x61mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/379/hh6pnxmoldmdpv6q1iig91gp2g83hi0a/www.dikart.ru_Du_100_976x930x61mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/be5/zyeqw9gjrd297585j5l7gzo5y12yvi7y/www.dikart.ru_Du_100_976x930x61mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c78/iunle0ycikfh45zalrf6uq8meoirgau6/www.dikart.ru_Du_100_976x930x61mm_FBX.rar"
+    }
+  },
+  "srednik-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/99e/o3rsj5pou2enqu76d6rxbvroy1wqwmmh/www.dikart.ru_Ds_35_386x192x23mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/225/oq0co14yq86yvg2lu4url0t5t9nkzpqh/www.dikart.ru_Ds_35_386x192x23mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/8f4/0eukpdlzld4s97c6d8t7v1l55cq8ihh4/www.dikart.ru_Ds_35_386x192x23mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/4f9/wqz4r76qk1hyk8kchoumyrkualj3ylef/www.dikart.ru_Ds_35_386x192x23mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c02/5kh9qhd1evcg46iuwvx5vpkq5blj0vjk/www.dikart.ru_Ds_35_386x192x23mm_FBX.rar"
+    }
+  },
+  "srednik-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c7f/9znr6s9k57rkk6ug7qvc6bn4at6dmde7/www.dikart.ru_Ds_138_188x467x28mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/53c/egf6meux63b1yd96ep40rv39c18r86lz/www.dikart.ru_Ds_138_188x467x28mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/ef8/qjl2czvbwsqsvas5n9jk7chy4swthf9d/www.dikart.ru_Ds_138_188x467x28mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/0ca/5jy4l89q7ir0dcfs0t5dus0m9m430frr/www.dikart.ru_Ds_138_188x467x28mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/6ac/vxyiydtxqq5f9fmmfmxjvxppgxmrsdz7/www.dikart.ru_Ds_138_188x467x28mm_FBX.rar"
+    }
+  },
+  "srednik-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/bdd/70aqtf6rw01h5hbj65a12ye088yv9wm0/www.dikart.ru_Ds_250_610x302x31mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/b04/2hzh3zn8sijjx8x6lf60kkh11ow3w1n4/www.dikart.ru_Ds_250_610x302x31mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/4fd/kndkpsruqgb2s6g6xiu5rgg5wsi4bw2k/www.dikart.ru_Ds_250_610x302x31mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/57d/qppg5ptp9mta07haz4a6m606ip8a0m7i/www.dikart.ru_Ds_250_610x302x31mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/c32/70rad8dznmwkcu8fa4oqy8v51pqtyis4/www.dikart.ru_Ds_250_610x302x31mm_FBX.rar"
+    }
+  },
+  "srednik-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/69a/hagnynqypvnv98rtbish7vwmdvqy5yoi/www.dikart.ru_Ds_326_538x403x39mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/6f8/6imei233wiphhdmgifl2e0uraakp7yni/www.dikart.ru_Ds_326_538x403x39mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/31e/y0nr6xv2te2gnp6epk4ljwxm4au2o7gl/www.dikart.ru_Ds_326_538x403x39mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/c23/bbw820f6rtpi358acps5lcah89jljh9v/www.dikart.ru_Ds_326_538x403x39mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/6e8/zw7xbh58h3rgpwlemc36pq0oampuol83/www.dikart.ru_Ds_326_538x403x39mm_FBX.rar"
+    }
+  },
+  "srednik-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/d16/yo1nl9ilae6hxss6d5i6anxj44bxglqv/www.dikart.ru_Ds_253V_403x1117x47mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/7c0/xv6a61yl8uk5xl3p6d2oebm28rmzh2fw/www.dikart.ru_Ds_253V_403x1117x47mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/623/z4h1yhw0ko38f8afafp4cttjx6xnqjci/www.dikart.ru_Ds_253V_403x1117x47mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/371/b3y9iiwm3y9ffcru5en8wplik324q2sw/www.dikart.ru_Ds_253V_403x1117x47mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/d9f/o2isetssnqne914euh70k4zh960asdm1/www.dikart.ru_Ds_253V_403x1117x47mm_FBX.rar"
+    }
+  },
+  "srednik-006": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/c67/3ptpep7sq2co77ar538m0gfanyu4sov9/www.dikart.ru_Ds_197_354x246x19mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/e03/ilxa1xar48q2vvx5v2zn159iw3ya5n2c/www.dikart.ru_Ds_197_354x246x19mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/e8b/8zri3ulyyrxisz8vcpciy200uvdh2rv0/www.dikart.ru_Ds_197_354x246x19mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/2b9/mi4cky3rpa614l3s3pvdwf408g68hn4b/www.dikart.ru_Ds_197_354x246x19mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/0e9/5iq8o2hqvvgesk7y87rdfswhaplwqhh5/www.dikart.ru_Ds_197_354x246x19mm_FBX.rar"
+    }
+  },
+  "srednik-007": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/f56/wmtzr6swk1lu3po08muy2soav2r73rwy/www.dikart.ru_Ds_186_499x249x18mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/916/fxkq63scnrpwjd0k4t0k6j17b3xj51od/www.dikart.ru_Ds_186_499x249x18mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/73b/gqada4chsjvgzfdwl9lkg8b13557il40/www.dikart.ru_Ds_186_499x249x18mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/3b6/yn3yn7qa4o3z3te5pba66j2er8ug80fj/www.dikart.ru_Ds_186_499x249x18mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/b8f/iwcx2hc8muiv9unwrjs10ytagegktveh/www.dikart.ru_Ds_186_499x249x18mm_FBX.rar"
+    }
+  },
+  "srednik-008": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/570/vz531pcvbnnirzmz8sh34el1jhigrabs/www.dikart.ru_Ds_201_415x401x35mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/034/fmuivsfcxrk15ghkzxoeoc428omr3rac/www.dikart.ru_Ds_201_415x401x35mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/44b/l3lfl1i2v33hlnxdguegs0svpqhh83q2/www.dikart.ru_Ds_201_415x401x35mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f75/jaly8r7t4bqd2hbduwl8yyqpqmnuv2ad/www.dikart.ru_Ds_201_415x401x35mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/dcc/hoypcq924y3tsxd2zr38wca7t41jd3wz/www.dikart.ru_Ds_201_415x401x35mm_FBX.rar"
+    }
+  },
+  "srednik-009": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/f32/md8834cbqw5s1yuvy5tv1x6m3827oofg/www.dikart.ru_Ds_188_455x484x20mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/35c/lm31j1adlt2o48aej5oztqwkus4esbck/www.dikart.ru_Ds_188_455x484x20mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/d3a/dyjemteiecig3fpvtol7odjv6tbe6evh/www.dikart.ru_Ds_188_455x484x20mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/38f/v0pj1q6npsktqcv1vk5i4wl47bfls926/www.dikart.ru_Ds_188_455x484x20mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/28f/hjdcx8lh0in6ahlrzw1xysz0aokf608o/www.dikart.ru_Ds_188_455x484x20mm_FBX.rar"
+    }
+  },
+  "srednik-010": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/0b1/0c66diu96ts7apg2dkepfolem2pd2nc1/www.dikart.ru_Ds_185_498x626x26mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ab6/nvvjvtzff7ztvk4t12ta7ce5kap0b47t/www.dikart.ru_Ds_185_498x626x26mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7b7/6gqz309bbb2seotr9mobuet8wj53olrw/www.dikart.ru_Ds_185_498x626x26mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/4f9/y2bqdlg3zfc9yp1xna7nn2z43uwcki2u/www.dikart.ru_Ds_185_498x626x26mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/74b/xrv0uumr9fgu2dyszq62jr74066uy80a/www.dikart.ru_Ds_185_498x626x26mm_FBX.rar"
+    }
+  },
+  "friz-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/199/zhkx65f70ez5wpgs46f9ddccomkp9fk7/www.dikart.ru_Df_110_53Hx14mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/9ce/v5rlktvztvwj2sv30octk9ozj1x28mtr/www.dikart.ru_Df_110_53Hx14mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/9bb/itdjvku7o0lqpoxm00fq83brz0jbcdil/www.dikart.ru_Df_110_53Hx14mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/91a/012t9e0pqgv1zmwlpien15soqkfwrmw2/www.dikart.ru_Df_110_53Hx14mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/f87/rx7l2jphw6yib3ojjivs3yja34zs19ib/www.dikart.ru_Df_110_53Hx14mm_FBX.rar"
+    }
+  },
+  "friz-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/271/hr5d50xyoxnm1gox6vi5je8zdv38jcci/www.dikart.ru_Df_70_135Hx19mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/5ce/mqduiqsjoo3tx3pmdwpwhe2kb9lo1xpw/www.dikart.ru_Df_70_135Hx19mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/26e/t5khvtdyyzqkid2ruo1eybcswzsdmdng/www.dikart.ru_Df_70_135Hx19mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/e3c/y8itqrw78uynw8bey4q8nnfu7bt8lmdx/www.dikart.ru_Df_70_135Hx19mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/6eb/q3ocuyp1rbpdk65cte2e7cwjor32rr1r/www.dikart.ru_Df_70_135Hx19mm_FBX.rar"
+    }
+  },
+  "friz-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/5eb/ogci7u8vczz8bhspos2eskef63bpr2yf/www.dikart.ru_Df_165_84Hx24mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/d26/e7b0fnqf2q9n39i7r4hoo204ldssbglb/www.dikart.ru_Df_165_84Hx24mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a85/e452pn5ssnskpmegk8q3zx5woj1bhj1h/www.dikart.ru_Df_165_84Hx24mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/aec/3g5vq2xbu8e5o55aewanwhp7wdxj9n3j/www.dikart.ru_Df_165_84Hx24mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/732/4v6e9vhy5lwaahh90gvqtxfme4rahu7m/www.dikart.ru_Df_165_84Hx24mm_FBX.rar"
+    }
+  },
+  "friz-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/394/fodm4qbtf8t6j1sfpnunyisu994ad2t9/www.dikart.ru_Df_164_86x26mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/04d/k7jjkc38z45apewmfk0130vquljcbxqu/www.dikart.ru_Df_164_86x26mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/441/654yom3ho4j7wz8ahqy129jte0mtwe5v/www.dikart.ru_Df_164_86x26mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/a3c/ma2pl2fc22njxd00s7i9pyg8zb3waiow/www.dikart.ru_Df_164_86x26mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/87f/uf1pnohayuxvcehf0m5lpfdpxr682668/www.dikart.ru_Df_164_86x26mm_FBX.rar"
+    }
+  },
+  "friz-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/bca/mjenb0e1cbccmyjtc9kw6id9fh1l3mkg/www.dikart.ru_Df_75_103Hx70mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/db8/c1w5wltymtkmj1jcwpjrk4wietjwgb8d/www.dikart.ru_Df_75_103Hx70mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/25f/12012w4izzzpo3ue6sfbogp654vqatqc/www.dikart.ru_Df_75_103Hx70mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/09c/zefeds44px6pec9amp0o8mp10zgb5glh/www.dikart.ru_Df_75_103Hx70mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/46b/sp5uzxj2qw7gccu34os3cx4b5s3z33jp/www.dikart.ru_Df_75_103Hx70mm_FBX.rar"
+    }
+  },
+  "ramka-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/8bf/coq5826n19kagrmud5lsjxv9a4ucon9k/www.dikart.ru_Ramka_14_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ab5/zblebm319htrilt190kd16ecmoe9847p/www.dikart.ru_Ramka_14_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a7e/id9syr5s99bwxe5j3oizstik697j7gg5/www.dikart.ru_Ramka_14_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/87d/66kbk42p737r02kmhhk1yq79plsn2jlx/www.dikart.ru_Ramka_14_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/ec6/a9r9fsfxwxe2ylafi09td0vdkve3d6bb/www.dikart.ru_Ramka_14_FBX.rar"
+    }
+  },
+  "kupol-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/65b/6b78wmkx2zmxykv4k1wivrrr8wm3c7ov/www.dikart.ru_Kupol_3_D2856x447mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/7f5/8v1u4d4ee3ksfttfxhkbt1kqfrdivqpi/www.dikart.ru_Kupol_3_D2856x447mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/c7c/0q1chyobl531n8890vqpw8r29et44pfj/www.dikart.ru_Kupol_3_D2856x447mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/707/vjru80epk6f1xodh45b6pzbzfdzaczq1/www.dikart.ru_Kupol_3_D2856x447mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/0c2/l74k1i15ddkhnfe42no4ea5a18nc2r02/www.dikart.ru_Kupol_3_D2856x447mm_FBX.rar"
+    }
+  },
+  "kupol-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/a2d/jje118gfjbkfp4r0k1xxtzccz5gcqgp2/www.dikart.ru_Kupol_4_SFG_D955x353mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/2cf/y1edlckm9t518j1976mz1oktymj675y9/www.dikart.ru_Kupol_4_SFG_D955x353mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/8b0/f87fex1yxpj0385imyizwahn8i0x3d58/www.dikart.ru_Kupol_4_SFG_D955x353mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/5ec/t82f4gszv7m6ipn40ayzi5b0y37vpcy3/www.dikart.ru_Kupol_4_SFG_D955x353mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/645/0r3k5s1px0p4ggval8m6szx38829pv9x/www.dikart.ru_Kupol_4_SFG_D955x353mm_FBX.rar"
+    }
+  },
+  "porezka-001": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/e05/kgxmfv6mwecg3h2acdysoyya27h53so7/www.dikart.ru_Dp_141_14Hx11mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/e7c/ico9kycgsmcdnhz3p76y62rl3r6x8g1u/www.dikart.ru_Dp_141_14Hx11mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/82f/2w9j8oj7bl62996i6hqq739mbw4z46i3/www.dikart.ru_Dp_141_14Hx11mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/461/9gn1gka0gf04os5kv80hvksc0983wbfx/www.dikart.ru_Dp_141_14Hx11mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/876/vrdmhwui36y5m6xhv6s2x1i37ucqo5g8/www.dikart.ru_Dp_141_14Hx11mm_FBX.rar"
+    }
+  },
+  "porezka-002": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/455/hsbbamtear1orb4fu2keeb7dlz1uulyk/www.dikart.ru_Dp_162_14Hx16mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/2c4/derw4u3v6tg05zb8fh08bux6dgs81dxl/www.dikart.ru_Dp_162_14Hx16mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/1f2/f4usnua3o6iqlhva365odzv0xy4cledj/www.dikart.ru_Dp_162_14Hx16mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/e9d/og2vsxlulgngb91atbmxyephvfds29ha/www.dikart.ru_Dp_162_14Hx16mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/24e/otb2fwk2gert6gcob5cobinb7f6shy20/www.dikart.ru_Dp_162_14Hx16mm_FBX.rar"
+    }
+  },
+  "porezka-003": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/fd7/pvbmjt2vishk8bmtw2g23lw62df6rdhl/www.dikart.ru_Dp_153_21Hx16mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ba8/2sdg33kkr1414v9f3clnsfoicue3ywap/www.dikart.ru_Dp_153_21Hx16mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/0a1/js3jjfziisb5af51xagh57lgjiswx4vl/www.dikart.ru_Dp_153_21Hx16mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/c84/pbczu67y66pszthphord8xovurhcvsmv/www.dikart.ru_Dp_153_21Hx16mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/0da/6ox3dhb7149ky401reze7lblxeqgb7g7/www.dikart.ru_Dp_153_21Hx16mm_FBX.rar"
+    }
+  },
+  "porezka-004": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/cf2/jt43quod94e9qv3c8355mtb35edkxi9e/www.dikart.ru_Dp_34_39mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/814/0zn78012s4ss8n4xhk77fs0ax7mp5vpv/www.dikart.ru_Dp_34_39mm_MAX.rar",
+      "obj": "https://dikart.ru/upload/iblock/fd3/g8d2zx2q0o0p8cgdaflen43xuz7qxe0n/www.dikart.ru_Dp_34_39mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/74e/wprqfkakbb3asy7pby9qyom6kcp0h0ft/www.dikart.ru_Dp_34_39mm_FBX.rar"
+    }
+  },
+  "porezka-005": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b8e/maqhkto2o5zdxjw2pjoqc4l9gxb2jhld/www.dikart.ru_Dp_138_21Hx13mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/22b/cl44v6skbwkvfg900tt0xzyyzoyydh4v/www.dikart.ru_Dp_138_21Hx13mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/e2a/t1si5u9jt1ug4eu1tr1cc077mfl060kr/www.dikart.ru_Dp_138_21Hx13mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/23d/29iua233ugoj0h4c0x6nt1yu0yhgc4qm/www.dikart.ru_Dp_138_21Hx13mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/162/v94axbobt73ln5q4utcvxm25x1qeh3v7/www.dikart.ru_Dp_138_21Hx13mm_FBX.rar"
+    }
+  },
+  "porezka-006": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/30d/avvfebaujjp865ocllgchg6ocl4xq65l/www.dikart.ru_Dp_127_24x10mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/c2b/k4fr14qnvmm5avo9alht8wz18gt93p6p/www.dikart.ru_Dp_127_24x10mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7b7/vc1bi0jcvwqikon0cuso4ea1u375f3mf/www.dikart.ru_Dp_127_24x10mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/59e/d8bjigyscvcg6jkxvl9gfq20kvg2031a/www.dikart.ru_Dp_127_24x10mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/172/jyy7fydpw1sj5lyivf0ezbascgunu86k/www.dikart.ru_Dp_127_24x10mm_FBX.rar"
+    }
+  },
+  "porezka-007": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/cc2/6xbx2bkvpfyv7qcccsomjrh8hx0p67xg/www.dikart.ru_Dp_39_25Hx13mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/91b/0wdbb7z9oybs28ljc470313e3tx81919/www.dikart.ru_Dp_39_25Hx13mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/5f2/5ub8pmct2pdwo1lco24pofk8n6w27vqu/www.dikart.ru_Dp_39_25Hx13mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/e4e/acoacyekiu5vhs61510ju82ai75t1lth/www.dikart.ru_Dp_39_25Hx13mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/8fc/i47vk8h8geyt7afidugsnue70ucm7700/www.dikart.ru_Dp_39_25Hx13mm_FBX.rar"
+    }
+  },
+  "porezka-008": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/4f8/d3mcau5uxtfllftvix8vh3jqm5vih33z/www.dikart.ru_Dp_99_26Hx16mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/29d/ik2zrb4es86odvi3pcji0vu6em63lmmu/www.dikart.ru_Dp_99_26Hx16mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/73f/ulj78grnq34hwp0y4qt7ngfsaedi5dw0/www.dikart.ru_Dp_99_26Hx16mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/f8e/jcccqd81m1evhbc1gu8ckinl1zx49y2h/www.dikart.ru_Dp_99_26Hx16mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/f24/r5d92ngvxhx1ly8gw8bl1kl7d9r7vp47/www.dikart.ru_Dp_99_26Hx16mm_FBX.rar"
+    }
+  },
+  "porezka-009": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/76e/gu8an0t4zy2urh913w3ptkxdsf1sao1a/www.dikart.ru_Dp_76_25Hx11mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ad0/it0ygs73k708s8n95o4k3e9v3gjp1pi4/www.dikart.ru_Dp_76_25Hx11mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/8a7/r9f4lsqeit3v9p2592um1qoulv79an5g/www.dikart.ru_Dp_76_25Hx11mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/c3c/eov14ip25yob10nxids1shdadsfqaj6i/www.dikart.ru_Dp_76_25Hx11mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/e3c/dkovm3dmzl91i8hd55meycfg8xacgcb9/www.dikart.ru_Dp_76_25Hx11mm_FBX.rar"
+    }
+  },
+  "porezka-010": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/092/dk0zw2copmmd3rw4yca100athvzrw2m0/www.dikart.ru_Dp_87_26Hx13mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/1a1/ou30sqhzpzx3qveyov2hrve6vj2hcm3y/www.dikart.ru_Dp_87_26Hx13mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/11d/1sl2frvzgfri01z14f9l8qmfzkcuvhuq/www.dikart.ru_Dp_87_26Hx13mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/8ea/vlkqx0cevlcv3qjb3yuhlqqr5cjbjn5w/www.dikart.ru_Dp_87_26Hx13mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/208/qgldf76xyqqirgwykqhid1n64zwiibsx/www.dikart.ru_Dp_87_26Hx13mm_FBX.rar"
+    }
+  },
+  "porezka-011": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/e81/ov1ge2wmvjv9fu91ob0ldw58mrxv7hcu/www.dikart.ru_Dp_132_32x14mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/fb4/njkw79bmbmqdj1r2de0xiukta59z5bok/www.dikart.ru_Dp_132_32x14mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/cb2/g2y1mq008h54nihls59tlc4yudiejfaa/www.dikart.ru_Dp_132_32x14mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/9ef/47nf84zfi5onhza6ub59bajdwk8ea4rt/www.dikart.ru_Dp_132_32x14mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/8fa/80s2iy9n0k2e66rgcvps7bxrdais468c/www.dikart.ru_Dp_132_32x14mm_FBX.rar"
+    }
+  },
+  "porezka-012": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/01d/bd0zkdhocypfopgqy4g5uo0spsez6h66/www.dikart.ru_Dp_35_36mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/5f4/lny7u6mg3szohzyvbt71znpitcckfkuc/www.dikart.ru_Dp_35_36mm_MAX.rar",
+      "obj": "https://dikart.ru/upload/iblock/d3a/i7qmxypg62snwougjpt36cv3e10j223u/www.dikart.ru_Dp_35_36mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/9ca/0ettpzq228e4h0nkkq4a31w9jz3jzqan/www.dikart.ru_Dp_35_36mm_FBX.rar"
+    }
+  },
+  "porezka-013": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/25f/ha111e7zfkfidy84o6b1k249fei00l32/www.dikart.ru_Dp_158_40x32mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/bfb/lhjqurjemcn9iwn5rvym0mfp0wuyoiub/www.dikart.ru_Dp_158_40x32mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/a64/tr1yqufllysl8iq3ggm1c4rri86m65xe/www.dikart.ru_Dp_158_40Hx32mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/395/16jdoi1bo9b755fpkole3ytojnz80cj6/www.dikart.ru_Dp_158_40x32mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/5ec/ky2we7p4w0w99kkosrzvi9jsoafb57dd/www.dikart.ru_Dp_158_40x32mm_FBX.rar"
+    }
+  },
+  "porezka-014": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/430/5ldh33ulbst6pgjair00fenokhw45j01/www.dikart.ru_Dp_102_50Hx29mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/33b/l577b068je77jdxlupjhe5kbgi82bsxu/www.dikart.ru_Dp_102_50Hx29mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/716/qrlildi89tgrv9pykrfc0f3it5xade6f/www.dikart.ru_Dp_102_50Hx29mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/96c/2sc5418crnbkiyqg1rmkn1n63f84h3wu/www.dikart.ru_Dp_102_50Hx29mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/45a/r8njtg5rjr8a3mvt23y1rgn9mb6kt0fs/www.dikart.ru_Dp_102_50Hx29mm_FBX.rar"
+    }
+  },
+  "porezka-015": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/00a/qyx8kxo1culatdv1njbzg56terj9yjxu/www.dikart.ru_Dp_113_40x35mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ca8/49zov6wcrj9cr48qoxvbogaxwgix4ay4/www.dikart.ru_Dp_113_40x35mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/2b0/aj538uelrn6o22pihh1pfnc1q4urx8xd/www.dikart.ru_Dp_113_40x35mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/100/7zyk5nud7qnjbjk752i5qfgl470hzwdx/www.dikart.ru_Dp_113_40x35mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/33e/jmh67vhqje6j9e55glrwz5ailevz99rc/www.dikart.ru_Dp_113_40x35mm_FBX.rar"
+    }
+  },
+  "porezka-016": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/91b/7i37u47uigca22adrpcg1hkr5qadi6tt/www.dikart.ru_Dp_89_48Hx27mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/a65/gg194wptf8aog9534wg3igcyv96gkbie/www.dikart.ru_Dp_89_48Hx27mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/eed/kx79y78a62xsgs35wkzz8c06f9ibmf4w/www.dikart.ru_Dp_89_48Hx27mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/1d3/tshr2ooz5gl35scat1juqiua7hixu3pw/www.dikart.ru_Dp_89_48Hx27mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/fca/0x4n98xpih99fr4ezasbp6v9l249pe29/www.dikart.ru_Dp_89_48Hx27mm_FBX.rar"
+    }
+  },
+  "porezka-017": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/013/nu6pllo27a6evoocs395gvlxzcot79rw/www.dikart.ru_Dp_10_53Hx20mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/e5e/fxf3b3oeh2967n9w81eoejh4h07dbkgy/www.dikart.ru_Dp_10_53Hx20mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/784/uc8a3aaeoxh2pi7x7xhtlmdmfxw012wc/www.dikart.ru_Dp_10_53Hx20mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/a8d/5p5s1tuwq53c4g116gbwzklv0jm0i4yp/www.dikart.ru_Dp_10_53Hx20mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/6ad/w48iscb5t69oz7amyw4pyt5tnax04cgw/www.dikart.ru_Dp_10_53Hx20mm_FBX.rar"
+    }
+  },
+  "porezka-018": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/e3a/24nitdxgkqwr0ehxtvvoduhg0l55q77w/www.dikart.ru_Dp_8_30Hx20mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/ade/gxkj743impf3o8g0p9998zv3fvlvr0xx/www.dikart.ru_Dp_8_30Hx20mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/8d2/6u5x8sy1fz4qrpepqimm1hl69hs75pwy/www.dikart.ru_Dp_8_30Hx20mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/96e/g6h3wbnnggvwm71ypzljmrap0oflaait/www.dikart.ru_Dp_8_30Hx20mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/5e6/pi4cthjt1jco634uq0h1gf4p9l5pd3go/www.dikart.ru_Dp_8_30Hx20mm_FBX.rar"
+    }
+  },
+  "porezka-019": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/b18/vkymki6esxq53y2uhhcil4efpfbt3w3e/www.dikart.ru_Dp_105_49mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/9a1/tk2kntad3ezbz2uxirw4d0ug2hj9k0y3/www.dikart.ru_Dp_105_49mm_MAX.rar",
+      "obj": "https://dikart.ru/upload/iblock/b6f/4704ivv2p8o8fj4anumh63xxzi2081a3/www.dikart.ru_Dp_105_49mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/3e0/g40py39xhuht3ato1dpxe8m75x8fvq12/www.dikart.ru_Dp_105_49mm_FBX.rar"
+    }
+  },
+  "porezka-020": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/6e3/0791i8bi888mfbazerkgo7s0ehw756x3/www.dikart.ru_Dp_96_37x27mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/be1/athla1nym2osmkpa4s7v05d14fw75n82/www.dikart.ru_Dp_96_37x27mm_MAX.rar",
+      "obj": "https://dikart.ru/upload/iblock/97d/9c12v75vhofqneseo3f8ene9vht3e7ei/www.dikart.ru_Dp_96_37x27mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/f45/y85wjk2ty0rxxzthyixzx24a5xta0b0q/www.dikart.ru_Dp_96_37x27mm_FBX.rar"
+    }
+  },
+  "porezka-021": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/8d8/4g0q606hat442b7eeeyp6tjn6pq09cda/www.dikart.ru_Dp_3_36x18mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/95e/po50l7tkglu9db9h2up4urfvj0zn30k2/www.dikart.ru_Dp_3_36x18mm_MAX.rar",
+      "obj": "https://dikart.ru/upload/iblock/34a/u5ms5pw2w2yyb68lbtnqivy0f2xekzou/www.dikart.ru_Dp_3_36x18mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/cf9/pdxomxu1gpsyco2ca4alnz8a7l0rs2kw/www.dikart.ru_Dp_3_36x18mm_FBX.rar"
+    }
+  },
+  "porezka-022": {
+    "model": true,
+    "formats": [
+      "3ds",
+      "max",
+      "dwg",
+      "obj",
+      "fbx"
+    ],
+    "externalUrls": {
+      "3ds": "https://dikart.ru/upload/iblock/2f5/0i3w72awfuz2t43b33hpxop3ns8uezcg/www.dikart.ru_Dp_104_51Hx13mm_3DS.rar",
+      "max": "https://dikart.ru/upload/iblock/e47/1dqcpk6wulqi5fybyjmlwux3rcet6hay/www.dikart.ru_Dp_104_51Hx13mm_MAX.rar",
+      "dwg": "https://dikart.ru/upload/iblock/7dd/xdcjz63bi3bevg4erxqsmnahdo5r5prr/www.dikart.ru_Dp_104_51Hx13mm_DWG2D.rar",
+      "obj": "https://dikart.ru/upload/iblock/76b/81m4v2j0ka8s7t448hq1qrk11uf5lh2b/www.dikart.ru_Dp_104_51Hx13mm_OBJ.rar",
+      "fbx": "https://dikart.ru/upload/iblock/9db/f9ye3xxlaz2khcmhmwzgbh53badabz4l/www.dikart.ru_Dp_104_51Hx13mm_FBX.rar"
+    }
+  }
+}
