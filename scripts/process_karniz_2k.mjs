@@ -56,7 +56,9 @@ function walkDir(dir) {
   return results;
 }
 
-for (let i = 1; i <= total; i++) {
+// Eslatma: Karniz_001.rar..Karniz_005.rar arxivlarida 3D dizayner orqa burchakni kesmasdan (tekis)
+// va profillarni bittaga surib render qilgani sababli, 001..005 uchun kesilgan burchakli 2K rasmlar saqlanadi.
+for (let i = 6; i <= total; i++) {
   const padNum = String(i).padStart(3, '0');
   const kod = `karniz-${padNum}`;
   const rarName = `Karniz_${padNum}.rar`;

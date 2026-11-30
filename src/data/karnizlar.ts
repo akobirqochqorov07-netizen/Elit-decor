@@ -79,8 +79,8 @@ export const allKarnizlar: KarnizItem[] = raw.mahsulotlar.map((m) => {
         korsatiladigan_kod: toDisplayKod(m.kod),
         katalog_slug: m.papka,
         katalog_nomi: m.katalog,
-        rasm_kok: `/images/karnizlar/${m.kok_fon}`,
-        rasm_oq: `/images/karnizlar/${m.oq_fon}`,
+        rasm_kok: `/images/karnizlar/${m.kok_fon}?v=2k3`,
+        rasm_oq: `/images/karnizlar/${m.oq_fon}?v=2k3`,
         balandlik_nisbati: m.balandlik_nisbati,
         narx_pm,
         ombor_pm: null,
@@ -199,12 +199,12 @@ export function getGallerySlides(item: KarnizItem): { thumb: string; full: strin
         ];
     }
     return [
-        { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp` },
+        { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3` },
         {
             thumb: item.rasm_oq,
             full: item.kod === 'karniz-001'
-                ? '/images/karnizlar/_bej/karniz-001.webp'
-                : `/images/karnizlar/_cutout/${item.kod}.webp`,
+                ? '/images/karnizlar/_bej/karniz-001.webp?v=2k3'
+                : `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3`,
         },
     ];
 }
@@ -213,7 +213,7 @@ export function getGallerySlides(item: KarnizItem): { thumb: string; full: strin
 export function getProfilSrc(kod: string): string {
     return kod.startsWith('bortkarniz-')
         ? `/images/bortkarnizlar/_profil/${kod}.webp`
-        : `/images/karnizlar/_profil/${kod}.webp`;
+        : `/images/karnizlar/_profil/${kod}.webp?v=2k3`;
 }
 
 /** Slug bo'yicha katalog topish */
@@ -315,5 +315,5 @@ export function getModel3dOrbit(kod: string): string | undefined {
 
 export function getModel3dUrl(kod: string): string | null {
     if (!files[kod]?.model) return null;
-    return `/products/${kod}/model.glb`;
+    return `/products/${kod}/model.glb?v=2k3`;
 }

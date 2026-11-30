@@ -13,44 +13,28 @@
   "karniz-002": {
     "model": true,
     "formats": [
-      "3ds",
-      "max",
-      "dwg",
       "obj",
-      "fbx",
       "stl"
     ]
   },
   "karniz-003": {
     "model": true,
     "formats": [
-      "3ds",
-      "max",
-      "dwg",
       "obj",
-      "fbx",
       "stl"
     ]
   },
   "karniz-004": {
     "model": true,
     "formats": [
-      "3ds",
-      "max",
-      "dwg",
       "obj",
-      "fbx",
       "stl"
     ]
   },
   "karniz-005": {
     "model": true,
     "formats": [
-      "3ds",
-      "max",
-      "dwg",
       "obj",
-      "fbx",
       "stl"
     ]
   },
@@ -112,11 +96,7 @@
   "karniz-011": {
     "model": true,
     "formats": [
-      "3ds",
-      "max",
-      "dwg",
       "obj",
-      "fbx",
       "stl"
     ]
   },

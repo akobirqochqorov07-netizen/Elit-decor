@@ -95,7 +95,7 @@ function KarnizGallery({
     const [lightboxOpen, setLightboxOpen] = useState(false);
 
     // Shaffof 2K cutout (karniz-001 uchun _bej yoki _cutout)
-    const cutoutSrc = kod === 'karniz-001' ? '/images/karnizlar/_bej/karniz-001.webp' : slides[0].full;
+    const cutoutSrc = kod === 'karniz-001' ? '/images/karnizlar/_bej/karniz-001.webp?v=2k3' : slides[0].full;
     const rasms = [cutoutSrc, cutoutSrc];
     const beige = active === 1;
 
