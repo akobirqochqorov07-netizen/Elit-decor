@@ -201,6 +201,8 @@
   },
   "VirtualShowroom": {
     "hero_title": "Virtual Showroom",
+    "description": "Elit Dekor 3D Virtual Showroom — explore our products and interior solutions in an interactive 360° format.",
+    "loading": "Loading 3D Virtual Showroom...",
     "coming_soon": "Coming Soon",
     "coming_soon_desc": "The Elit Dekor 3D Virtual Showroom is currently in development. It will be launched soon in full interactive format.",
     "back_to_home": "Back to Home"
