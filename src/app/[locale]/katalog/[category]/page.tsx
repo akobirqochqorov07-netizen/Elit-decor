@@ -1,28 +1,27 @@
 import React, { Suspense } from 'react';
 import Image from 'next/image';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import KarnizCatalogListing from '@/components/karnizlar/KarnizCatalogListing';
 import { isValidBolim, getBolimNomi } from '@/data/karnizlar';
+import brand from '@/lib/brand';
 import { getTranslations } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 
+type ComingSoonTitleKey = 'moldinglar_title';
+type ComingSoonDescKey = 'in_production_desc';
+
 interface CategoryConfig {
-    titleKey: string;
+    titleKey: ComingSoonTitleKey;
     image: string;
-    descKey: string;
+    descKey: ComingSoonDescKey;
 }
 
 const COMING_SOON_CATEGORIES: Record<string, CategoryConfig> = {
     moldinglar: {
         titleKey: 'moldinglar_title',
         image: '/images/categories/moldinglar.jpg',
-        descKey: 'in_production_desc',
-    },
-    porezkalar: {
-        titleKey: 'porezkalar_title',
-        image: '/images/categories/porezkalar.jpg',
         descKey: 'in_production_desc',
     },
 };
@@ -45,8 +44,8 @@ export async function generateMetadata({
     if (!cat) return { title: 'Katalog | Elit Dekor' };
 
     return {
-        title: `${t(cat.titleKey as any)} | Elit Dekor`,
-        description: t(cat.descKey as any),
+        title: `${t(cat.titleKey)} | Elit Dekor`,
+        description: t(cat.descKey),
     };
 }
 
@@ -69,7 +68,7 @@ export default async function CategoryPage({
     if (!cat) notFound();
 
     const t = await getTranslations({ locale, namespace: 'CatalogHub' });
-    const categoryTitle = t(cat.titleKey as any);
+    const categoryTitle = t(cat.titleKey);
 
     return (
         <div className="min-h-screen flex flex-col bg-white text-gray-900">
@@ -79,11 +78,11 @@ export default async function CategoryPage({
                 <div className="max-w-6xl mx-auto px-4 sm:px-6 py-6 sm:py-10">
                     {/* Breadcrumbs */}
                     <nav className="flex items-center text-sm mb-6 text-gray-500">
-                        <Link href={`/${locale}`} className="hover:text-black transition-colors">
+                        <Link href="/" className="hover:text-black transition-colors">
                             {t('breadcrumb_home')}
                         </Link>
                         <span className="mx-2 text-gray-300">/</span>
-                        <Link href={`/${locale}/katalog`} className="hover:text-black transition-colors">
+                        <Link href="/katalog/" className="hover:text-black transition-colors">
                             {t('breadcrumb_catalog')}
                         </Link>
                         <span className="mx-2 text-gray-300">/</span>
@@ -103,7 +102,7 @@ export default async function CategoryPage({
                         </div>
 
                         <Link
-                            href={`/${locale}/katalog`}
+                            href="/katalog/"
                             className="inline-flex items-center gap-1.5 text-xs text-gray-500 hover:text-black font-medium transition-colors"
                         >
                             <span>←</span>
@@ -130,13 +129,13 @@ export default async function CategoryPage({
                         <div className="space-y-5">
                             <div>
                                 <span className="text-xs uppercase tracking-widest text-[#E8D39E] font-mono">
-                                    Elit Dekor · Ganch San’ati
+                                    {t('eyebrow')}
                                 </span>
                                 <h2 className="text-2xl sm:text-3xl font-serif mt-1 text-white">
-                                    {categoryTitle} to‘plami
+                                    {t('collection_title', { title: categoryTitle })}
                                 </h2>
                                 <p className="text-sm text-gray-300 font-light mt-3 leading-relaxed">
-                                    {t(cat.descKey as any)}
+                                    {t(cat.descKey)}
                                 </p>
                             </div>
 
@@ -144,38 +143,38 @@ export default async function CategoryPage({
                             <div className="space-y-2.5 pt-3 border-t border-white/10 text-xs sm:text-sm text-gray-200">
                                 <div className="flex items-center gap-2.5">
                                     <span className="text-[#E8D39E]">✔</span>
-                                    <span>100% Sof Samarqand ganchi (mustahkam va ekologik toza)</span>
+                                    <span>{t('check_1')}</span>
                                 </div>
                                 <div className="flex items-center gap-2.5">
                                     <span className="text-[#E8D39E]">✔</span>
-                                    <span>Yong‘in xavfsizligi A1 klass (yonmaydigan tabiiy mineral)</span>
+                                    <span>{t('check_2')}</span>
                                 </div>
                                 <div className="flex items-center gap-2.5">
                                     <span className="text-[#E8D39E]">✔</span>
-                                    <span>Maxsus o‘lcham va loyihalar bo‘yicha individual quyish</span>
+                                    <span>{t('check_3')}</span>
                                 </div>
                                 <div className="flex items-center gap-2.5">
                                     <span className="text-[#E8D39E]">✔</span>
-                                    <span>3D Max, DWG va OBJ arxitektura chizmalari taqdim etiladi</span>
+                                    <span>{t('check_4')}</span>
                                 </div>
                             </div>
 
                             {/* Actions */}
                             <div className="pt-3 flex flex-wrap gap-3">
                                 <a
-                                    href="tel:+998979200709"
+                                    href={brand.phoneHref}
                                     className="px-6 py-3 rounded-full bg-gradient-to-r from-[#D4AF37] to-[#B38F52] hover:brightness-110 text-black font-semibold text-xs sm:text-sm tracking-wide transition-all shadow-lg flex items-center gap-2"
                                 >
                                     <span>📞</span>
-                                    <span>+998 97 920 07 09</span>
+                                    <span>{brand.phone}</span>
                                 </a>
                                 <a
-                                    href="https://t.me/elitdecor_uz"
+                                    href={brand.social.telegram}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     className="px-6 py-3 rounded-full bg-white/10 hover:bg-white/20 text-white font-medium text-xs sm:text-sm border border-white/20 transition-all"
                                 >
-                                    Telegram orqali so‘rash
+                                    {t('ask_telegram')}
                                 </a>
                             </div>
                         </div>

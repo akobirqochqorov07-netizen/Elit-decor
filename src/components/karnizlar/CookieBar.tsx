@@ -4,6 +4,7 @@
  * localStorage ga eslab qoladi, bosilgach yo'qoladi.
  */
 import { useState, useEffect } from 'react';
+import { Link } from '@/navigation';
 
 const COOKIE_KEY = 'ed_cookie_accepted';
 
@@ -32,9 +33,9 @@ export default function CookieBar() {
         >
             <p className="text-sm text-gray-600 flex-1 min-w-[200px]">
                 Veb-saytimiz to&apos;g&apos;ri ishlashi uchun cookie fayllaridan foydalanamiz.{' '}
-                <a href="/privacy" className="underline" style={{ color: 'var(--ed-green)' }}>
+                <Link href="/about/" className="underline" style={{ color: 'var(--ed-green)' }}>
                     Maxfiylik siyosati
-                </a>
+                </Link>
             </p>
             <button
                 onClick={handleAccept}

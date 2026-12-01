@@ -279,8 +279,6 @@ function InfoPanel({
     olcham,
     material,
     balandlik,
-    kenglik,
-    ogirlik,
     unitLabel,
 }: {
     nomi: string;
@@ -291,8 +289,6 @@ function InfoPanel({
     olcham: string;
     material: string;
     balandlik: number | null;
-    kenglik: number | null;
-    ogirlik: number | null;
     unitLabel: string;
 }) {
     const t = useTranslations('ProductDetail');
@@ -547,11 +543,14 @@ function DownloadsBlock({ kod }: { kod: string }) {
                             </div>
                         );
                     }
+                    const isExternal = href.startsWith('http://') || href.startsWith('https://');
                     return (
                         <a
                             key={ext}
                             href={href}
-                            download
+                            {...(isExternal
+                                ? { target: '_blank', rel: 'noopener noreferrer' }
+                                : { download: true })}
                             className="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity"
                             title={t('download_title_fmt', { ext: ext.toUpperCase() })}
                         >
@@ -749,8 +748,6 @@ function KarnizDetailPageInner({ slug, kod, bolim }: { slug: string; kod: string
                             olcham={olcham}
                             material={item.material}
                             balandlik={item.balandlik_mm}
-                            kenglik={item.kenglik_mm}
-                            ogirlik={item.ogirlik_kg}
                             unitLabel={unitLabel}
                         />
 

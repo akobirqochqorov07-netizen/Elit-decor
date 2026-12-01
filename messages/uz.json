@@ -660,6 +660,13 @@
     "coming_soon_badge": "Tez kunda",
     "in_production_desc": "Ushbu bo‘limdagi ganch mahsulotlari katalogga kiritilmoqda. Buyurtma berish yoki to‘liq assortimentni bilish uchun mutaxassisimizga murojaat qiling.",
     "contact_consult": "Konsultatsiya olish",
-    "back_to_catalog": "Barcha bo‘limlar"
+    "back_to_catalog": "Barcha bo‘limlar",
+    "eyebrow": "Elit Dekor · Ganch san’ati",
+    "collection_title": "{title} to‘plami",
+    "check_1": "100% Sof Samarqand ganchi (mustahkam va ekologik toza)",
+    "check_2": "Yong‘in xavfsizligi A1 klass (yonmaydigan tabiiy mineral)",
+    "check_3": "Maxsus o‘lcham va loyihalar bo‘yicha individual quyish",
+    "check_4": "3D Max, DWG va OBJ arxitektura chizmalari taqdim etiladi",
+    "ask_telegram": "Telegram orqali so‘rash"
   }
 }

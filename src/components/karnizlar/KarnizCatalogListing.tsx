@@ -106,8 +106,18 @@ export default function KarnizCatalogListing({ initialGroup = 'all', bolim = 'ka
                 break;
             case 'dim_asc':
                 sorted.sort((a, b) => {
-                    const maxDimA = Math.max(a.balandlik_mm || 0, a.kenglik_mm || 0);
-                    const maxDimB = Math.max(b.balandlik_mm || 0, b.kenglik_mm || 0);
+                    const maxDimA = Math.max(
+                        a.balandlik_mm || 0,
+                        a.kenglik_mm || 0,
+                        a.diametr_mm || 0,
+                        a.eni_mm || 0
+                    );
+                    const maxDimB = Math.max(
+                        b.balandlik_mm || 0,
+                        b.kenglik_mm || 0,
+                        b.diametr_mm || 0,
+                        b.eni_mm || 0
+                    );
                     if (maxDimA === 0 && maxDimB === 0) return 0;
                     if (maxDimA === 0) return 1;
                     if (maxDimB === 0) return -1;
