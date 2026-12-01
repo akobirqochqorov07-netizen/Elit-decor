@@ -1,11 +1,36 @@
 /**
- * GET /api/telegram-check — Telegram sozlamalari to'g'rimi, aniq ko'rsatadi.
- * Hech qanday maxfiy qiymat qaytarmaydi (token ham, chat ID ham ko'rsatilmaydi).
+ * GET /api/telegram-check — Telegram sozlamalarini tekshirish uchun diagnostika endpointi.
+ *
+ * Production muhitida yopiq: faqat `TELEGRAM_CHECK_SECRET` environment o'zgaruvchisi
+ * va mos `Authorization: Bearer <secret>` sarlavhasi bilan ishlaydi, aks holda 404 qaytaradi.
  */
-import { NextResponse } from 'next/server';
+import crypto from 'node:crypto';
+import { NextRequest, NextResponse } from 'next/server';
 import { getTelegramConfig } from '@/lib/telegram';
+import { createRateLimiter, getClientIp } from '@/lib/rateLimit';
 
 export const dynamic = 'force-dynamic';
+
+const isRateLimited = createRateLimiter(5, 60_000);
+
+function isAuthorized(req: NextRequest): boolean {
+    if (process.env.NODE_ENV !== 'production') {
+        return true;
+    }
+
+    const secret = (process.env.TELEGRAM_CHECK_SECRET ?? '').trim();
+    if (secret.length < 16) return false;
+
+    const authHeader = req.headers.get('authorization') ?? '';
+    const match = authHeader.match(/^Bearer\s+(.+)$/i);
+    if (!match) return false;
+
+    const provided = Buffer.from(match[1].trim());
+    const expected = Buffer.from(secret);
+    if (provided.length !== expected.length) return false;
+
+    return crypto.timingSafeEqual(provided, expected);
+}
 
 async function tg(token: string, method: string, query = '') {
     const r = await fetch(`https://api.telegram.org/bot${token}/${method}${query}`, {
@@ -15,24 +40,22 @@ async function tg(token: string, method: string, query = '') {
     return { ok: r.ok && data?.ok === true, data, status: r.status };
 }
 
-export async function GET(): Promise<NextResponse> {
+export async function GET(req: NextRequest): Promise<NextResponse> {
+    if (!isAuthorized(req)) {
+        return NextResponse.json({ error: 'Not Found' }, { status: 404 });
+    }
+
+    if (isRateLimited(getClientIp(req))) {
+        return NextResponse.json({ error: 'Too Many Requests' }, { status: 429 });
+    }
+
     const { token, chatIds } = getTelegramConfig();
 
-    // Nomlari TELEGRAM / BOT / CHAT so'zlarini o'z ichiga olgan o'zgaruvchilar (faqat nomlar, qiymat emas)
-    const envNamesSeen = Object.keys(process.env).filter((k) => /TELEGRAM|BOT|CHAT/i.test(k));
-
     const result: Record<string, unknown> = {
-        deployment: {
-            env: process.env.VERCEL_ENV ?? 'local',
-            commit: (process.env.VERCEL_GIT_COMMIT_SHA ?? '').slice(0, 7) || null,
-            branch: process.env.VERCEL_GIT_COMMIT_REF ?? null,
-        },
-        envNamesSeen,
         tokenSet: token.length > 0,
         tokenLooksOk: /^\d{6,}:[A-Za-z0-9_-]{30,}$/.test(token),
         chatIdCount: chatIds.length,
         tokenValid: false,
-        botUsername: null,
         chats: [] as unknown[],
     };
 
@@ -40,8 +63,7 @@ export async function GET(): Promise<NextResponse> {
         try {
             const me = await tg(token, 'getMe');
             result.tokenValid = me.ok;
-            result.botUsername = me.ok ? (me.data.result?.username ?? null) : null;
-            if (!me.ok) result.telegramError = me.data?.description ?? `HTTP ${me.status}`;
+            if (!me.ok) result.telegramError = `HTTP ${me.status}`;
 
             if (me.ok) {
                 const chats = [];
@@ -50,9 +72,7 @@ export async function GET(): Promise<NextResponse> {
                     const r = await tg(token, 'getChat', `?chat_id=${encodeURIComponent(id)}`);
                     chats.push({
                         n: i + 1,
-                        format: /^-?\d+$/.test(id) ? 'raqam' : id.startsWith('@') ? '@username' : 'NOTO\'G\'RI',
                         reachable: r.ok,
-                        error: r.ok ? null : (r.data?.description ?? `HTTP ${r.status}`),
                     });
                 }
                 result.chats = chats;
@@ -63,23 +83,7 @@ export async function GET(): Promise<NextResponse> {
     }
 
     const chats = result.chats as { reachable: boolean }[];
-    const anyChatOk = chats.some((c) => c.reachable);
-    result.ready = result.tokenValid === true && anyChatOk;
-
-    // Odam tilida xulosa (birinchi topilgan muammo)
-    let hint = 'Hammasi tayyor. Forma yuborib ko\'ring.';
-    if (!token && envNamesSeen.length === 0) {
-        hint = "Bu deploy'da Telegram o'zgaruvchilari umuman yo'q. Vercel'da qo'shgandan KEYIN Redeploy qiling yoki yangi deploy kuting.";
-    } else if (!token) {
-        hint = "TELEGRAM_BOT_TOKEN nomi topilmadi. Topilgan nomlar: " + envNamesSeen.join(', ') + ". Nomni aynan TELEGRAM_BOT_TOKEN qiling.";
-    } else if (chatIds.length === 0) {
-        hint = "TELEGRAM_CHAT_ID topilmadi yoki bo'sh. Nomni va qiymatni tekshiring.";
-    } else if (!result.tokenValid) {
-        hint = "Token Telegram tomonidan qabul qilinmadi (" + String(result.telegramError ?? '?') + "). BotFather'dan yangi tokenni qayta nusxalang.";
-    } else if (!anyChatOk) {
-        hint = "Token to'g'ri, lekin chat ID ishlamayapti. Chat ID noto'g'ri yoki botga o'sha chatdan /start yozilmagan (guruh bo'lsa, bot guruhga qo'shilmagan).";
-    }
-    result.hint = hint;
+    result.ready = result.tokenValid === true && chats.some((c) => c.reachable);
 
     return NextResponse.json(result, { headers: { 'Cache-Control': 'no-store' } });
 }

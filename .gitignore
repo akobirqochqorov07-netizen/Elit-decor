@@ -46,3 +46,6 @@ turbo/
 *.rar
 *.zip
 *.tar.gz
+
+# Local AI / IDE specs
+.kiro/

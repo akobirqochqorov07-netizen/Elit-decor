@@ -4,73 +4,68 @@
 
 import { NextRequest, NextResponse } from 'next/server';
 import { escHtml, sendTelegram, tashkentTime } from '@/lib/telegram';
+import { asCleanString, createRateLimiter, getClientIp, sanitizePageUrl } from '@/lib/rateLimit';
 
-const rateLimitMap = new Map<string, { count: number; resetAt: number }>();
-const RATE_LIMIT_MAX = 5;
-const RATE_LIMIT_WINDOW_MS = 60_000;
-
-function isRateLimited(ip: string): boolean {
-    const now = Date.now();
-    const entry = rateLimitMap.get(ip);
-    if (!entry || now > entry.resetAt) {
-        rateLimitMap.set(ip, { count: 1, resetAt: now + RATE_LIMIT_WINDOW_MS });
-        return false;
-    }
-    if (entry.count >= RATE_LIMIT_MAX) return true;
-    entry.count++;
-    return false;
-}
+const isRateLimited = createRateLimiter(5, 60_000);
 
 export async function POST(req: NextRequest): Promise<NextResponse> {
-    const ip =
-        req.headers.get('x-forwarded-for')?.split(',')[0]?.trim() ??
-        req.headers.get('x-real-ip') ??
-        'unknown';
-
-    if (isRateLimited(ip)) {
+    if (isRateLimited(getClientIp(req))) {
         return NextResponse.json({ error: "Juda ko'p so'rov. Biroz kuting." }, { status: 429 });
     }
 
-    let body: {
-        ism?: string;
-        telefon?: string;
-        email?: string;
-        izoh?: string;
-        website?: string;
-        sahifa_url?: string;
-        manba?: string;
-    };
+    let rawBody: unknown;
     try {
-        body = await req.json();
+        rawBody = await req.json();
     } catch {
         return NextResponse.json({ error: "Noto'g'ri so'rov formati" }, { status: 400 });
     }
 
-    if (body.website && body.website.trim().length > 0) {
+    if (!rawBody || typeof rawBody !== 'object' || Array.isArray(rawBody)) {
+        return NextResponse.json({ error: "Noto'g'ri so'rov formati" }, { status: 400 });
+    }
+
+    const body = rawBody as Record<string, unknown>;
+
+    // Honeypot
+    if (typeof body.website === 'string' && body.website.trim().length > 0) {
         return NextResponse.json({ ok: true });
     }
 
-    const ism = (body.ism ?? '').trim();
-    const telefon = (body.telefon ?? '').trim();
-    if (ism.length < 2) {
+    const ism = asCleanString(body.ism, 101);
+    const telefon = asCleanString(body.telefon, 30);
+    const email = asCleanString(body.email, 120);
+    const izoh = asCleanString(body.izoh, 1001);
+    const manba = asCleanString(body.manba, 80) || 'Aloqa formasi';
+    const sahifaUrl = sanitizePageUrl(body.sahifa_url);
+
+    if (ism.length < 2 || ism.length > 100) {
         return NextResponse.json({ error: "Ism noto'g'ri" }, { status: 422 });
     }
-    if (telefon.length < 7) {
+
+    const digitsOnly = telefon.replace(/\D/g, '');
+    if (digitsOnly.length < 7 || digitsOnly.length > 15) {
         return NextResponse.json({ error: "Telefon noto'g'ri" }, { status: 422 });
     }
 
-    const manba = (body.manba ?? 'Aloqa formasi').slice(0, 80);
+    if (email.length > 0 && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        return NextResponse.json({ error: "Email formati noto'g'ri" }, { status: 422 });
+    }
+
+    if (izoh.length > 1000) {
+        return NextResponse.json({ error: 'Izoh juda uzun' }, { status: 422 });
+    }
+
     const message = `💬 <b>MUROJAAT</b> (oddiy so'rov, buyurtma emas)
 📍 Manba: ${escHtml(manba)}
 👤 Ism: ${escHtml(ism)}
-📞 Telefon: ${escHtml(telefon)}${body.email ? `\n✉️ Email: ${escHtml(body.email)}` : ''}${body.izoh ? `\n💬 Izoh: ${escHtml(body.izoh)}` : ''}
-🕒 Vaqt: ${tashkentTime()}${body.sahifa_url ? `\n🌐 Sahifa: ${escHtml(body.sahifa_url)}` : ''}`;
+📞 Telefon: ${escHtml(telefon)}${email ? `\n✉️ Email: ${escHtml(email)}` : ''}${izoh ? `\n💬 Izoh: ${escHtml(izoh)}` : ''}
+🕒 Vaqt: ${tashkentTime()}${sahifaUrl ? `\n🌐 Sahifa: ${escHtml(sahifaUrl)}` : ''}`;
 
     const sent = await sendTelegram(message);
     if (!sent.ok) {
         console.error(`[lead] Telegram xato (${sent.reason})`);
         return NextResponse.json(
-            { error: "Yuborib bo'lmadi. Qayta urinib ko'ring.", code: sent.reason },
+            { error: "Yuborib bo'lmadi. Qayta urinib ko'ring." },
             { status: sent.reason === 'config' ? 503 : 502 }
         );
     }
