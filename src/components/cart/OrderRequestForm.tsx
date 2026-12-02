@@ -5,7 +5,7 @@
  * Bot tokenini FRONTENDGA CHIQARMAYDI — /api/order orqali yubоradi.
  */
 import React, { useState } from 'react';
-import { useTranslations } from 'next-intl';
+import { useLocale, useTranslations } from 'next-intl';
 import { useCart, CartItem } from '@/context/CartContext';
 import brand from '@/lib/brand';
 
@@ -31,6 +31,37 @@ export default function OrderRequestForm({
   variant = 'drawer',
 }: OrderRequestFormProps) {
   const t = useTranslations('OrderForm');
+  const rawLocale = useLocale();
+  const locale: 'uz' | 'ru' | 'en' = rawLocale === 'ru' || rawLocale === 'en' ? rawLocale : 'uz';
+  const ui = {
+    uz: {
+      successTitle: 'Buyurtmangiz qabul qilindi!',
+      orderNum: 'Raqam:',
+      successDesc: "Tez orada siz bilan bog'lanamiz.",
+      sendErr: "Yuborib bo'lmadi",
+      retryOrCall: "Qayta urinib ko'ring yoki qo'ng'iroq qiling:",
+      emailOpt: '(ixtiyoriy)',
+      agreeText: "Shaxsiy ma'lumotlarni qayta ishlashga roziman",
+    },
+    ru: {
+      successTitle: 'Ваш заказ принят!',
+      orderNum: 'Номер:',
+      successDesc: 'Мы свяжемся с вами в ближайшее время.',
+      sendErr: 'Не удалось отправить',
+      retryOrCall: 'Попробуйте ещё раз или позвоните:',
+      emailOpt: '(необязательно)',
+      agreeText: 'Согласен на обработку персональных данных',
+    },
+    en: {
+      successTitle: 'Your order has been received!',
+      orderNum: 'Order #:',
+      successDesc: 'We will contact you shortly.',
+      sendErr: 'Failed to send',
+      retryOrCall: 'Please try again or call:',
+      emailOpt: '(optional)',
+      agreeText: 'I agree to the processing of personal data',
+    },
+  }[locale];
   const { items, clearCart } = useCart();
 
   const [ism, setIsm] = useState('');
@@ -51,8 +82,10 @@ export default function OrderRequestForm({
       const local = digits.slice(3);
       if (local.length <= 2) formatted += `(${local}`;
       else if (local.length <= 5) formatted += `(${local.slice(0, 2)}) ${local.slice(2)}`;
-      else if (local.length <= 7) formatted += `(${local.slice(0, 2)}) ${local.slice(2, 5)}-${local.slice(5)}`;
-      else formatted += `(${local.slice(0, 2)}) ${local.slice(2, 5)}-${local.slice(5, 7)}-${local.slice(7, 9)}`;
+      else if (local.length <= 7)
+        formatted += `(${local.slice(0, 2)}) ${local.slice(2, 5)}-${local.slice(5)}`;
+      else
+        formatted += `(${local.slice(0, 2)}) ${local.slice(2, 5)}-${local.slice(5, 7)}-${local.slice(7, 9)}`;
     }
     setTelefon(formatted);
   };
@@ -71,17 +104,17 @@ export default function OrderRequestForm({
     // Savat tekshiruvi
     const cartItems: CartItem[] = singleItem
       ? [
-        {
-          id: singleItem.kod,
-          title: singleItem.nomi,
-          price: null,
-          quantity: singleItem.miqdor,
-          imgSrc: '',
-          unit: 'p.m.',
-          sku: singleItem.kod,
-          katalog: singleItem.katalog,
-        },
-      ]
+          {
+            id: singleItem.kod,
+            title: singleItem.nomi,
+            price: null,
+            quantity: singleItem.miqdor,
+            imgSrc: '',
+            unit: 'p.m.',
+            sku: singleItem.kod,
+            katalog: singleItem.katalog,
+          },
+        ]
       : items;
 
     if (cartItems.length === 0) newErrors.cart = t('err_cart_empty');
@@ -137,21 +170,16 @@ export default function OrderRequestForm({
   if (submitState === 'success') {
     return (
       <div className="text-center py-8 px-4">
-        <div
-          className="text-5xl mb-4"
-          style={{ color: 'var(--ed-green)' }}
-        >
+        <div className="text-5xl mb-4" style={{ color: 'var(--ed-green)' }}>
           ✓
         </div>
-        <p className="font-bold text-gray-900 text-lg mb-1">
-          Buyurtmangiz qabul qilindi!
-        </p>
+        <p className="font-bold text-gray-900 text-lg mb-1">{ui.successTitle}</p>
         {orderId && (
           <p className="text-sm text-gray-500 mb-2">
-            Raqam: <strong>#{orderId}</strong>
+            {ui.orderNum} <strong>#{orderId}</strong>
           </p>
         )}
-        <p className="text-sm text-gray-600">Tez orada siz bilan bog&apos;lanamiz.</p>
+        <p className="text-sm text-gray-600">{ui.successDesc}</p>
       </div>
     );
   }
@@ -177,7 +205,7 @@ export default function OrderRequestForm({
       )}
       {submitState === 'error' && (
         <div className="text-red-600 text-xs bg-red-50 border border-red-200 px-3 py-2 rounded">
-          Yuborib bo&apos;lmadi [{errCode}]. Qayta urinib ko&apos;ring yoki qo&apos;ng&apos;iroq qiling:{' '}
+          {ui.sendErr} [{errCode}]. {ui.retryOrCall}{' '}
           <a href={brand.phoneHref} className="font-semibold underline">
             {brand.phone}
           </a>
@@ -220,7 +248,7 @@ export default function OrderRequestForm({
       {isStandalone && (
         <div>
           <label className="block text-xs font-semibold text-gray-600 mb-1">
-            Email <span className="text-gray-400 font-normal">(ixtiyoriy)</span>
+            Email <span className="text-gray-400 font-normal">{ui.emailOpt}</span>
           </label>
           <input
             type="email"
@@ -257,9 +285,7 @@ export default function OrderRequestForm({
           className="mt-0.5 w-4 h-4 rounded flex-shrink-0"
           style={{ accentColor: 'var(--ed-green)' }}
         />
-        <span className="text-xs text-gray-500 leading-snug">
-          Shaxsiy ma&apos;lumotlarni qayta ishlashga roziman
-        </span>
+        <span className="text-xs text-gray-500 leading-snug">{ui.agreeText}</span>
       </label>
       {errors.agree && <p className="text-red-500 text-xs -mt-2">{errors.agree}</p>}
 

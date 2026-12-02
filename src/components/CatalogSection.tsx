@@ -1,7 +1,8 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
+import brand from '@/lib/brand';
 import { useTranslations } from 'next-intl';
 import { interiorCategories } from '@/data/catalog';
 
@@ -59,9 +60,9 @@ export default function CatalogSection({ title, categories, type }: CatalogSecti
             >
               <div className="flex flex-col items-center justify-center h-full p-4 text-center">
                 <img
-                  src="https://dikart.ru/local/templates/dikart-new/images/logo_white.png"
-                  alt="Дикарт"
-                  className="w-16 h-auto mb-3 opacity-70"
+                  src={brand.logoWhite}
+                  alt={brand.name}
+                  className="w-16 h-auto mb-3 opacity-80"
                 />
 
                 <p className="text-white text-xs mb-1">{t('more_categories')}</p>

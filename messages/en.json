@@ -150,7 +150,7 @@
     "form_panel_title": "Leave a Request",
     "form_panel_desc": "Have questions? Fill out the form and our managers will contact you shortly.",
     "address_name": "Showroom & Production",
-    "address_street": "Tashkent city (Showroom)",
+    "address_street": "Samarkand city (Showroom)",
     "address_hours": "Mon-Fri: 9:00 - 18:00\nSat: 10:00 - 15:00"
   },
   "Brand": {
@@ -251,7 +251,7 @@
       "d1": "We create unique interiors and facades based on your ideas",
       "d2": "Precise and clean installation by experienced craftsmen",
       "d3": "Professional on-site measurement and consultation",
-      "d4": "Fast and safe delivery across Tashkent and Uzbekistan"
+      "d4": "Fast and safe delivery across Samarkand and Uzbekistan"
     },
     "blog": {
       "subtitle": "Social Media",
@@ -271,7 +271,7 @@
       "desc": "Find answers to the most common questions here.",
       "q1": "How far in advance should I place an order?",
       "a1": "Small orders are usually ready in 3–5 business days. For large or custom projects, we recommend reaching out 2–3 weeks in advance.",
-      "q2": "Do you deliver outside of Tashkent?",
+      "q2": "Do you deliver outside of Samarkand?",
       "a2": "Yes, we deliver across Uzbekistan. Contact us to find out delivery costs and timelines.",
       "q3": "Do you provide a product warranty?",
       "a3": "Yes. All our products are made from 100% natural gypsum and come with a quality guarantee. If a defect is found, we will replace or fix it.",
@@ -296,7 +296,7 @@
       "questions_title": "Still have questions?",
       "questions_desc": "Fill out the form and we will contact you",
       "address_name": "Showroom & Production",
-      "address_street": "Tashkent city (Showroom)",
+      "address_street": "Samarkand city (Showroom)",
       "address_hours": "Mon-Fri: 9:00 - 18:00\nSat: 10:00 - 15:00",
       "phone_label": "Phone",
       "email_label": "Email",
@@ -331,7 +331,7 @@
     "adv2_desc": "Over 5000 product types for any interior and facade style",
     "adv3_title": "Full cycle",
     "adv3_desc": "Design, production, delivery, and installation under one roof",
-    "adv4_title": "20+ years experience",
+    "adv4_title": "8+ years experience",
     "adv4_desc": "Over 20 years in stucco market. Thousands of completed projects"
   },
   "CatalogSection": {

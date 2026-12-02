@@ -14,8 +14,7 @@ const articlesData = {
       title: "Interyerdagi gips moldinglar: makonni idrok etishni o'zgartiruvchi aksentlar",
       excerpt:
         "Hech e'tibor berganmisiz, bir xil o'lchamdagi ikki xonadan biri kengroq va balandroq, ikkinchisi esa torroq ko'rinadi? Sir har doim ham rejalashtirish yoki mebelda emas.",
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/90d/i1rtbo9r3pyme97ni11wxrtbyr3b2wtw/700_500_1/img_31.webp',
+      imgSrc: '/images/galereya1/thumb/dekor-001.webp',
       date: '2024-01-15',
       href: '/articles/1606558/',
     },
@@ -24,8 +23,7 @@ const articlesData = {
       title: 'Interyer uchun gips lepkani qanday tanlash kerak',
       excerpt:
         "Gips lepka — bu shunchaki bezak emas, bu har qanday xonani o'zgartiradigan san'at. Interyeringiz uchun lepkani qanday to'g'ri tanlashni aytib beramiz.",
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/1cc/jjyiic2agrpb3eobha3vuuvc6ftl2vv4/310_210_1/Rectangle-136-_1_.jpg',
+      imgSrc: '/images/galereya1/thumb/dekor-002.webp',
       date: '2024-01-10',
       href: '/articles/2/',
     },
@@ -34,7 +32,7 @@ const articlesData = {
       title: 'Gips va poliuretan: interyer uchun qaysi birini tanlash kerak',
       excerpt:
         "Ko'pchilik o'ylanadi: qaysi biri afzal — gipsmi yoki poliuretan? Aniq javob beramiz: gips barcha ko'rsatkichlar bo'yicha poliuretandan ustun turadi.",
-      imgSrc: 'https://dikart.ru/local/templates/dikart-new/images/img-20.png',
+      imgSrc: '/images/galereya1/thumb/dekor-003.webp',
       date: '2024-01-05',
       href: '/articles/3/',
     },
@@ -45,8 +43,7 @@ const articlesData = {
       title: 'Гипсовые молдинги в интерьере: акценты, меняющие восприятие пространства',
       excerpt:
         'Замечали ли вы, что из двух комнат одного размера одна кажется просторнее и выше, а другая теснее? Секрет не всегда в планировке или мебели.',
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/90d/i1rtbo9r3pyme97ni11wxrtbyr3b2wtw/700_500_1/img_31.webp',
+      imgSrc: '/images/galereya1/thumb/dekor-001.webp',
       date: '2024-01-15',
       href: '/articles/1606558/',
     },
@@ -55,8 +52,7 @@ const articlesData = {
       title: 'Как выбрать гипсовую лепнину для интерьера',
       excerpt:
         'Гипсовая лепнина — это не просто декор, это искусство, преображающее любую комнату. Рассказываем, как правильно выбрать лепнину.',
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/1cc/jjyiic2agrpb3eobha3vuuvc6ftl2vv4/310_210_1/Rectangle-136-_1_.jpg',
+      imgSrc: '/images/galereya1/thumb/dekor-002.webp',
       date: '2024-01-10',
       href: '/articles/2/',
     },
@@ -65,7 +61,7 @@ const articlesData = {
       title: 'Гипс или полиуретан: что выбрать для интерьера',
       excerpt:
         'Многие задаются вопросом: что лучше — гипс или полиуретан? Отвечаем точно: гипс превосходит полиуретан по всем ключевым параметрам.',
-      imgSrc: 'https://dikart.ru/local/templates/dikart-new/images/img-20.png',
+      imgSrc: '/images/galereya1/thumb/dekor-003.webp',
       date: '2024-01-05',
       href: '/articles/3/',
     },
@@ -76,8 +72,7 @@ const articlesData = {
       title: 'Gypsum moldings in the interior: accents that transform spatial perception',
       excerpt:
         'Have you ever noticed that of two rooms of equal size, one feels higher and more spacious while the other feels cramped? The secret lies in architectural trim.',
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/90d/i1rtbo9r3pyme97ni11wxrtbyr3b2wtw/700_500_1/img_31.webp',
+      imgSrc: '/images/galereya1/thumb/dekor-001.webp',
       date: '2024-01-15',
       href: '/articles/1606558/',
     },
@@ -86,8 +81,7 @@ const articlesData = {
       title: 'How to choose gypsum architectural moldings for your interior',
       excerpt:
         'Gypsum molding is not just decoration, it is an art that transforms any room. Here is our guide on selecting the best molding for your home.',
-      imgSrc:
-        'https://dikart.ru/upload/resize_cache/iblock/1cc/jjyiic2agrpb3eobha3vuuvc6ftl2vv4/310_210_1/Rectangle-136-_1_.jpg',
+      imgSrc: '/images/galereya1/thumb/dekor-002.webp',
       date: '2024-01-10',
       href: '/articles/2/',
     },
@@ -96,7 +90,7 @@ const articlesData = {
       title: 'Gypsum vs Polyurethane: which one to choose for interior design',
       excerpt:
         'Many wonder: which is superior — gypsum or polyurethane? The definitive answer: gypsum outperforms polyurethane in durability, eco-friendliness, and aesthetics.',
-      imgSrc: 'https://dikart.ru/local/templates/dikart-new/images/img-20.png',
+      imgSrc: '/images/galereya1/thumb/dekor-003.webp',
       date: '2024-01-05',
       href: '/articles/3/',
     },
@@ -144,7 +138,9 @@ export default function BlogPage() {
                   <h2 className="text-lg font-medium text-gray-800 mb-3 hover:text-accent transition-colors line-clamp-2">
                     <Link href={article.href}>{article.title}</Link>
                   </h2>
-                  <p className="text-sm text-gray-600 mb-4 line-clamp-3 flex-1">{article.excerpt}</p>
+                  <p className="text-sm text-gray-600 mb-4 line-clamp-3 flex-1">
+                    {article.excerpt}
+                  </p>
                   <Link
                     href={article.href}
                     className="text-accent text-sm font-medium hover:underline inline-flex items-center gap-1"

@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useRef } from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import { useTranslations } from 'next-intl';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -149,7 +149,10 @@ export default function HomePage() {
               <h2 className="font-sans text-2xl md:text-4xl font-bold text-gray-900 mb-3 sm:mb-4 uppercase tracking-wide">
                 {t('why.title')}
               </h2>
-              <div className="w-20 sm:w-24 h-1 mx-auto rounded" style={{ backgroundColor: '#D4AF37' }}></div>
+              <div
+                className="w-20 sm:w-24 h-1 mx-auto rounded"
+                style={{ backgroundColor: '#D4AF37' }}
+              ></div>
             </div>
             <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-8">
               {[
@@ -256,7 +259,12 @@ export default function HomePage() {
                     viewBox="0 0 24 24"
                     stroke="currentColor"
                   >
-                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" />
+                    <path
+                      strokeLinecap="round"
+                      strokeLinejoin="round"
+                      strokeWidth={2}
+                      d="M14 5l7 7m0 0l-7 7m7-7H3"
+                    />
                   </svg>
                 </Link>
               </div>
@@ -305,7 +313,10 @@ function CookieNotice() {
       >
         <p className="text-xs sm:text-sm text-gray-600 leading-snug">
           {t('desc')}{' '}
-          <Link href="/information_for_client/1430021/" className="hidden sm:inline text-green-600 hover:underline">
+          <Link
+            href="/information_for_client/1430021/"
+            className="hidden sm:inline text-green-600 hover:underline"
+          >
             {t('link')}
           </Link>
         </p>

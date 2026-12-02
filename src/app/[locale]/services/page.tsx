@@ -1,4 +1,4 @@
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import ProcessPath from '@/components/ProcessPath';
@@ -97,7 +97,9 @@ export default async function ServicesPage() {
                     {svc.title}
                   </h2>
 
-                  <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed mb-4 sm:mb-6">{svc.desc}</p>
+                  <p className="text-[15px] sm:text-base text-gray-600 leading-relaxed mb-4 sm:mb-6">
+                    {svc.desc}
+                  </p>
 
                   {/* Tags */}
                   <div className="flex flex-wrap gap-1.5 sm:gap-2 mb-5 sm:mb-6">

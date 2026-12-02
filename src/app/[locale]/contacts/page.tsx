@@ -117,7 +117,7 @@ export default async function ContactsPage() {
               {/* Map Embed */}
               <div className="rounded-xl overflow-hidden shadow-lg border-2 border-accent/20 h-[450px] relative">
                 <iframe
-                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d191885.5026388484!2d69.1392822!3d41.2825125!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38ae8b0cc379e9c3%3A0xa5a9323b4aa5cb98!2sTashkent%2C%20Uzbekistan!5e0!3m2!1sen!2s!4v1684499120610!5m2!1sen!2s"
+                  src="https://maps.google.com/maps?q=39.623701,66.992987&z=16&output=embed"
                   width="100%"
                   height="100%"
                   style={{ border: 0 }}

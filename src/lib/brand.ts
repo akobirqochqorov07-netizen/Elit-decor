@@ -18,10 +18,10 @@ export const brand = {
   email: 'info@elitdekor.uz',
   emailHref: 'mailto:info@elitdekor.uz',
 
-  city: 'Toshkent',
+  city: 'Samarqand',
   addresses: [
     {
-      city: 'Toshkent',
+      city: 'Samarqand',
       phone: '+998 97 920 07 09',
       phoneHref: 'tel:+998979200709',
       email: 'info@elitdekor.uz',
@@ -32,15 +32,6 @@ export const brand = {
     telegram: 'https://t.me/Ibodillaev_jafar',
     telegramManager: 'https://t.me/Ibodillaev_jafar',
     whatsapp: 'https://wa.me/998979200709',
-    vk: '#',
-    max: '#',
-    youtube: '#',
-    dzen: '#',
-    pinterest: '#',
-    ddd: '#',
-    houzz: '#',
-    rutube: '#',
-    maxManager: '#',
   },
   colors: {
     primary: '#0F4C81',

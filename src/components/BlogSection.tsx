@@ -156,7 +156,10 @@ export default function BlogSection() {
             </h2>
 
             {/* sub */}
-            <p className="hidden sm:block text-gray-500 leading-relaxed mb-7" style={{ fontSize: 15 }}>
+            <p
+              className="hidden sm:block text-gray-500 leading-relaxed mb-7"
+              style={{ fontSize: 15 }}
+            >
               {t('blog.header_desc')}
             </p>
 
@@ -177,7 +180,10 @@ export default function BlogSection() {
               <h3 className="font-bold text-gray-900 mb-2 sm:mb-1 text-[13px] sm:text-[15px]">
                 {t('blog.tg_block_title')}
               </h3>
-              <p className="hidden sm:block text-gray-500 mb-4 leading-snug" style={{ fontSize: 13 }}>
+              <p
+                className="hidden sm:block text-gray-500 mb-4 leading-snug"
+                style={{ fontSize: 13 }}
+              >
                 {t('blog.tg_block_desc')}
               </p>
               <SocialLink
@@ -203,7 +209,10 @@ export default function BlogSection() {
               <h3 className="font-bold text-gray-900 mb-2 sm:mb-1 text-[13px] sm:text-[15px]">
                 {t('blog.ig_block_title')}
               </h3>
-              <p className="hidden sm:block text-gray-500 mb-4 leading-snug" style={{ fontSize: 13 }}>
+              <p
+                className="hidden sm:block text-gray-500 mb-4 leading-snug"
+                style={{ fontSize: 13 }}
+              >
                 {t('blog.ig_block_desc')}
               </p>
               <SocialLink

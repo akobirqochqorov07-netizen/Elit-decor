@@ -143,7 +143,10 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     settle(280);
   };
 
-  const resetView = useCallback((animate = false) => applyView({ s: 1, x: 0, y: 0 }, animate), [applyView]);
+  const resetView = useCallback(
+    (animate = false) => applyView({ s: 1, x: 0, y: 0 }, animate),
+    [applyView]
+  );
 
   const go = useCallback(
     (dir: 1 | -1) => {
@@ -205,8 +208,10 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
       } else if (e.key === 'ArrowLeft') {
         if (zoomed) applyView(clampView(view.current.s, view.current.x + 80, view.current.y), true);
         else if (many) go(-1);
-      } else if (zoomed && e.key === 'ArrowUp') applyView(clampView(view.current.s, view.current.x, view.current.y + 80), true);
-      else if (zoomed && e.key === 'ArrowDown') applyView(clampView(view.current.s, view.current.x, view.current.y - 80), true);
+      } else if (zoomed && e.key === 'ArrowUp')
+        applyView(clampView(view.current.s, view.current.x, view.current.y + 80), true);
+      else if (zoomed && e.key === 'ArrowDown')
+        applyView(clampView(view.current.s, view.current.x, view.current.y - 80), true);
     };
     window.addEventListener('keydown', onKey);
     return () => window.removeEventListener('keydown', onKey);
@@ -239,7 +244,13 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     const my = (a.y + b.y) / 2;
     const { cx, cy } = stageInfo();
     const v = view.current;
-    gesture.current = { type: 'pinch', d0, s0: v.s, qx: (mx - cx - v.x) / v.s, qy: (my - cy - v.y) / v.s };
+    gesture.current = {
+      type: 'pinch',
+      d0,
+      s0: v.s,
+      qx: (mx - cx - v.x) / v.s,
+      qy: (my - cy - v.y) / v.s,
+    };
   };
 
   const onPointerDown = (e: React.PointerEvent) => {
@@ -250,7 +261,15 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     } else if (pointers.current.size === 1) {
       const v = view.current;
       if (v.s > 1.001) {
-        gesture.current = { type: 'pan', x0: e.clientX, y0: e.clientY, vx: v.x, vy: v.y, moved: 0, t0: Date.now() };
+        gesture.current = {
+          type: 'pan',
+          x0: e.clientX,
+          y0: e.clientY,
+          vx: v.x,
+          vy: v.y,
+          moved: 0,
+          t0: Date.now(),
+        };
       } else {
         gesture.current = { type: 'swipe', x0: e.clientX, y0: e.clientY, moved: 0, t0: Date.now() };
       }
@@ -317,7 +336,12 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     if (isTap) {
       const img = imgRef.current;
       const rect = img?.getBoundingClientRect();
-      const inside = rect && e.clientX >= rect.left && e.clientX <= rect.right && e.clientY >= rect.top && e.clientY <= rect.bottom;
+      const inside =
+        rect &&
+        e.clientX >= rect.left &&
+        e.clientX <= rect.right &&
+        e.clientY >= rect.top &&
+        e.clientY <= rect.bottom;
       const now = Date.now();
       const lt = lastTap.current;
       const isDouble = now - lt.t < 320 && Math.hypot(e.clientX - lt.x, e.clientY - lt.y) < 32;
@@ -354,7 +378,10 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
   const customBg = slide?.background;
   const isWhite = customBg
     ? slide.theme === 'light'
-    : Boolean(slide?.src && (slide.src.includes('_oq') || slide.src.includes('-oq') || slide.src.includes('oq-')));
+    : Boolean(
+        slide?.src &&
+        (slide.src.includes('_oq') || slide.src.includes('-oq') || slide.src.includes('oq-'))
+      );
   const zoomed = zoomPct > 101;
   const iconBtn = isWhite
     ? 'w-11 h-11 flex items-center justify-center text-neutral-700 hover:text-black hover:bg-black/5 rounded-lg transition-colors disabled:opacity-30 disabled:hover:bg-transparent'
@@ -375,25 +402,64 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     >
       {/* Yuqori panel */}
       <div className="flex items-center justify-between px-3 sm:px-5 h-14 shrink-0">
-        <span className={`text-sm tabular-nums font-medium ${isWhite ? 'text-neutral-800' : 'text-white/80'}`}>
+        <span
+          className={`text-sm tabular-nums font-medium ${isWhite ? 'text-neutral-800' : 'text-white/80'}`}
+        >
           {index + 1} / {slides.length}
-          {zoomed && <span className={`ml-3 font-normal ${isWhite ? 'text-neutral-400' : 'text-white/55'}`}>{zoomPct}%</span>}
+          {zoomed && (
+            <span className={`ml-3 font-normal ${isWhite ? 'text-neutral-400' : 'text-white/55'}`}>
+              {zoomPct}%
+            </span>
+          )}
         </span>
         <div className="flex items-center gap-0.5 sm:gap-1">
-          <button type="button" onClick={() => zoomCenter(1 / 1.6)} disabled={!zoomed} className={iconBtn} aria-label="Uzoqlashtirish">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+          <button
+            type="button"
+            onClick={() => zoomCenter(1 / 1.6)}
+            disabled={!zoomed}
+            className={iconBtn}
+            aria-label="Uzoqlashtirish"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+            >
               <circle cx="11" cy="11" r="6.5" />
               <path d="m16 16 4.5 4.5M8.5 11h5" />
             </svg>
           </button>
-          <button type="button" onClick={() => zoomCenter(1.6)} disabled={view.current.s >= MAX_SCALE - 0.01} className={iconBtn} aria-label="Yaqinlashtirish">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round">
+          <button
+            type="button"
+            onClick={() => zoomCenter(1.6)}
+            disabled={view.current.s >= MAX_SCALE - 0.01}
+            className={iconBtn}
+            aria-label="Yaqinlashtirish"
+          >
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+            >
               <circle cx="11" cy="11" r="6.5" />
               <path d="m16 16 4.5 4.5M8.5 11h5M11 8.5v5" />
             </svg>
           </button>
           {many && (
-            <button type="button" onClick={() => setPlaying((p) => !p)} className={iconBtn} aria-label={playing ? 'To‘xtatish' : 'Slayd-shou'}>
+            <button
+              type="button"
+              onClick={() => setPlaying((p) => !p)}
+              className={iconBtn}
+              aria-label={playing ? 'To‘xtatish' : 'Slayd-shou'}
+            >
               {playing ? (
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
                   <rect x="6" y="5" width="4" height="14" rx="1" />
@@ -406,8 +472,22 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
               )}
             </button>
           )}
-          <button type="button" onClick={toggleFullscreen} className={`${iconBtn} hidden sm:flex`} aria-label="To‘liq ekran">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
+          <button
+            type="button"
+            onClick={toggleFullscreen}
+            className={`${iconBtn} hidden sm:flex`}
+            aria-label="To‘liq ekran"
+          >
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
             </svg>
           </button>
@@ -419,12 +499,22 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
               aria-label="Miniatyuralar"
             >
               <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
-                {[5, 12, 19].flatMap((x) => [5, 12, 19].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r="1.7" />))}
+                {[5, 12, 19].flatMap((x) =>
+                  [5, 12, 19].map((y) => <circle key={`${x}${y}`} cx={x} cy={y} r="1.7" />)
+                )}
               </svg>
             </button>
           )}
           <button type="button" onClick={onClose} className={iconBtn} aria-label="Yopish">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+            <svg
+              width="22"
+              height="22"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+            >
               <path d="M5 5l14 14M19 5 5 19" />
             </svg>
           </button>
@@ -457,7 +547,16 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
             }`}
             aria-label="Oldingi rasm"
           >
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="26"
+              height="26"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="m15 5-7 7 7 7" />
             </svg>
           </button>
@@ -494,7 +593,16 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
             }`}
             aria-label="Keyingi rasm"
           >
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="26"
+              height="26"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="m9 5 7 7-7 7" />
             </svg>
           </button>
@@ -514,17 +622,23 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
                 className="w-24 h-16 sm:w-32 sm:h-20 p-1 rounded-sm overflow-hidden transition-all"
                 style={{
                   background: s.background ?? (isThisWhite ? '#ffffff' : '#152f40'),
-                  border: i === index
-                    ? '2px solid var(--ed-green)'
-                    : isWhite
-                    ? '2px solid rgba(0,0,0,0.12)'
-                    : '2px solid rgba(255,255,255,0.15)',
+                  border:
+                    i === index
+                      ? '2px solid var(--ed-green)'
+                      : isWhite
+                        ? '2px solid rgba(0,0,0,0.12)'
+                        : '2px solid rgba(255,255,255,0.15)',
                   opacity: i === index ? 1 : 0.65,
                   boxShadow: isWhite && i === index ? '0 2px 8px rgba(0,0,0,0.08)' : undefined,
                 }}
                 aria-label={`Rasm ${i + 1}`}
               >
-                <img src={s.src} alt="" className="w-full h-full object-contain" draggable={false} />
+                <img
+                  src={s.src}
+                  alt=""
+                  className="w-full h-full object-contain"
+                  draggable={false}
+                />
               </button>
             );
           })}

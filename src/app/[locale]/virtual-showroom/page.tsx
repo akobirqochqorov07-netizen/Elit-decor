@@ -25,10 +25,7 @@ export default async function VirtualShowroomPage({
       <Header />
 
       <main className="relative flex-1 flex flex-col w-full min-h-0">
-        <VirtualShowroomViewer
-          title={t('hero_title')}
-          loadingLabel={t('loading')}
-        />
+        <VirtualShowroomViewer title={t('hero_title')} loadingLabel={t('loading')} />
       </main>
     </div>
   );

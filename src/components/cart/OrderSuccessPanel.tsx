@@ -16,7 +16,10 @@ export default function OrderSuccessPanel({ orderId, onClose }: OrderSuccessPane
   const btnCls = 'h-12 px-8 inline-flex items-center justify-center text-white font-bold rounded';
 
   return (
-    <div className="flex-1 flex flex-col items-center justify-center text-center px-6 py-14" role="status">
+    <div
+      className="flex-1 flex flex-col items-center justify-center text-center px-6 py-14"
+      role="status"
+    >
       <div
         className="w-16 h-16 rounded-full flex items-center justify-center text-white text-3xl mb-5"
         style={{ background: 'var(--ed-green-grad)' }}
@@ -31,7 +34,12 @@ export default function OrderSuccessPanel({ orderId, onClose }: OrderSuccessPane
       )}
       <p className="text-sm text-gray-600 mb-7">{t('order_done_text')}</p>
       {onClose ? (
-        <button type="button" onClick={onClose} className={btnCls} style={{ background: 'var(--ed-green-grad)' }}>
+        <button
+          type="button"
+          onClick={onClose}
+          className={btnCls}
+          style={{ background: 'var(--ed-green-grad)' }}
+        >
           {t('order_done_close')}
         </button>
       ) : (

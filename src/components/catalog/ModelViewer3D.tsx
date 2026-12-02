@@ -17,7 +17,11 @@ interface ModelViewer3DProps {
 
 const DEFAULT_ORBIT = '-25deg 96deg auto';
 
-export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_ORBIT }: ModelViewer3DProps) {
+export default function ModelViewer3D({
+  src,
+  productName,
+  cameraOrbit = DEFAULT_ORBIT,
+}: ModelViewer3DProps) {
   const t = useTranslations('ProductPage');
   const isEmbed = src.includes('sketchfab.com');
   const [loaded, setLoaded] = useState(false);
@@ -111,7 +115,9 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
       <div
         ref={wrapRef}
         className="relative w-full h-full"
-        style={{ background: 'radial-gradient(circle at 50% 42%, #2c343f 0%, #151a21 58%, #080a0d 100%)' }}
+        style={{
+          background: 'radial-gradient(circle at 50% 42%, #2c343f 0%, #151a21 58%, #080a0d 100%)',
+        }}
       >
         <iframe
           src={src}
@@ -136,7 +142,9 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
     <div
       ref={wrapRef}
       className="relative w-full h-full"
-      style={{ background: 'radial-gradient(circle at 50% 42%, #2c343f 0%, #151a21 58%, #080a0d 100%)' }}
+      style={{
+        background: 'radial-gradient(circle at 50% 42%, #2c343f 0%, #151a21 58%, #080a0d 100%)',
+      }}
     >
       {/* Loading spinner */}
       {!loaded && (
@@ -174,8 +182,18 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
         <div className="absolute bottom-3 right-3 z-10 flex items-center gap-1.5">
           {[
             { key: 'zoom_out', label: t('viewer_zoom_out'), on: () => zoom(1.25), d: 'M5 12h14' },
-            { key: 'zoom_in', label: t('viewer_zoom_in'), on: () => zoom(0.8), d: 'M5 12h14M12 5v14' },
-            { key: 'reset', label: t('viewer_reset'), on: resetView, d: 'M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5' },
+            {
+              key: 'zoom_in',
+              label: t('viewer_zoom_in'),
+              on: () => zoom(0.8),
+              d: 'M5 12h14M12 5v14',
+            },
+            {
+              key: 'reset',
+              label: t('viewer_reset'),
+              on: resetView,
+              d: 'M4 12a8 8 0 1 0 2.5-5.8M4 4v5h5',
+            },
           ].map((b) => (
             <button
               key={b.key}
@@ -185,7 +203,16 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
               title={b.label}
               className="w-10 h-10 flex items-center justify-center text-white/90 hover:text-white bg-black/45 hover:bg-black/70 rounded-md transition-colors"
             >
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+              >
                 <path d={b.d} />
               </svg>
             </button>
@@ -197,7 +224,16 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
             title={t('viewer_autorotate')}
             className={`w-10 h-10 flex items-center justify-center rounded-md transition-colors ${spinning ? 'text-white bg-white/25' : 'text-white/90 bg-black/45 hover:bg-black/70'}`}
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="M20 12a8 8 0 1 1-2.3-5.6M20 4v5h-5" />
             </svg>
           </button>
@@ -208,7 +244,16 @@ export default function ModelViewer3D({ src, productName, cameraOrbit = DEFAULT_
             title={t('viewer_fullscreen')}
             className="hidden sm:flex w-10 h-10 items-center justify-center text-white/90 hover:text-white bg-black/45 hover:bg-black/70 rounded-md transition-colors"
           >
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            >
               <path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />
             </svg>
           </button>

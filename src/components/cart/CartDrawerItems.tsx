@@ -53,11 +53,7 @@ export default function CartDrawerItems() {
                 href={href}
                 className="flex-shrink-0 w-[72px] h-[72px] overflow-hidden bg-white border border-gray-100"
               >
-                <img
-                  src={item.imgSrc}
-                  alt={item.title}
-                  className="w-full h-full object-contain"
-                />
+                <img src={item.imgSrc} alt={item.title} className="w-full h-full object-contain" />
               </Link>
 
               <div className="flex-1 min-w-0 flex flex-col">
