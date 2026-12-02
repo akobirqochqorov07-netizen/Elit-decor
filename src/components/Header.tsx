@@ -160,8 +160,19 @@ export default function Header() {
                     aria-expanded={langOpen}
                   >
                     {switchingLocale ? switchingLocale.toUpperCase() : locale.toUpperCase()}
-                    <svg width="10" height="10" viewBox="0 0 10 10" className="ml-1" aria-hidden="true">
-                      <path d="M2 3.5l3 3 3-3" stroke="currentColor" strokeWidth="1.5" fill="none" />
+                    <svg
+                      width="10"
+                      height="10"
+                      viewBox="0 0 10 10"
+                      className="ml-1"
+                      aria-hidden="true"
+                    >
+                      <path
+                        d="M2 3.5l3 3 3-3"
+                        stroke="currentColor"
+                        strokeWidth="1.5"
+                        fill="none"
+                      />
                     </svg>
                   </button>
                   {langOpen && (
@@ -369,7 +380,7 @@ export default function Header() {
 
       {/* Mobile Menu Overlay */}
       {mobileMenuOpen && (
-        <div className="fixed inset-0 z-50 md:hidden">
+        <div className="fixed inset-0 z-[100] md:hidden">
           <div
             className="absolute inset-0 bg-black bg-opacity-50"
             onClick={() => setMobileMenuOpen(false)}
@@ -599,7 +610,9 @@ function CallbackModal({ onClose }: { onClose: () => void }) {
               </div>
               {errors.agreed && <p className="text-red-500 text-xs">{errors.agreed}</p>}
               {sendError && (
-                <p className="text-red-600 text-xs bg-red-50 border border-red-200 px-3 py-2 rounded">{sendError}</p>
+                <p className="text-red-600 text-xs bg-red-50 border border-red-200 px-3 py-2 rounded">
+                  {sendError}
+                </p>
               )}
               <button
                 type="submit"

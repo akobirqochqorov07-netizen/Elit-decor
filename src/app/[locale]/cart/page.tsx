@@ -103,7 +103,9 @@ function CartContent() {
                         : t('price_on_request')}
                     </p>
                     <p className="text-xs text-gray-500">
-                      {item?.price != null ? `${item.price.toLocaleString()} ${item?.unit}` : item?.unit}
+                      {item?.price != null
+                        ? `${item.price.toLocaleString()} ${item?.unit}`
+                        : item?.unit}
                     </p>
                   </div>
                 </div>

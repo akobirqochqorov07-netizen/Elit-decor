@@ -154,7 +154,8 @@ function SearchInner() {
     const qCompact = q.replace(/[-_\s]/g, '');
     setResults(
       catalogItems.filter(
-        (item) => item.searchText.includes(q) || (qCompact.length > 0 && item.searchText.includes(qCompact))
+        (item) =>
+          item.searchText.includes(q) || (qCompact.length > 0 && item.searchText.includes(qCompact))
       )
     );
     setSearched(true);

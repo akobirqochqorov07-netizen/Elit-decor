@@ -13,19 +13,19 @@ export const homeContent = {
     title: 'Почему выбирают нас',
     items: [
       {
-        img: 'https://dikart.ru/local/templates/dikart-new/images/img-02.svg',
+        img: '/images/catalog/asset-40.svg',
         text: 'Гарантия качества',
       },
       {
-        img: 'https://dikart.ru/local/templates/dikart-new/images/img-04.svg',
+        img: '/images/catalog/asset-41.svg',
         text: 'Более 5000 изделий в каталоге',
       },
       {
-        img: 'https://dikart.ru/local/templates/dikart-new/images/img-05.svg',
+        img: '/images/catalog/asset-42.svg',
         text: 'Выполнение проектов в режиме одного окна',
       },
       {
-        img: 'https://dikart.ru/local/templates/dikart-new/images/img-06.svg',
+        img: '/images/catalog/asset-43.svg',
         text: '20-летний опыт работы',
       },
     ],

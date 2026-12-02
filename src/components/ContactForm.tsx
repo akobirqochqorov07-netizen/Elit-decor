@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState } from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import { useTranslations } from 'next-intl';
 
 export default function ContactForm({ source = 'Aloqa formasi' }: { source?: string }) {
@@ -16,8 +16,9 @@ export default function ContactForm({ source = 'Aloqa formasi' }: { source?: str
 
   const validate = () => {
     const newErrors: Record<string, string> = {};
-    if (!formData.name.trim()) newErrors.name = t('err_name');
-    if (!formData.phone.trim()) newErrors.phone = t('err_phone');
+    if (formData.name.trim().length < 2) newErrors.name = t('err_name');
+    const digits = formData.phone.replace(/\D/g, '');
+    if (digits.length < 7 || digits.length > 15) newErrors.phone = t('err_phone');
     if (!agreed) newErrors.agreed = t('err_agree');
     return newErrors;
   };
@@ -29,6 +30,7 @@ export default function ContactForm({ source = 'Aloqa formasi' }: { source?: str
       setErrors(newErrors);
       return;
     }
+    setErrors({});
     setLoading(true);
     setSendError('');
 

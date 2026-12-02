@@ -139,8 +139,6 @@
   padding-top: env(safe-area-inset-top, 0px);
 }
 
-
-
 /* ── ProcessPath scroll animation ───────────────────────────────── */
 .pp-path {
   position: relative;
@@ -181,7 +179,9 @@
 .pp-path[data-js] .pp-st {
   opacity: 0.28;
   transform: translateY(10px);
-  transition: opacity 0.7s cubic-bezier(.2, .7, .2, 1), transform 0.7s cubic-bezier(.2, .7, .2, 1);
+  transition:
+    opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .pp-path[data-js] .pp-st.on {
@@ -221,9 +221,9 @@
 }
 
 .pin[data-js] .st {
-  opacity: .28;
+  opacity: 0.28;
   transform: translateY(10px);
-  transition: .7s cubic-bezier(.2, .7, .2, 1);
+  transition: 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
 }
 
 .pin[data-js] .st.on {
@@ -261,23 +261,56 @@
 
 /* ── Phone floating animation (BlogSection) ─────────────────────── */
 @keyframes floatPhone {
-  0%   { transform: translateY(0px); }
-  50%  { transform: translateY(-10px); }
-  100% { transform: translateY(0px); }
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
 }
 
 /* ── Blog section card hover fix for inline style ─────────────── */
-.blog-card-tg:hover { box-shadow: 0 0 40px rgba(34,158,217,0.15); }
-.blog-card-ig:hover { box-shadow: 0 0 40px rgba(193,53,132,0.15);  }
-
+.blog-card-tg:hover {
+  box-shadow: 0 0 40px rgba(34, 158, 217, 0.15);
+}
+.blog-card-ig:hover {
+  box-shadow: 0 0 40px rgba(193, 53, 132, 0.15);
+}
 
 /* ── Telefon: karniz kartalari (2 ustun) ── */
 @media (max-width: 767px) {
-  .kc-code { font-size: 14px !important; top: 8px !important; right: 8px !important; }
-  .kc-pill-wrap { height: 24px !important; bottom: 8px !important; }
-  .kc-pill { font-size: 11px !important; padding: 0 8px !important; }
-  .kc-ribbon { min-height: 38px !important; padding-left: 8px !important; padding-right: 8px !important; }
-  .chips-scroll { flex-wrap: nowrap !important; overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
-  .chips-scroll::-webkit-scrollbar { display: none; }
-  .chips-scroll > button { white-space: nowrap; flex-shrink: 0; }
+  .kc-code {
+    font-size: 14px !important;
+    top: 8px !important;
+    right: 8px !important;
+  }
+  .kc-pill-wrap {
+    height: 24px !important;
+    bottom: 8px !important;
+  }
+  .kc-pill {
+    font-size: 11px !important;
+    padding: 0 8px !important;
+  }
+  .kc-ribbon {
+    min-height: 38px !important;
+    padding-left: 8px !important;
+    padding-right: 8px !important;
+  }
+  .chips-scroll {
+    flex-wrap: nowrap !important;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+  }
+  .chips-scroll::-webkit-scrollbar {
+    display: none;
+  }
+  .chips-scroll > button {
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
 }

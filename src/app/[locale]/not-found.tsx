@@ -10,17 +10,13 @@ export default function NotFound() {
   const isRu = locale === 'ru';
   const isEn = locale === 'en';
 
-  const title = isRu
-    ? 'Страница не найдена'
-    : isEn
-    ? 'Page not found'
-    : 'Sahifa topilmadi';
+  const title = isRu ? 'Страница не найдена' : isEn ? 'Page not found' : 'Sahifa topilmadi';
 
   const desc = isRu
     ? 'Страница, которую вы ищете, не существует или была удалена.'
     : isEn
-    ? 'The page you are looking for does not exist or has been removed.'
-    : "Siz qidirgan sahifa mavjud emas yoki o'chirilgan.";
+      ? 'The page you are looking for does not exist or has been removed.'
+      : "Siz qidirgan sahifa mavjud emas yoki o'chirilgan.";
 
   const btnHome = isRu ? 'На главную' : isEn ? 'Go Home' : 'Bosh sahifaga';
   const btnCatalog = isRu ? 'В каталог' : isEn ? 'Catalog' : 'Katalogga';

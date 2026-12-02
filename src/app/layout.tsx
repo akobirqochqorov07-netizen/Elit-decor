@@ -12,18 +12,28 @@ export const viewport: Viewport = {
   viewportFit: 'cover',
 };
 
+const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL || 'https://elitdekor.uz';
+
 export const metadata: Metadata = {
-  title: 'Elit Dekor — Ganch lepnin zavodi',
-  description:
-    'Elit Dekor — interyer va fasad uchun ganch mahsulotlari ishlab chiqaruvchi zavod. Samarqand.',
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: 'Elit Dekor — Ganch lepnin zavodi',
+    template: '%s | Elit Dekor',
+  },
+  description: 'Elit Dekor — interyer va fasad uchun ganch mahsulotlari ishlab chiqaruvchi zavod.',
   icons: {
     icon: [{ url: '/favicon.ico', type: 'image/x-icon' }],
+  },
+  openGraph: {
+    type: 'website',
+    siteName: 'Elit Dekor',
+    images: [{ url: '/images/rasm1.webp', width: 1200, height: 630, alt: 'Elit Dekor' }],
   },
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html className={`${inter.variable} ${playfair.variable}`}>
+    <html lang="uz" className={`${inter.variable} ${playfair.variable}`}>
       <body className="font-sans antialiased text-text bg-white">{children}</body>
     </html>
   );

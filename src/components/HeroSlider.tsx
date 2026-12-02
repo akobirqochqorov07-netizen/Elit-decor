@@ -1,7 +1,7 @@
 'use client';
 
 import React, { useState, useEffect, useCallback } from 'react';
-import Link from 'next/link';
+import { Link } from '@/navigation';
 import { useTranslations } from 'next-intl';
 
 export default function HeroSlider() {
@@ -12,23 +12,23 @@ export default function HeroSlider() {
   const slides = [
     {
       id: 1,
-      imgSrc: '/images/rasm1.png',
+      imgSrc: '/images/rasm1.webp',
       title: t('slide1_title'),
       subtitle: t('slide1_subtitle'),
       btnText: t('slide1_btn'),
       btnHref: '#callback',
     },
-    { id: 3, imgSrc: '/images/rasm4.png' },
+    { id: 3, imgSrc: '/images/rasm4.webp' },
     {
       id: 2,
-      imgSrc: '/images/rasm2.png',
+      imgSrc: '/images/rasm2.webp',
       title: t('slide2_title'),
       subtitle: t('slide2_subtitle'),
       btnText: t('slide2_btn'),
       btnHref: '/gallery/',
     },
-    { id: 4, imgSrc: '/images/rasm5.png' },
-    { id: 5, imgSrc: '/images/rasm6.png' },
+    { id: 4, imgSrc: '/images/rasm5.webp' },
+    { id: 5, imgSrc: '/images/rasm6.webp' },
   ];
 
   const next = useCallback(() => {
@@ -141,9 +141,9 @@ export default function HeroSlider() {
                     </div>
                   )}
 
-                  {/* --- SLIDE 5 (rasm6.png) --- */}
+                  {/* --- SLIDE 5 (rasm6.webp) --- */}
                   {slide.id === 5 && (
-                    <div className="flex flex-col items-start justify-center h-full max-w-lg mt-0 sm:mt-8 ml-0 sm:ml-10">
+                    <div className="flex flex-col items-start justify-center h-full max-w-lg mt-0 sm:mt-8 ml-0 sm:ml-10 px-8 sm:px-0">
                       <h2
                         className="font-sans text-2xl sm:text-4xl lg:text-5xl font-bold mb-1 sm:mb-2 leading-tight"
                         style={{ color: '#D4AF37' }}

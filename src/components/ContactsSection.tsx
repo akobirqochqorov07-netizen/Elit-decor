@@ -209,12 +209,12 @@ export default function ContactsSection() {
             style={{ minHeight: '320px', height: '100%' }}
           >
             <iframe
-              src="https://yandex.uz/map-widget/v1/?ll=69.279737%2C41.299496&z=14&pt=69.279737,41.299496,pm2rdm"
+              src="https://yandex.uz/map-widget/v1/?ll=66.992987%2C39.623701&z=16&pt=66.992987,39.623701,pm2rdm"
               width="100%"
               height="100%"
               style={{ minHeight: '320px', height: '100%', display: 'block', border: 0 }}
               allowFullScreen
-              title="Elit Dekor — Toshkent"
+              title="Elit Dekor — Samarqand"
               loading="lazy"
             />
 
