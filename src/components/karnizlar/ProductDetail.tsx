@@ -25,6 +25,7 @@ import {
   getDownloadUrl,
   getModel3dUrl,
   getModel3dOrbit,
+  getModel3dOrientation,
   getGallerySlides,
   getBolimNomi,
   getKatalogNomi,
@@ -677,7 +678,12 @@ function View3DButton({ kod, nomi }: { kod: string; nomi: string }) {
             </div>
             <div className="flex-1 min-h-0">
               {src ? (
-                <ModelViewer3D src={src} productName={nomi} cameraOrbit={getModel3dOrbit(kod)} />
+                <ModelViewer3D
+                  src={src}
+                  productName={nomi}
+                  cameraOrbit={getModel3dOrbit(kod)}
+                  orientation={getModel3dOrientation(kod)}
+                />
               ) : (
                 <div className="h-full flex items-center justify-center text-gray-400 text-sm px-6 text-center">
                   {t('view_3d_empty')}

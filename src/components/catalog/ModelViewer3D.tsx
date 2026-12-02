@@ -13,6 +13,8 @@ interface ModelViewer3DProps {
   productName: string;
   /** Boshlang'ich kamera burchagi (ba'zi modellar ko'zgudagi aksi bilan yasalgan) */
   cameraOrbit?: string;
+  /** Model orientatsiyasi ("roll pitch yaw", masalan "0deg -90deg 0deg") */
+  orientation?: string;
 }
 
 const DEFAULT_ORBIT = '-25deg 96deg auto';
@@ -21,6 +23,7 @@ export default function ModelViewer3D({
   src,
   productName,
   cameraOrbit = DEFAULT_ORBIT,
+  orientation,
 }: ModelViewer3DProps) {
   const t = useTranslations('ProductPage');
   const isEmbed = src.includes('sketchfab.com');
@@ -162,6 +165,7 @@ export default function ModelViewer3D({
       */}
       <ModelViewerElement
         cameraOrbit={cameraOrbit}
+        orientation={orientation}
         ref={viewerRef}
         src={src}
         alt={productName}
@@ -271,9 +275,10 @@ const ModelViewerElement = React.forwardRef<
     src: string;
     alt: string;
     cameraOrbit: string;
+    orientation?: string;
     style?: React.CSSProperties;
   }
->(function ModelViewerElement({ src, alt, cameraOrbit, style }, ref) {
+>(function ModelViewerElement({ src, alt, cameraOrbit, orientation, style }, ref) {
   const elRef = useRef<HTMLElement>(null);
 
   // Merge forwarded ref
@@ -304,13 +309,17 @@ const ModelViewerElement = React.forwardRef<
         mv.setAttribute('exposure', '0.65');
         mv.setAttribute('environment-image', 'legacy');
         mv.setAttribute('camera-orbit', cameraOrbit);
-        // To'liq erkin aylantirish: tepadan pastgacha, yaqin/uzoq kattalashtirish
-        mv.setAttribute('min-camera-orbit', 'auto 5deg 25%');
-        mv.setAttribute('max-camera-orbit', 'auto 175deg 260%');
+        if (orientation) {
+          mv.setAttribute('orientation', orientation);
+        }
+        // To'liq erkin aylantirish: 360° gorizontal va 0°–180° vertikal, yaqin/uzoq kattalashtirish
+        mv.setAttribute('min-camera-orbit', 'auto 0deg 20%');
+        mv.setAttribute('max-camera-orbit', 'auto 180deg 300%');
         mv.setAttribute('orbit-sensitivity', '1.4');
         mv.setAttribute('zoom-sensitivity', '1.3');
         mv.setAttribute('touch-action', 'none');
-        mv.setAttribute('auto-rotate-delay', '1500');
+        mv.setAttribute('interaction-prompt', 'none');
+        mv.setAttribute('auto-rotate-delay', '300');
         mv.addEventListener('load', () => {
           // Gips rangi: ozgina kulrang oq, silliq emas — soya va qirralar yo'qolmasin
           const model = (mv as any).model;

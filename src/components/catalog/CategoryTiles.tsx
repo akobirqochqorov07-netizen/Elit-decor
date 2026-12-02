@@ -27,7 +27,7 @@ export default function CategoryTiles() {
       count: allKarnizlar?.length ?? 83,
       badge: null,
       href: '/katalog/karnizlar/',
-      img: '/images/karnizlar/katalog-1-katta/karniz-006-kok.jpg',
+      img: '/images/categories/karnizlar.webp',
     },
     {
       id: 'bortkarnizlar',

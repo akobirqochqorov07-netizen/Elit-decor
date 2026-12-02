@@ -153,7 +153,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
 > = {
   uz: {
     karnizlar: { kop: 'Karnizlar', birlik: 'Karniz' },
-    bortkarnizlar: { kop: 'Bortkarnizlar', birlik: 'Bortkarniz' },
+    bortkarnizlar: { kop: 'Bort_Karnizlar', birlik: 'Bort_Karniz' },
     'naqshli-karnizlar': { kop: 'Naqshli karnizlar', birlik: 'Naqshli karniz' },
     rozetkalar: { kop: 'Rozetkalar', birlik: 'Rozetka' },
     burchaklar: { kop: 'Burchaklar', birlik: 'Burchak' },
@@ -165,7 +165,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
   },
   ru: {
     karnizlar: { kop: 'Карнизы', birlik: 'Карниз' },
-    bortkarnizlar: { kop: 'Борткарнизы', birlik: 'Борткарниз' },
+    bortkarnizlar: { kop: 'Борт_Карнизы', birlik: 'Борт_Карниз' },
     'naqshli-karnizlar': { kop: 'Карнизы с рисунком', birlik: 'Карниз с рисунком' },
     rozetkalar: { kop: 'Розетки', birlik: 'Розетка' },
     burchaklar: { kop: 'Углы', birlik: 'Угол' },
@@ -177,7 +177,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
   },
   en: {
     karnizlar: { kop: 'Cornices', birlik: 'Cornice' },
-    bortkarnizlar: { kop: 'Cove cornices', birlik: 'Cove cornice' },
+    bortkarnizlar: { kop: 'Bort_Karniz', birlik: 'Bort_Karniz' },
     'naqshli-karnizlar': { kop: 'Ornamental cornices', birlik: 'Ornamental cornice' },
     rozetkalar: { kop: 'Ceiling roses', birlik: 'Ceiling rose' },
     burchaklar: { kop: 'Corners', birlik: 'Corner' },
@@ -451,7 +451,14 @@ export function getDownloadUrl(kod: string, ext: string): string | null {
 }
 
 export function getModel3dOrbit(kod: string): string | undefined {
-  return files[kod]?.orbit;
+  if (files[kod]?.orbit) return files[kod]?.orbit;
+  if (kod.startsWith('nkarniz-')) return '155deg 96deg auto';
+  return undefined;
+}
+
+export function getModel3dOrientation(kod: string): string | undefined {
+  if (kod.startsWith('bortkarniz-')) return '180deg 90deg 0deg';
+  return undefined;
 }
 
 export function getModel3dUrl(kod: string): string | null {
