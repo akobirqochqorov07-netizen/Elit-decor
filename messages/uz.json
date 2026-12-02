@@ -340,7 +340,7 @@
     "karniz_title": "Karnizlar",
     "karniz_desc": "{count} ta model · {groups} ta o'lcham guruhi",
     "karniz_btn": "Katalogni ko'rish",
-    "bortkarniz_title": "Bortkarnizlar",
+    "bortkarniz_title": "Bort_Karnizlar",
     "bortkarniz_desc": "{count} ta model · {groups} ta o'lcham guruhi",
     "bortkarniz_btn": "Katalogni ko'rish"
   },
@@ -653,7 +653,7 @@
     "breadcrumb_catalog": "Katalog",
     "title": "Interyer dekorlari katalogi",
     "karnizlar_title": "Karnizlar",
-    "bortkarnizlar_title": "Bortkarnizlar",
+    "bortkarnizlar_title": "Bort_Karnizlar",
     "moldinglar_title": "Moldinglar",
     "rozetkalar_title": "Rozetkalar",
     "frizlar_title": "Frizlar",

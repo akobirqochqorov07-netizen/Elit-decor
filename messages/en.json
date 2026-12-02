@@ -340,7 +340,7 @@
     "karniz_title": "Cornices",
     "karniz_desc": "{count} models · {groups} size groups",
     "karniz_btn": "Open catalog",
-    "bortkarniz_title": "Border Cornices",
+    "bortkarniz_title": "Bort_Karniz",
     "bortkarniz_desc": "{count} models · {groups} size groups",
     "bortkarniz_btn": "Open catalog"
   },
@@ -653,7 +653,7 @@
     "breadcrumb_catalog": "Catalog",
     "title": "Interior decor catalog",
     "karnizlar_title": "Cornices",
-    "bortkarnizlar_title": "Cove cornices",
+    "bortkarnizlar_title": "Bort_Karniz",
     "moldinglar_title": "Moldings",
     "rozetkalar_title": "Ceiling Roses",
     "frizlar_title": "Friezes",

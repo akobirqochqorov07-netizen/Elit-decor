@@ -340,7 +340,7 @@
     "karniz_title": "Карнизы",
     "karniz_desc": "{count} моделей · {groups} групп размеров",
     "karniz_btn": "Открыть каталог",
-    "bortkarniz_title": "Борткарнизы",
+    "bortkarniz_title": "Борт_Карнизы",
     "bortkarniz_desc": "{count} моделей · {groups} групп размеров",
     "bortkarniz_btn": "Открыть каталог"
   },
@@ -653,7 +653,7 @@
     "breadcrumb_catalog": "Каталог",
     "title": "Каталог интерьерного декора",
     "karnizlar_title": "Карнизы",
-    "bortkarnizlar_title": "Борткарнизы",
+    "bortkarnizlar_title": "Борт_Карнизы",
     "moldinglar_title": "Молдинги",
     "rozetkalar_title": "Розетки",
     "frizlar_title": "Фризы",
