@@ -998,5 +998,95 @@
     "unit": "p.m.",
     "material": "Gips G-16",
     "weightKg": 0.72
+  },
+  "nkarniz-023": {
+    "h": 233,
+    "w": 142,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-024": {
+    "h": 190,
+    "w": 240,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-025": {
+    "h": 158,
+    "w": 201,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-026": {
+    "h": 146,
+    "w": 124,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-027": {
+    "h": 140,
+    "w": 86,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-028": {
+    "h": 132,
+    "w": 156,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-029": {
+    "h": 120,
+    "w": 80,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-030": {
+    "h": 115,
+    "w": 110,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
+  },
+  "nkarniz-031": {
+    "h": 51,
+    "w": 31,
+    "eni": null,
+    "diam": null,
+    "minOrder": 15,
+    "unit": "p.m.",
+    "material": "Gips G-16",
+    "weightKg": null
   }
 }
