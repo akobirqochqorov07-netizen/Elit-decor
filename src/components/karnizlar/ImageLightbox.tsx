@@ -93,17 +93,29 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
     return { s, x: Math.min(mx, Math.max(-mx, x)), y: Math.min(my, Math.max(-my, y)) };
   };
 
+  const resetBakedSize = (el: HTMLImageElement) => {
+    el.style.width = '';
+    el.style.height = '';
+    el.style.maxWidth = '';
+    el.style.maxHeight = '';
+    delete el.dataset.bakedScale;
+  };
+
   const applyView = useCallback((v: View, animate = false) => {
     view.current = v;
     const el = imgRef.current;
     if (!el) return;
+    if (v.s <= 1.001 && el.dataset.bakedScale) {
+      resetBakedSize(el);
+    }
+    const baked = Number(el.dataset.bakedScale || '1');
     el.style.transition = animate ? 'transform 0.22s cubic-bezier(0.2, 0.7, 0.3, 1)' : 'none';
-    el.style.transform = `translate3d(${v.x}px, ${v.y}px, 0) scale(${v.s})`;
+    el.style.transform = `translate3d(${v.x}px, ${v.y}px, 0) scale(${v.s / baked})`;
     setZoomPct(Math.round(v.s * 100));
   }, []);
 
   const settleTimer = useRef<number | null>(null);
-  /** Harakat tugagach rasmni yumshoq ravishda ekran chegarasiga qaytaradi */
+  /** Harakat tugagach rasmni yumshoq ravishda ekran chegarasiga qaytaradi va 5K pikselda qayta rasterizatsiya qiladi */
   const settle = useCallback(
     (delay = 0) => {
       if (settleTimer.current) window.clearTimeout(settleTimer.current);
@@ -111,6 +123,29 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
         const v = view.current;
         const t = clampView(v.s, v.x, v.y, true);
         if (Math.abs(t.x - v.x) > 0.5 || Math.abs(t.y - v.y) > 0.5) applyView(t, true);
+        const el = imgRef.current;
+        if (!el || !base.current.w || !base.current.h) return;
+        const bake = () => {
+          const cur = view.current;
+          if (cur.s <= 1.001) {
+            resetBakedSize(el);
+            el.style.transition = 'none';
+            el.style.transform = 'translate3d(0px, 0px, 0) scale(1)';
+          } else {
+            el.style.transition = 'none';
+            el.style.width = `${base.current.w * cur.s}px`;
+            el.style.height = `${base.current.h * cur.s}px`;
+            el.style.maxWidth = 'none';
+            el.style.maxHeight = 'none';
+            el.dataset.bakedScale = String(cur.s);
+            el.style.transform = `translate3d(${cur.x}px, ${cur.y}px, 0) scale(1)`;
+          }
+        };
+        if (Math.abs(t.x - v.x) > 0.5 || Math.abs(t.y - v.y) > 0.5) {
+          window.setTimeout(bake, 230);
+        } else {
+          bake();
+        }
       }, delay);
     },
     // eslint-disable-next-line react-hooks/exhaustive-deps
@@ -120,6 +155,7 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
   const measure = useCallback(() => {
     const el = imgRef.current;
     if (!el) return;
+    if (el.dataset.bakedScale) resetBakedSize(el);
     base.current = { w: el.offsetWidth, h: el.offsetHeight };
   }, []);
 
@@ -573,7 +609,7 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
             measure();
             resetView(false);
           }}
-          className="max-w-[95vw] sm:max-w-[88vw] max-h-[75vh] sm:max-h-[82vh] object-contain pointer-events-none select-none"
+          className="shrink-0 max-w-[95vw] sm:max-w-[88vw] max-h-[75vh] sm:max-h-[82vh] object-contain pointer-events-none select-none"
           style={{
             transformOrigin: '50% 50%',
             filter: slide.imgFilter ?? (isWhite ? undefined : DEFAULT_3D_POP_SHADOW),
