@@ -1,334 +1,666 @@
 {
   "karniz-001": {
     "model": true,
-    "formats": ["dwg", "fbx", "obj", "stl", "3ds", "max"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-002": {
     "model": true,
-    "formats": ["obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-003": {
     "model": true,
-    "formats": ["obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-004": {
     "model": true,
-    "formats": ["obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-005": {
     "model": true,
-    "formats": ["obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-006": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-007": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-008": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-009": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-010": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-011": {
     "model": true,
-    "formats": ["obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-012": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-013": {
     "model": true,
-    "formats": ["3ds", "max", "dwg", "obj", "fbx", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-014": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-015": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-016": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-017": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-018": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-019": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-020": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-021": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-022": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-023": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-024": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-025": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-026": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-027": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-028": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-029": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-030": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-031": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-032": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-033": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-034": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-035": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-036": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-037": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-038": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-039": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-040": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-041": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-042": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-043": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-044": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-045": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-046": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-047": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-048": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-049": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-050": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-051": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-052": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-053": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-054": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-055": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-056": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-057": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-058": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-059": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-060": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-061": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-062": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-063": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-064": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-065": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-066": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-067": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-068": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-069": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-070": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-071": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-072": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-073": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-074": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-075": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-076": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-077": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-078": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-079": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-080": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-081": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-082": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   },
   "karniz-083": {
     "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
+    "formats": [
+      "3ds",
+      "max",
+      "obj"
+    ]
   }
 }
