@@ -1,106 +1,490 @@
 {
-  "bortkarniz-001": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-002": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-003": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-004": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-005": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-006": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-007": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-008": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-009": {
-    "model": true,
-    "formats": ["max", "obj"]
-  },
-  "bortkarniz-010": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-011": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-012": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-013": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-014": {
-    "model": true,
-    "formats": ["max", "obj", "stl"]
-  },
-  "bortkarniz-015": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-016": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-017": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-018": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-019": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-020": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-021": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-022": {
-    "model": true,
-    "formats": ["3ds", "max", "obj", "stl"]
-  },
-  "bortkarniz-023": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-024": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-025": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  },
-  "bortkarniz-026": {
-    "model": true,
-    "formats": ["3ds", "max", "obj"]
-  }
+ "bortkarniz-001": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-002": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-003": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-004": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-005": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-006": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-007": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-008": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-009": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-010": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-011": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-012": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-013": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-014": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-015": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-016": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-017": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-018": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-019": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-020": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-021": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-022": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-023": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-024": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-025": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-026": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-027": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-028": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-029": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-030": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-031": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-032": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-033": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-034": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-035": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-036": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-037": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-038": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-039": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-040": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-041": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-042": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-043": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-044": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-045": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-046": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-047": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-048": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-049": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-050": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-051": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-052": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-053": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-054": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-055": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-056": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-057": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-058": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-059": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-060": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ },
+ "bortkarniz-061": {
+  "model": true,
+  "formats": [
+   "3ds",
+   "max",
+   "obj"
+  ]
+ }
 }

@@ -576,7 +576,6 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
           className="max-w-[95vw] sm:max-w-[88vw] max-h-[75vh] sm:max-h-[82vh] object-contain pointer-events-none select-none"
           style={{
             transformOrigin: '50% 50%',
-            backfaceVisibility: 'hidden',
             filter: slide.imgFilter ?? (isWhite ? undefined : DEFAULT_3D_POP_SHADOW),
           }}
         />
@@ -616,7 +615,7 @@ export default function ImageLightbox({ slides, startIndex = 0, onClose }: Image
             const isThisWhite = s.src.includes('_oq') || s.src.includes('-oq');
             return (
               <button
-                key={s.src}
+                key={`${s.src}-${i}`}
                 type="button"
                 onClick={() => setIndex(i)}
                 className="w-24 h-16 sm:w-32 sm:h-20 p-1 rounded-sm overflow-hidden transition-all"

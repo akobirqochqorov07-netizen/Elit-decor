@@ -92,14 +92,14 @@ export default function ProfileSpecs({ kod }: { kod: string }) {
       <div className="grid md:grid-cols-2 gap-5 md:gap-8 items-center">
         {/* Chizma */}
         <div
-          className="rounded-xl flex items-center justify-center overflow-hidden p-4"
-          style={{ backgroundColor: DRAWING_BG }}
+          className={`rounded-xl flex items-center justify-center overflow-hidden ${kod.startsWith('bortkarniz-') ? 'p-0' : 'p-4'}`}
+          style={{ backgroundColor: kod.startsWith('bortkarniz-') ? '#f8f3e6' : DRAWING_BG }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={getProfilSrc(kod)}
             alt={`${t('tech_drawing')} ${kod}`}
-            className="block w-auto max-w-full h-auto max-h-[420px]"
+            className={`block h-auto max-h-[420px] ${kod.startsWith('bortkarniz-') ? 'w-full object-contain' : 'w-auto max-w-full'}`}
             loading="lazy"
           />
         </div>

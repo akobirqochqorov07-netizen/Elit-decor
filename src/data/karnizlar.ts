@@ -74,8 +74,8 @@ export const allKarnizlar: KarnizItem[] = raw.mahsulotlar.map((m) => {
     korsatiladigan_kod: toDisplayKod(m.kod),
     katalog_slug: m.papka,
     katalog_nomi: m.katalog,
-    rasm_kok: `/images/karnizlar/${m.kok_fon}?v=2k3`,
-    rasm_oq: `/images/karnizlar/${m.oq_fon}?v=2k3`,
+    rasm_kok: `/images/karnizlar/${m.kok_fon}?v=5k1`,
+    rasm_oq: `/images/karnizlar/${m.oq_fon}?v=5k1`,
     balandlik_nisbati: m.balandlik_nisbati,
     narx_pm,
     ombor_pm: null,
@@ -309,25 +309,19 @@ export function getItemHref(item: KarnizItem): string {
 export function getGallerySlides(item: KarnizItem): { thumb: string; full: string }[] {
   if (item.bolim === 'karnizlar') {
     return [
-      { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3` },
-      {
-        thumb: item.rasm_oq,
-        full:
-          item.kod === 'karniz-001'
-            ? '/images/karnizlar/_bej/karniz-001.webp?v=2k3'
-            : `/images/karnizlar/_cutout/${item.kod}.webp?v=2k3`,
-      },
+      { thumb: item.rasm_kok, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=5k1` },
+      { thumb: item.rasm_oq, full: `/images/karnizlar/_cutout/${item.kod}.webp?v=5k1` },
     ];
   }
   return [
-    { thumb: item.rasm_kok, full: `/images/${item.bolim}/_cutout/${item.kod}.webp` },
-    { thumb: item.rasm_oq, full: `/images/${item.bolim}/_cutout/${item.kod}.webp` },
+    { thumb: item.rasm_kok, full: `/images/${item.bolim}/_cutout/${item.kod}.webp?v=5k1` },
+    { thumb: item.rasm_oq, full: `/images/${item.bolim}/_cutout/${item.kod}.webp?v=5k1` },
   ];
 }
 
 /** Profil chizmasi rasmi */
 export function getProfilSrc(kod: string): string {
-  if (kod.startsWith('bortkarniz-')) return `/images/bortkarnizlar/_profil/${kod}.webp`;
+  if (kod.startsWith('bortkarniz-')) return `/images/bortkarnizlar/_profil/${kod}.webp?v=5k1`;
   if (kod.startsWith('karniz-')) return `/images/karnizlar/_profil/${kod}.webp?v=2k3`;
   if (kod.startsWith('nkarniz-')) return `/images/naqshli-karnizlar/_profil/${kod}.webp`;
   if (kod.startsWith('rozetka-')) return `/images/rozetkalar/_profil/${kod}.webp`;
@@ -465,5 +459,5 @@ export function getModel3dUrl(kod: string): string | null {
   const entry = files[kod];
   if (!entry?.model) return null;
   if (entry.modelUrl) return entry.modelUrl;
-  return `/products/${kod}/model.glb?v=2k3`;
+  return `/products/${kod}/model.glb?v=2k4`;
 }
