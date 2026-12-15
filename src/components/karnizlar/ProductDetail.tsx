@@ -15,6 +15,7 @@ import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import OrderRequestForm from '@/components/cart/OrderRequestForm';
 import { useCart } from '@/context/CartContext';
+import { useFavorites } from '@/context/FavoritesContext';
 import { useDrawer } from '@/context/DrawerContext';
 import { useTranslations, useLocale } from 'next-intl';
 import {
@@ -95,6 +96,8 @@ function KarnizGallery({
 }) {
   const [active, setActive] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const { isFavorite, toggleFavorite } = useFavorites();
+  const liked = kod ? isFavorite(kod) : false;
 
   // Shaffof 5K cutout
   const cutoutSrc = slides[0].full;
@@ -147,15 +150,26 @@ function KarnizGallery({
 
         {/* Tilla yurak */}
         <button
+          type="button"
+          onClick={() => kod && toggleFavorite(kod)}
           className={
             beige
-              ? 'absolute top-3 right-3 z-10 w-9 h-9 rounded-full flex items-center justify-center text-xl leading-none transition-all hover:scale-105'
-              : 'absolute top-3 right-3 z-10 text-2xl leading-none'
+              ? 'absolute top-3 right-3 z-10 w-9 h-9 rounded-full flex items-center justify-center text-xl leading-none transition-all hover:scale-110'
+              : 'absolute top-3 right-3 z-10 text-2xl leading-none transition-transform hover:scale-110'
           }
-          style={beige ? { ...BEIGE_BTN, color: '#b08a4f' } : { color: '#c9a46a' }}
+          style={
+            liked
+              ? beige
+                ? { ...BEIGE_BTN, color: '#e11d48' }
+                : { color: '#e11d48' }
+              : beige
+                ? { ...BEIGE_BTN, color: '#b08a4f' }
+                : { color: '#c9a46a' }
+          }
           aria-label="Sevimlilarga qo'shish"
+          aria-pressed={liked}
         >
-          ♡
+          {liked ? '♥' : '♡'}
         </button>
 
         {/* Chap strelka */}

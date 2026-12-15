@@ -8,6 +8,7 @@ import { Link } from '@/navigation';
 import Image from 'next/image';
 import { useTranslations, useLocale } from 'next-intl';
 import { useCart } from '@/context/CartContext';
+import { useFavorites } from '@/context/FavoritesContext';
 import { useDrawer } from '@/context/DrawerContext';
 import {
   KarnizItem,
@@ -31,11 +32,13 @@ export default function KarnizCard({ item }: KarnizCardProps) {
   const currencyName = locale === 'uz' ? "so'm" : locale === 'ru' ? 'сум' : 'UZS';
 
   const { addItem, items } = useCart();
+  const { isFavorite, toggleFavorite } = useFavorites();
   const { openDrawer } = useDrawer();
   const [toast, setToast] = useState(false);
 
   const href = getItemHref(item);
   const inCart = items.some((i) => i.sku === item.kod);
+  const liked = isFavorite(item.kod);
   const olchamText = formatOlcham(item.balandlik_mm, item.kenglik_mm, item);
 
   const handleAddToCart = (e: React.MouseEvent) => {
@@ -201,6 +204,37 @@ export default function KarnizCard({ item }: KarnizCardProps) {
             </span>
           </div>
         </Link>
+
+        {/* Favorite (Like) heart button — Top-Left */}
+        <button
+          type="button"
+          onClick={(e) => {
+            e.preventDefault();
+            e.stopPropagation();
+            toggleFavorite(item.kod);
+          }}
+          className="absolute z-20 w-7 h-7 rounded-full flex items-center justify-center transition-all duration-200 hover:scale-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#D4AF37]"
+          style={{
+            top: '8px',
+            left: '8px',
+            backgroundColor: 'rgba(12, 32, 45, 0.55)',
+          }}
+          aria-label={liked ? 'Sevimlilardan olib tashlash' : "Sevimlilarga qo'shish"}
+          aria-pressed={liked}
+        >
+          <svg
+            width="16"
+            height="16"
+            viewBox="0 0 24 24"
+            fill={liked ? '#e11d48' : 'none'}
+            stroke={liked ? '#e11d48' : '#c9a46a'}
+            strokeWidth="2"
+            strokeLinecap="round"
+            strokeLinejoin="round"
+          >
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+          </svg>
+        </button>
 
         {/* Quick Add to Cart button */}
         <button

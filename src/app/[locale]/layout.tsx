@@ -4,6 +4,7 @@ import { NextIntlClientProvider } from 'next-intl';
 import { getMessages } from 'next-intl/server';
 import { DrawerProvider } from '@/context/DrawerContext';
 import { CartProvider } from '@/context/CartContext';
+import { FavoritesProvider } from '@/context/FavoritesContext';
 import CartDrawer from '@/components/cart/CartDrawer';
 import brand from '@/lib/brand';
 
@@ -85,8 +86,10 @@ export default async function LocaleLayout({
       />
       <DrawerProvider>
         <CartProvider>
-          {children}
-          <CartDrawer />
+          <FavoritesProvider>
+            {children}
+            <CartDrawer />
+          </FavoritesProvider>
         </CartProvider>
       </DrawerProvider>
     </NextIntlClientProvider>

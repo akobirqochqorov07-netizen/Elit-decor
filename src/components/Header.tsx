@@ -6,6 +6,7 @@ import { useTranslations, useLocale } from 'next-intl';
 
 import { getMainNavigation, NavItem } from '@/data/navigation';
 import { useCart } from '@/context/CartContext';
+import { useFavorites } from '@/context/FavoritesContext';
 import { useDrawer } from '@/context/DrawerContext';
 import brand from '@/lib/brand';
 
@@ -50,6 +51,7 @@ export default function Header() {
   const [_loginDropdown, _setLoginDropdown] = useState(false);
   const [callbackModalOpen, setCallbackModalOpen] = useState(false);
   const { totalItems } = useCart();
+  const { totalFavorites } = useFavorites();
   const { openDrawer } = useDrawer();
   const searchRef = useRef<HTMLInputElement>(null);
 
@@ -234,6 +236,27 @@ export default function Header() {
                     <line x1="21" y1="21" x2="16.65" y2="16.65" />
                   </svg>
                 </button>
+
+                {/* Favorites (Like) icon link */}
+                <Link
+                  href="/favorites"
+                  className="relative flex items-center justify-center w-11 h-11 md:w-8 md:h-8 text-gray-700 hover:text-accent transition-colors"
+                  aria-label="Favorites"
+                >
+                  <svg
+                    width="19"
+                    height="19"
+                    viewBox="0 0 24 24"
+                    fill={totalFavorites > 0 ? '#e11d48' : 'none'}
+                    stroke={totalFavorites > 0 ? '#e11d48' : 'currentColor'}
+                    strokeWidth="1.8"
+                    strokeLinecap="round"
+                    strokeLinejoin="round"
+                  >
+                    <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+                  </svg>
+                  <CartBadge count={totalFavorites} />
+                </Link>
 
                 {/* Cart icon button */}
                 <button
