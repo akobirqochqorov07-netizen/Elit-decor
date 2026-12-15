@@ -325,6 +325,7 @@ function InfoPanel({
     { id: 'time', label: t('icon_time') },
   ];
 
+  const [activeTip, setActiveTip] = useState<string | null>(null);
   const numLocale = locale === 'uz' ? 'uz-UZ' : locale === 'ru' ? 'ru-RU' : 'en-US';
 
   return (
@@ -332,30 +333,55 @@ function InfoPanel({
       className="flex flex-col gap-4 h-full"
       style={{ backgroundColor: '#f5efe4', padding: '30px', minHeight: '307px' }}
     >
-      {/* 5 ta ikonka qatori */}
-      <div className="flex flex-wrap gap-3">
-        {icons.map((ic) => (
-          <div
-            key={ic.id}
-            className="flex flex-col items-center gap-1 min-w-[76px]"
-            title={ic.label}
-          >
+      {/* 5 ta ikonka bitta qatorda (hover/tap da tarif chiqadi) */}
+      <div className="flex items-center gap-2.5 flex-wrap sm:flex-nowrap">
+        {icons.map((ic, idx) => {
+          const isOpen = activeTip === ic.id;
+          const posClass =
+            idx === 0
+              ? 'left-0'
+              : idx === icons.length - 1
+                ? 'right-0'
+                : 'left-1/2 -translate-x-1/2';
+          return (
             <div
-              className="flex items-center justify-center"
-              style={{
-                width: '42px',
-                height: '42px',
-                border: '2px solid transparent',
-                borderRadius: '10px',
-                background:
-                  'linear-gradient(#fff, #fff) padding-box, var(--ed-green-grad) border-box',
-              }}
+              key={ic.id}
+              className="relative group"
+              onMouseEnter={() => setActiveTip(ic.id)}
+              onMouseLeave={() => setActiveTip((cur) => (cur === ic.id ? null : cur))}
             >
-              <FeatureIcon name={ic.id} size={26} />
+              {/* Tooltip (dikart uslubida yashil yorliq) */}
+              <div
+                role="tooltip"
+                className={`pointer-events-none absolute bottom-full mb-2 ${posClass} z-20 px-2.5 py-1 rounded text-xs font-medium text-white whitespace-nowrap shadow-md transition-all duration-150 ${
+                  isOpen
+                    ? 'opacity-100 translate-y-0'
+                    : 'opacity-0 translate-y-1 group-hover:opacity-100 group-hover:translate-y-0'
+                }`}
+                style={{ background: 'var(--ed-green-grad)' }}
+              >
+                {ic.label}
+              </div>
+
+              <button
+                type="button"
+                aria-label={ic.label}
+                onClick={() => setActiveTip((cur) => (cur === ic.id ? null : ic.id))}
+                className="flex items-center justify-center cursor-pointer transition-transform duration-150 hover:scale-105 focus:outline-none"
+                style={{
+                  width: '42px',
+                  height: '42px',
+                  border: '2px solid transparent',
+                  borderRadius: '10px',
+                  background:
+                    'linear-gradient(#fff, #fff) padding-box, var(--ed-green-grad) border-box',
+                }}
+              >
+                <FeatureIcon name={ic.id} size={26} />
+              </button>
             </div>
-            <span className="text-[10px] text-gray-500 text-center leading-tight">{ic.label}</span>
-          </div>
-        ))}
+          );
+        })}
       </div>
 
       {/* Xususiyatlar ro'yxati */}
