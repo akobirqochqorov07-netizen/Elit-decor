@@ -322,7 +322,7 @@ export function getGallerySlides(item: KarnizItem): { thumb: string; full: strin
 /** Profil chizmasi rasmi */
 export function getProfilSrc(kod: string): string {
   if (kod.startsWith('bortkarniz-')) return `/images/bortkarnizlar/_profil/${kod}.webp?v=5k1`;
-  if (kod.startsWith('karniz-')) return `/images/karnizlar/_profil/${kod}.webp?v=2k3`;
+  if (kod.startsWith('karniz-')) return `/images/karnizlar/_profil/${kod}.webp?v=5k1`;
   if (kod.startsWith('nkarniz-')) return `/images/naqshli-karnizlar/_profil/${kod}.webp`;
   if (kod.startsWith('rozetka-')) return `/images/rozetkalar/_profil/${kod}.webp`;
   if (kod.startsWith('burchak-')) return `/images/burchaklar/_profil/${kod}.webp`;
@@ -451,7 +451,7 @@ export function getModel3dOrbit(kod: string): string | undefined {
 }
 
 export function getModel3dOrientation(kod: string): string | undefined {
-  if (kod.startsWith('bortkarniz-')) return '180deg 90deg 0deg';
+  if (kod.startsWith('bortkarniz-') || kod.startsWith('karniz-')) return '0deg -90deg 0deg';
   return undefined;
 }
 
