@@ -115,6 +115,7 @@ export const ALL_BOLIMLAR: Bolim[] = [
   'porezkalar',
   'ramkalar',
   'kupollar',
+  'moldinglar',
 ];
 
 export function isValidBolim(val: string): val is Bolim {
@@ -162,6 +163,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
     porezkalar: { kop: 'Porezkalar', birlik: 'Porezka' },
     ramkalar: { kop: 'Dekorativ ramkalar', birlik: 'Dekorativ ramka' },
     kupollar: { kop: 'Kupollar', birlik: 'Kupol' },
+    moldinglar: { kop: 'Moldinglar', birlik: 'Molding' },
   },
   ru: {
     karnizlar: { kop: 'Карнизы', birlik: 'Карниз' },
@@ -174,6 +176,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
     porezkalar: { kop: 'Порезки', birlik: 'Порезка' },
     ramkalar: { kop: 'Декоративные рамки', birlik: 'Декоративная рамка' },
     kupollar: { kop: 'Купола', birlik: 'Купол' },
+    moldinglar: { kop: 'Молдинги', birlik: 'Молдинг' },
   },
   en: {
     karnizlar: { kop: 'Cornices', birlik: 'Cornice' },
@@ -186,6 +189,7 @@ export const BOLIM_NOMI_LOCALIZED: Record<
     porezkalar: { kop: 'Carved borders', birlik: 'Carved border' },
     ramkalar: { kop: 'Decorative frames', birlik: 'Decorative frame' },
     kupollar: { kop: 'Domes', birlik: 'Dome' },
+    moldinglar: { kop: 'Moldings', birlik: 'Molding' },
   },
 };
 
@@ -221,6 +225,9 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
     'pkatalog-2-ixcham': 'Ixcham porezkalar',
     'rmkatalog-1-asosiy': 'Dekorativ ramkalar',
     'kpkatalog-1-asosiy': 'Meʼmoriy kupollar',
+    'mkatalog-1-katta': 'Katta profil',
+    'mkatalog-2-orta': "O'rta profil",
+    'mkatalog-3-ixcham': 'Ixcham profil',
   },
   ru: {
     'katalog-1-katta': 'Большой профиль',
@@ -246,6 +253,9 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
     'pkatalog-2-ixcham': 'Компактные порезки',
     'rmkatalog-1-asosiy': 'Декоративные рамки',
     'kpkatalog-1-asosiy': 'Архитектурные купола',
+    'mkatalog-1-katta': 'Большой профиль',
+    'mkatalog-2-orta': 'Средний профиль',
+    'mkatalog-3-ixcham': 'Компактный профиль',
   },
   en: {
     'katalog-1-katta': 'Large profile',
@@ -271,6 +281,9 @@ export const KATALOG_NOMI_LOCALIZED: Record<string, Record<string, string>> = {
     'pkatalog-2-ixcham': 'Compact carved borders',
     'rmkatalog-1-asosiy': 'Decorative frames',
     'kpkatalog-1-asosiy': 'Architectural domes',
+    'mkatalog-1-katta': 'Large profile',
+    'mkatalog-2-orta': 'Medium profile',
+    'mkatalog-3-ixcham': 'Compact profile',
   },
 };
 
@@ -331,6 +344,7 @@ export function getProfilSrc(kod: string): string {
   if (kod.startsWith('porezka-')) return `/images/porezkalar/_profil/${kod}.webp`;
   if (kod.startsWith('ramka-')) return `/images/ramkalar/_profil/${kod}.webp`;
   if (kod.startsWith('kupol-')) return `/images/kupollar/_profil/${kod}.webp`;
+  if (kod.startsWith('molding-')) return `/images/moldinglar/_profil/${kod}.webp`;
   return `/images/karnizlar/_profil/${kod}.webp`;
 }
 
@@ -412,12 +426,15 @@ export function formatOlcham(
 function dkCode(kod: string): string | null {
   const bort = kod.match(/^bortkarniz-(\d+)/);
   if (bort) return `BK-${bort[1]}`;
+  const molding = kod.match(/^molding-(\d+)/);
+  if (molding) return `M-${molding[1]}`;
   const match = kod.match(/^karniz-(\d+)/);
   return match ? `DK-${match[1]}` : null;
 }
 
 // ─── 3D va yuklab olish fayllari ─────────────────────────────────────────────
 import fileManifest from './karniz-files.json';
+import moldingFileManifest from './molding-files.json';
 
 interface KarnizFiles {
   model: boolean;
@@ -430,6 +447,7 @@ const files: Record<string, KarnizFiles> = {
   ...(fileManifest as Record<string, KarnizFiles>),
   ...(bortFileManifest as Record<string, KarnizFiles>),
   ...(extraFileManifest as Record<string, KarnizFiles>),
+  ...(moldingFileManifest as Record<string, KarnizFiles>),
 };
 
 /** 3D/CAD fayl URL — fayl bo'lmasa null (UI tugmani ko'rsatmaydi) */
@@ -451,7 +469,8 @@ export function getModel3dOrbit(kod: string): string | undefined {
 }
 
 export function getModel3dOrientation(kod: string): string | undefined {
-  if (kod.startsWith('bortkarniz-') || kod.startsWith('karniz-')) return '0deg -90deg 0deg';
+  if (kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') || kod.startsWith('molding-'))
+    return '0deg -90deg 0deg';
   return undefined;
 }
 
