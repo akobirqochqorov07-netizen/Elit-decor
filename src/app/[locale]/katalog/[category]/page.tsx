@@ -18,13 +18,7 @@ interface CategoryConfig {
   descKey: ComingSoonDescKey;
 }
 
-const COMING_SOON_CATEGORIES: Record<string, CategoryConfig> = {
-  moldinglar: {
-    titleKey: 'moldinglar_title',
-    image: '/images/categories/moldinglar.jpg',
-    descKey: 'in_production_desc',
-  },
-};
+const COMING_SOON_CATEGORIES: Record<string, CategoryConfig> = {};
 
 export async function generateMetadata({
   params,

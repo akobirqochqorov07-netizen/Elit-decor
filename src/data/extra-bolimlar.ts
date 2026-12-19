@@ -14,6 +14,7 @@ import frizData from '../../public/images/frizlar/katalog.json';
 import porezkaData from '../../public/images/porezkalar/katalog.json';
 import ramkaData from '../../public/images/ramkalar/katalog.json';
 import kupolData from '../../public/images/kupollar/katalog.json';
+import moldingData from '../../public/images/moldinglar/katalog.json';
 
 interface RawExtraMahsulot {
   kod: string;
@@ -89,6 +90,7 @@ export const EXTRA_SECTIONS: Record<
   porezkalar: buildExtraSection('porezkalar', porezkaData as RawExtraJson),
   ramkalar: buildExtraSection('ramkalar', ramkaData as RawExtraJson),
   kupollar: buildExtraSection('kupollar', kupolData as RawExtraJson),
+  moldinglar: buildExtraSection('moldinglar', moldingData as RawExtraJson),
 };
 
 export const allNaqshliKarnizlar = EXTRA_SECTIONS['naqshli-karnizlar'].items;
@@ -99,3 +101,4 @@ export const allFrizlar = EXTRA_SECTIONS.frizlar.items;
 export const allPorezkalar = EXTRA_SECTIONS.porezkalar.items;
 export const allRamkalar = EXTRA_SECTIONS.ramkalar.items;
 export const allKupollar = EXTRA_SECTIONS.kupollar.items;
+export const allMoldinglar = EXTRA_SECTIONS.moldinglar.items;

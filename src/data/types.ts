@@ -13,7 +13,8 @@ export type Bolim =
   | 'frizlar'
   | 'porezkalar'
   | 'ramkalar'
-  | 'kupollar';
+  | 'kupollar'
+  | 'moldinglar';
 
 export interface KarnizItem {
   bolim: Bolim;
