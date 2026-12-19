@@ -670,5 +670,391 @@
     "check_3": "Custom casting for individual dimensions and projects",
     "check_4": "3ds Max, DWG, and OBJ architectural models provided",
     "ask_telegram": "Ask on Telegram"
+  },
+  "akobirPortfolio": {
+    "nav": {
+      "home": "Home",
+      "about": "About",
+      "experience": "Experience",
+      "services": "Services",
+      "projects": "Projects"
+    },
+    "hero": {
+      "line1": "EXPLORE MY",
+      "line2": "PORTFOLIO",
+      "roleLine1": "Business Analyst",
+      "roleLine2": "& Vibe Coder",
+      "tagline": "Crafting high-impact digital products that stand out from the crowd.",
+      "scrollDown": "Scroll down",
+      "contactMe": "Contact me"
+    },
+    "expandAbout": {
+      "topLeft": "TURNING VISIONARY IDEAS INTO FAST, DISTINCTIVE DIGITAL EXPERIENCES",
+      "topRight": "BASED IN TASHKENT • WORLDWIDE",
+      "discipline": "DISCIPLINE & CRAFT — BUSINESS ANALYSIS • VIBE CODING • NEXT.JS • FIGMA",
+      "bio": "I SPECIALIZE IN BRIDGING SHARP BUSINESS ANALYSIS WITH AI-ACCELERATED VIBE CODING — SHIPPING HIGH-CLARITY DIGITAL PRODUCTS WITH SPEED, PRECISION, AND MEASURABLE IMPACT.",
+      "getInTouch": "GET IN TOUCH",
+      "services": "SERVICES",
+      "scrollPrompt": "BACKGROUND & VISION · SCROLL TO EXPAND"
+    },
+    "aboutDetails": {
+      "heading": "About me",
+      "bio": "I'm Akobir Qo'chqorov, a 21-year-old Business Analyst & Vibe Coder at PDP University in Tashkent. I bridge deep business analysis with AI-accelerated vibe coding and modern frontend engineering to turn complex ideas into fast, high-impact digital products.",
+      "pillar1Tag": "01 · BUSINESS ANALYSIS",
+      "pillar1Title": "Clarity & Product Logic",
+      "pillar1Desc": "BPMN, UML, PRD, and sharp user-flow thinking — questioning why every feature exists before writing a single line of code.",
+      "pillar2Tag": "02 · VIBE CODING SYNERGY",
+      "pillar2Title": "AI-Accelerated Shipping",
+      "pillar2Desc": "Combining business analysis with rapid AI-driven vibe coding in Next.js & TypeScript to launch high-impact products fast."
+    },
+    "experience": {
+      "eyebrow": "CAREER TIMELINE · 2022 — PRESENT",
+      "title1": "WORK",
+      "title2": "EXPERIENCE",
+      "roleInspector": "ROLE INSPECTOR",
+      "tabs": {
+        "impact": "Impact",
+        "analysis": "Analysis",
+        "stack": "Stack"
+      },
+      "education": "EDUCATION",
+      "liquidLabel": "INTERACTIVE LIQUID SKILLS · MOVE CURSOR OR TILT PHONE",
+      "liquidGyro": "INTERACTIVE LIQUID SKILLS · GYRO ACTIVE",
+      "enableTilt": "Enable Tilt",
+      "eduTitle": "Education & Skills",
+      "eduSub": "PDP University · Liquid Lab"
+    },
+    "services": {
+      "eyebrow": "WHAT I BUILD · REAL SOLUTIONS",
+      "heading": "SERVICES",
+      "deliverables": "WEBSITE & PRODUCT TYPES",
+      "examplesLabel": "LIVE EXAMPLES",
+      "inquire": "INQUIRE"
+    },
+    "projects": {
+      "eyebrow": "FEATURED CASE STUDIES",
+      "heading": "PROJECTS",
+      "liveProject": "Live Project",
+      "archiveEyebrow": "ALL SHIPPED WORK & REPOSITORIES",
+      "archiveHeading": "COMPLETE ARCHIVE",
+      "openProject": "Open Project",
+      "all": "All"
+    },
+    "footer": {
+      "eyebrow": "AVAILABLE FOR SELECTIVE COLLABORATIONS",
+      "letsTalk": "LET'S TALK"
+    },
+    "modal": {
+      "eyebrow": "START A CONVERSATION",
+      "heading": "LET'S BUILD SOMETHING",
+      "namePlaceholder": "Your Name",
+      "emailPlaceholder": "Email Address",
+      "msgPlaceholder": "Tell me about your project...",
+      "send": "SEND MESSAGE",
+      "sentTitle": "Message Ready!",
+      "sentDesc": "For instant reply, reach Akobir directly on Telegram (@akoow_007) or akobirqochqorov@gmail.com."
+    },
+    "expData": {
+      "01": {
+        "period": "2025 — PRESENT",
+        "phase": "FINTECH SYSTEMS",
+        "role": "Frontend Developer & Business Analyst",
+        "summary": "Designing banking interfaces, modular frontend widgets, and translating complex transaction requirements into intuitive UI logic.",
+        "impact": [
+          {
+            "label": "Banking UI & Card Widgets",
+            "detail": "Built responsive card management flows, account summaries, and secure form patterns."
+          },
+          {
+            "label": "Transaction Experience",
+            "detail": "Streamlined multi-step transfer flows with clear validation and instant user feedback."
+          },
+          {
+            "label": "Cross-Device Consistency",
+            "detail": "Delivered pixel-accurate interfaces across desktop banking and mobile viewports."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "PRD → UI State Mapping",
+            "detail": "Translated complex fintech product requirements directly into deterministic UI states."
+          },
+          {
+            "label": "BPMN Flow Modeling",
+            "detail": "Mapped payment edge cases, failure states, and approval steps before implementation."
+          }
+        ],
+        "stack": [
+          {
+            "name": "Next.js & React",
+            "role": "App Router & Modular UI"
+          },
+          {
+            "name": "TypeScript",
+            "role": "Strict Financial Types"
+          },
+          {
+            "name": "Tailwind CSS",
+            "role": "Design System & Dark UI"
+          },
+          {
+            "name": "BPMN / PRD",
+            "role": "Business Logic Modeling"
+          }
+        ]
+      },
+      "02": {
+        "period": "2023 — 2024",
+        "phase": "ENERGY ANALYTICS",
+        "role": "Frontend Developer",
+        "summary": "Developed modular frontend architectures, managed real-time energy data dashboards, and optimized web application performance.",
+        "impact": [
+          {
+            "label": "Energy Data Dashboards",
+            "detail": "Developed real-time client dashboards for visualizing and monitoring energy metrics."
+          },
+          {
+            "label": "Modular Component System",
+            "detail": "Engineered reusable React & Next.js building blocks for faster feature delivery."
+          },
+          {
+            "label": "Performance Optimization",
+            "detail": "Reduced render bottlenecks and improved dark-mode responsiveness across devices."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "KPI & Metric Hierarchy",
+            "detail": "Structured dense energy telemetry into scannable, decision-ready dashboard views."
+          },
+          {
+            "label": "Client Workflow Alignment",
+            "detail": "Iterated directly on operator feedback to eliminate unnecessary reporting clicks."
+          }
+        ],
+        "stack": [
+          {
+            "name": "React & Next.js",
+            "role": "Dashboard Architecture"
+          },
+          {
+            "name": "TypeScript",
+            "role": "Data Visualization Types"
+          },
+          {
+            "name": "Tailwind CSS",
+            "role": "Responsive Dark Theme"
+          },
+          {
+            "name": "Data Analytics",
+            "role": "Telemetry & Charts"
+          }
+        ]
+      },
+      "03": {
+        "period": "2023",
+        "phase": "USER EMPATHY",
+        "role": "Customer Support Specialist",
+        "summary": "Interacted with hundreds of customers daily, resolving technical issues and mastering real-world user communication dynamics.",
+        "impact": [
+          {
+            "label": "High-Volume Problem Solving",
+            "detail": "Resolved technical & account issues for hundreds of telecom and fintech users daily."
+          },
+          {
+            "label": "Fast Escalation Loops",
+            "detail": "Reduced repeat tickets by writing clear, structured reproduction steps for engineers."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "User Pain-Point Discovery",
+            "detail": "Identified recurring onboarding & billing friction points directly from live users."
+          },
+          {
+            "label": "Empathy-Driven UX",
+            "detail": "Brought real-world customer communication clarity into every product I design today."
+          }
+        ],
+        "stack": [
+          {
+            "name": "CRM & Ticketing",
+            "role": "Issue Triage & SLAs"
+          },
+          {
+            "name": "User Research",
+            "role": "Live Friction Audits"
+          },
+          {
+            "name": "Communication",
+            "role": "Tech ↔ User Translation"
+          }
+        ]
+      },
+      "04": {
+        "period": "2022",
+        "phase": "INFRASTRUCTURE",
+        "role": "Network Support Technician",
+        "summary": "Diagnosed gateway and router configuration issues and supported users on broadband and network connection setups.",
+        "impact": [
+          {
+            "label": "Gateway & Router Diagnostics",
+            "detail": "Troubleshot broadband, DNS, and hardware router setups for residential & B2B clients."
+          },
+          {
+            "label": "Reliable Field Resolution",
+            "detail": "Guided users step-by-step through network stabilization and hardware configuration."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "Root-Cause Triage",
+            "detail": "Practiced systematic elimination—from physical line checks to protocol-level fixes."
+          }
+        ],
+        "stack": [
+          {
+            "name": "TCP/IP & DNS",
+            "role": "Network Diagnostics"
+          },
+          {
+            "name": "Router Config",
+            "role": "Gateway & NAT Setup"
+          },
+          {
+            "name": "Broadband",
+            "role": "Latency & Signal Triage"
+          }
+        ]
+      },
+      "05": {
+        "period": "2022 — 2023",
+        "phase": "CREATIVE AGENCY",
+        "role": "Mobilographer & Video Creator",
+        "summary": "Directed, shot, and edited commercial vertical reels, brand promos, and dynamic visual stories for agency clients.",
+        "impact": [
+          {
+            "label": "Commercial Reels & Production",
+            "detail": "Filmed and edited high-retention short-form video campaigns for local brands."
+          },
+          {
+            "label": "Dynamic Cuts & Color Grading",
+            "detail": "Crafted rhythmic pacing, lighting balance, and mobile-first visual hooks."
+          },
+          {
+            "label": "Client Brand Storytelling",
+            "detail": "Turned agency briefs into engaging visual narratives tailored for social feeds."
+          }
+        ],
+        "analysis": [],
+        "stack": []
+      }
+    },
+    "educationItems": [
+      {
+        "period": "2023 — Present",
+        "name": "PDP University",
+        "detail": "Software Engineering & Business Analytics (4th-year)"
+      },
+      {
+        "period": "2012 — 2023",
+        "name": "Specialized School №160",
+        "detail": "Physics & Mathematics Focus"
+      }
+    ],
+    "skillDetails": {
+      "HTML & CSS": "Semantic HTML5, CSS Grid/Flexbox, hardware-accelerated animations",
+      "Tailwind CSS": "Design tokens, responsive layouts, custom glass & dark-mode systems",
+      "JS & TypeScript": "Type-safe architectures, async state flows, clean functional patterns",
+      "Agile & Scrum": "Sprint planning, backlog prioritization, iterative product delivery",
+      "BPMN & UML": "Business process mapping, sequence diagrams, system logic flows",
+      "PRD Design": "Product requirements, user stories, acceptance criteria & scope metrics",
+      "Figma (UI/UX)": "Wireframing, interactive prototypes, component systems & handoff",
+      "Data Analysis & SQL": "Relational queries, KPI tracking, dashboard metrics & insights",
+      "React_NextJS": "App Router, Server Actions, SSR/static export, performance tuning"
+    },
+    "servicesList": [
+      {
+        "num": "01",
+        "name": "Vibe Coding & Frontend",
+        "description": "Fast, AI-accelerated Next.js & TypeScript web products built from scratch — from high-converting landing pages to full SaaS MVPs.",
+        "deliverables": [
+          "Landing & Promo Websites",
+          "SaaS & Startup MVPs",
+          "AI-Powered Platforms",
+          "Interactive 3D & E-Commerce Catalogs",
+          "Multi-language Corporate Sites (UZ/RU/EN)",
+          "HoReCa, Travel & Booking Portals"
+        ],
+        "examples": "Arlo AI · SkillSwap · Intask · Elit Dekor · OstimGlobal · Moxridin"
+      },
+      {
+        "num": "02",
+        "name": "Business Analysis & PRD",
+        "description": "Turning vague ideas into crystal-clear product specifications, process diagrams, and developer-ready backlogs before a single line of code is written.",
+        "deliverables": [
+          "Product Requirements Documents (PRD)",
+          "BPMN & UML Process Modeling",
+          "User Flows & Edge-Case Mapping",
+          "Sprint Backlog & User Stories",
+          "Competitor & KPI Audits",
+          "UX Friction Diagnostics"
+        ],
+        "examples": "PayFintech · Pully · SkillSwap · Greenbyte"
+      },
+      {
+        "num": "03",
+        "name": "Fintech & Analytics Dashboards",
+        "description": "High-clarity financial interfaces, P2P payment flows, card management widgets, and real-time B2B telemetry dashboards.",
+        "deliverables": [
+          "Banking & Card Management UI",
+          "P2P Payment & Transfer Flows",
+          "Real-Time Energy & KPI Dashboards",
+          "Admin & CRM Control Panels",
+          "Rating & Evaluation Systems",
+          "Secure Form & Validation Architecture"
+        ],
+        "examples": "PayFintech · Pully · Greenbyte · Bahola · Garant"
+      },
+      {
+        "num": "04",
+        "name": "UI/UX & Creative Motion",
+        "description": "Editorial design systems in Figma paired with 60fps GSAP, Framer Motion, View Transitions, and interactive Canvas physics.",
+        "deliverables": [
+          "Figma Wireframes & Interactive Prototypes",
+          "Custom Design Systems & Tokens",
+          "Dark / Light Adaptive Themes",
+          "GSAP & View Transitions Motion",
+          "Site Redesign & UI Audits",
+          "Responsive Mobile-First Engineering"
+        ],
+        "examples": "Portfolio V2 · VibeCoding · Tozago · TravelZone"
+      }
+    ],
+    "projectDescs": {
+      "Payfintech": "Modern banking interface with transaction flows, card management widgets, and secure, high-clarity financial form patterns.",
+      "Greenbyte": "Energy analytics platform featuring real-time data visualization, modular architecture, and a responsive dark-mode dashboard.",
+      "Pully": "Peer-to-peer payment platform unifying bank accounts and e-wallets into one fast, intuitive financial interface.",
+      "Arlo AI": "AI productivity assistant with conversational UI, prompt management, ElevenLabs voice integration, and real-time streaming.",
+      "Intask": "Task & productivity workspace with structured boards, smart reminders, and a focus-first, distraction-free layout.",
+      "Garant": "Customer loyalty & rewards platform web application.",
+      "SkillSwap": "Peer-to-peer student skill exchange with AI verification.",
+      "VibeCoding": "Interactive AI-driven vibe coding hub & rapid product studio.",
+      "Bahola": "Next.js rating & evaluation web application.",
+      "Elit Dekor": "Next.js 15 architectural gypsum catalog & 3D showroom.",
+      "OstimGlobal": "Multi-language corporate web platform.",
+      "Tozago": "Vite + React + TypeScript service & booking platform.",
+      "Oxen Travel": "Travel & tour experience digital platform.",
+      "TravelZone": "Destination discovery and tour booking website.",
+      "3BEY & Moxridin": "Restaurant & hospitality websites (3BEY & Moxridin).",
+      "SkillSwap_uz": "Peer-to-peer student skill exchange platform with university auth, AI GitHub portfolio verification, and real-time Socket.io chat."
+    },
+    "categories": {
+      "All": "All",
+      "Fintech": "Fintech",
+      "AI & Ed-Tech": "AI & Ed-Tech",
+      "Web & SaaS": "Web & SaaS",
+      "Services & Hospitality": "Services & Hospitality"
+    }
   }
 }

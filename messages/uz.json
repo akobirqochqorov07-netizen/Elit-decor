@@ -670,5 +670,391 @@
     "check_3": "Maxsus o‘lcham va loyihalar bo‘yicha individual quyish",
     "check_4": "3D Max, DWG va OBJ arxitektura chizmalari taqdim etiladi",
     "ask_telegram": "Telegram orqali so‘rash"
+  },
+  "akobirPortfolio": {
+    "nav": {
+      "home": "Bosh sahifa",
+      "about": "Men haqimda",
+      "experience": "Tajriba",
+      "services": "Xizmatlar",
+      "projects": "Loyihalar"
+    },
+    "hero": {
+      "line1": "MENING",
+      "line2": "PORTFOLIOM",
+      "roleLine1": "Biznes-tahlilchi",
+      "roleLine2": "& Vibe Coder",
+      "tagline": "Boshqalardan ajralib turadigan kuchli raqamli mahsulotlar yarataman.",
+      "scrollDown": "Pastga suring",
+      "contactMe": "Bog‘lanish"
+    },
+    "expandAbout": {
+      "topLeft": "VIZYONAL G‘OYALARNI TEZ VA AJOYIB RAQAMLI TAJRIBAGA AYLANTIRISH",
+      "topRight": "TOSHKENTDA JOYLASHGAN • DUNYO BO‘YLAB",
+      "discipline": "INTIZOM VA HUNAR — BIZNES TAHLIL • VIBE CODING • NEXT.JS • FIGMA",
+      "bio": "MEN CHUQUR BIZNES TAHLILNI AI ASOSIDAGI VIBE CODING BILAN BIRLASHTIRIB, ANIQLIK VA REAL NATIJAGA YO‘NALTIRILGAN RAQAMLI MAHSULOTLAR YARATAMAN.",
+      "getInTouch": "BOG‘LANISH",
+      "services": "XIZMATLAR",
+      "scrollPrompt": "KELIB CHIQISH VA QARASHLAR · KENGAYTIRISH UCHUN SURING"
+    },
+    "aboutDetails": {
+      "heading": "Men haqimda",
+      "bio": "Men Akobir Qo‘chqorov — Toshkentdagi PDP University’da tahsil olayotgan 21 yoshli Biznes-tahlilchi va Vibe Coder’man. Chuqur biznes tahlilni zamonaviy frontend va AI-tezlashtirilgan dasturlash bilan birlashtirib, real muammolarni hal qiluvchi mahsulotlar yarataman.",
+      "pillar1Tag": "01 · BIZNES TAHLIL",
+      "pillar1Title": "Aniqlik va Mahsulot Mantiqi",
+      "pillar1Desc": "BPMN, UML, PRD va foydalanuvchi oqimlari — kod yozishdan oldin har bir funksiyaning maqsadini aniq belgilash.",
+      "pillar2Tag": "02 · VIBE CODING SINERGIYASI",
+      "pillar2Title": "AI bilan Tezkor Natija",
+      "pillar2Desc": "Biznes tahlilni Next.js va TypeScript’da AI-tezlashtirilgan vibe coding bilan uyg‘unlashtirib, g‘oyalarni tez ishga tushirish."
+    },
+    "experience": {
+      "eyebrow": "KARYERA YO‘LI · 2022 — HOZIRGACHA",
+      "title1": "ISH",
+      "title2": "TAJRIBAM",
+      "roleInspector": "ROL TAFSILOTLARI",
+      "tabs": {
+        "impact": "Natija",
+        "analysis": "Tahlil",
+        "stack": "Texnologiya"
+      },
+      "education": "TA’LIM",
+      "liquidLabel": "INTERAKTIV SUYUQLIK KO‘NIKMALAR · KURSOR YOKI TELEFONNI QIYSHAYTIRING",
+      "liquidGyro": "INTERAKTIV SUYUQLIK KO‘NIKMALAR · GIROSKOP FAOL",
+      "enableTilt": "Qiyshaytirishni yoqish",
+      "eduTitle": "Ta’lim va Ko‘nikmalar",
+      "eduSub": "PDP University · Suyuqlik Lab"
+    },
+    "services": {
+      "eyebrow": "NIMALAR QURAMAN · REAL YECHIMLAR",
+      "heading": "XIZMATLAR",
+      "deliverables": "YASAB BERILADIGAN SAYT TURLARI",
+      "examplesLabel": "REAL MISOLLAR",
+      "inquire": "SO‘ROV YUBORISH"
+    },
+    "projects": {
+      "eyebrow": "TANLANGAN LOYIHALAR",
+      "heading": "LOYIHALAR",
+      "liveProject": "Jonli ko‘rish",
+      "archiveEyebrow": "BARCHA TOPSHIRILGAN ISHLAR VA REPOZITORIYLAR",
+      "archiveHeading": "TO‘LIQ ARXIV",
+      "openProject": "Loyihani ochish",
+      "all": "Barchasi"
+    },
+    "footer": {
+      "eyebrow": "TANLANGAN HAMKORLIKLAR UCHUN OCHIQMAN",
+      "letsTalk": "GAPLASHAMIZ"
+    },
+    "modal": {
+      "eyebrow": "SUHBATNI BOSHLASH",
+      "heading": "BIRGALIKDA YARATAYLIK",
+      "namePlaceholder": "Ismingiz",
+      "emailPlaceholder": "Email manzilingiz",
+      "msgPlaceholder": "Loyihangiz haqida yozing...",
+      "send": "XABAR YUBORISH",
+      "sentTitle": "Xabar tayyor!",
+      "sentDesc": "Tezkor javob uchun Telegram (@akoow_007) yoki akobirqochqorov@gmail.com orqali bog‘laning."
+    },
+    "expData": {
+      "01": {
+        "period": "2025 — HOZIRGACHA",
+        "phase": "FINTECH TIZIMLAR",
+        "role": "Frontend Dasturchi & Biznes-tahlilchi",
+        "summary": "Bank interfeyslari, modulli frontend vidjetlar yaratish va murakkab tranzaksiya talablarini qulay UI mantiqiga aylantirish.",
+        "impact": [
+          {
+            "label": "Bank UI va Karta Vidjetlari",
+            "detail": "Moslashuvchan karta boshqaruvi, hisob ma’lumotlari va xavfsiz forma oqimlari qurildi."
+          },
+          {
+            "label": "Tranzaksiya Tajribasi",
+            "detail": "Ko‘p bosqichli pul o‘tkazmalarini aniq validatsiya va tezkor javob bilan soddalashtirdim."
+          },
+          {
+            "label": "Qurilmalararo Aniqlik",
+            "detail": "Desktop bank va mobil ekranlarda bir xil pixel-aniq interfeyslar topshirildi."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "PRD → UI Holat Xaritasi",
+            "detail": "Murakkab fintech talablarini to‘g‘ridan-to‘g‘ri aniq UI holatlariga o‘girdim."
+          },
+          {
+            "label": "BPMN Oqim Modellash",
+            "detail": "Kod yozishdan oldin to‘lovdagi chekka holatlar va tasdiq bosqichlarini modellashtirdim."
+          }
+        ],
+        "stack": [
+          {
+            "name": "Next.js & React",
+            "role": "App Router va Modulli UI"
+          },
+          {
+            "name": "TypeScript",
+            "role": "Qat’iy Moliyaviy Tiplar"
+          },
+          {
+            "name": "Tailwind CSS",
+            "role": "Dizayn Tizimi & Dark UI"
+          },
+          {
+            "name": "BPMN / PRD",
+            "role": "Biznes Mantiq Modellash"
+          }
+        ]
+      },
+      "02": {
+        "period": "2023 — 2024",
+        "phase": "ENERGIYA TAHLILI",
+        "role": "Frontend Dasturchi",
+        "summary": "Modulli frontend arxitekturalarini ishlab chiqish, real vaqtli energiya ma’lumotlari boshqaruv panellarini qurish va tezlikni optimallashtirish.",
+        "impact": [
+          {
+            "label": "Energiya Boshqaruv Panellari",
+            "detail": "Energiya ko‘rsatkichlarini real vaqtda kuzatuvchi mijoz dashboardlari yaratildi."
+          },
+          {
+            "label": "Modulli Komponent Tizimi",
+            "detail": "Tezkor funksiyalar qo‘shish uchun qayta ishlatiladigan React/Next.js bloklari qurildi."
+          },
+          {
+            "label": "Tezlik Optimallashtirish",
+            "detail": "Render kechikishlari kamaytirildi va dark-mode moslashuvchanligi yaxshilandi."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "KPI va Metrika Ierarxiyasi",
+            "detail": "Murakkab energiya telemetriyasini qaror qabul qilishga tayyor ko‘rinishga keltirdim."
+          },
+          {
+            "label": "Mijoz Jarayonlariga Moslash",
+            "detail": "Operatorlar fikri asosida ortiqcha hisobot bosishlarini olib tashladim."
+          }
+        ],
+        "stack": [
+          {
+            "name": "React & Next.js",
+            "role": "Dashboard Arxitekturasi"
+          },
+          {
+            "name": "TypeScript",
+            "role": "Ma’lumot Vizualizatsiyasi"
+          },
+          {
+            "name": "Tailwind CSS",
+            "role": "Moslashuvchan Dark Tema"
+          },
+          {
+            "name": "Data Analytics",
+            "role": "Telemetriya va Grafiklar"
+          }
+        ]
+      },
+      "03": {
+        "period": "2023",
+        "phase": "FOYDALANUVCHI EMPATIYASI",
+        "role": "Mijozlarni Qo‘llab-quvvatlash Mutaxassisi",
+        "summary": "Har kuni yuzlab mijozlar bilan muloqot qilib, texnik muammolarni hal qilish va foydalanuvchi psixologiyasini chuqur o‘rganish.",
+        "impact": [
+          {
+            "label": "Katta Hajmli Muammolarni Yechish",
+            "detail": "Kuniga yuzlab telekom va fintech foydalanuvchilarining hisob hamda texnik muammolarini hal qildim."
+          },
+          {
+            "label": "Tezkor Eskalatsiya",
+            "detail": "Muhandislar uchun aniq qadam-baqadam xato tavsiflari yozib, takroriy murojaatlarni kamaytirdim."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "Foydalanuvchi Og‘riq Nuqtalari",
+            "detail": "Ro‘yxatdan o‘tish va to‘lovdagi takroriy qiyinchiliklarni jonli mijozlardan aniqladim."
+          },
+          {
+            "label": "Empatiyaga Asoslangan UX",
+            "detail": "Bugungi har bir mahsulot dizayniga real mijoz muloqoti aniqligini olib kirdim."
+          }
+        ],
+        "stack": [
+          {
+            "name": "CRM & Ticketing",
+            "role": "Murojaatlar va SLA"
+          },
+          {
+            "name": "User Research",
+            "role": "Jonli Muammo Auditi"
+          },
+          {
+            "name": "Kommunikatsiya",
+            "role": "Texnik ↔ Mijoz Tarjimoni"
+          }
+        ]
+      },
+      "04": {
+        "period": "2022",
+        "phase": "INFRATUZILMA",
+        "role": "Tarmoq Qo‘llab-quvvatlash Texnigi",
+        "summary": "Shlyuz va router sozlamalaridagi nosozliklarni aniqlash hamda foydalanuvchilarga keng polosali tarmoqni sozlashda yordam berish.",
+        "impact": [
+          {
+            "label": "Router va Shlyuz Diagnostikasi",
+            "detail": "Uy va B2B mijozlar uchun internet, DNS va router sozlamalaridagi xatolarni tuzatdim."
+          },
+          {
+            "label": "Ishonchli Yechimlar",
+            "detail": "Foydalanuvchilarga tarmoqni barqarorlashtirishda bosqichma-bosqich texnik yordam ko‘rsatdim."
+          }
+        ],
+        "analysis": [
+          {
+            "label": "Asl Sababni Topish",
+            "detail": "Fizik liniyadan tortib protokol darajasigacha tizimli tekshirish tajribasini orttirdim."
+          }
+        ],
+        "stack": [
+          {
+            "name": "TCP/IP & DNS",
+            "role": "Tarmoq Diagnostikasi"
+          },
+          {
+            "name": "Router Config",
+            "role": "Gateway va NAT Sozlash"
+          },
+          {
+            "name": "Broadband",
+            "role": "Kechikish va Signal Tahlili"
+          }
+        ]
+      },
+      "05": {
+        "period": "2022 — 2023",
+        "phase": "KREATIV AGENTLIK",
+        "role": "Mobilograf & Video Kreyator",
+        "summary": "Agentlik mijozlari uchun tijoriy vertikal reelslar, brend promolari va dinamik vizual hikoyalar suratga olish va montaj qilish.",
+        "impact": [
+          {
+            "label": "Tijoriy Reels & Syomka",
+            "detail": "Mahalliy brendlar uchun yuqori ko‘rishga ega qisqa metrajli video kampaniyalar tayyorlandi."
+          },
+          {
+            "label": "Dinamik Montaj & Rang",
+            "detail": "Ritmik kadr almashinuvi, yorug‘lik balansi va e’tiborni tortuvchi vizual huklar yaratildi."
+          },
+          {
+            "label": "Brend Vizual Hikoyasi",
+            "detail": "Agentlik briflari ijtimoiy tarmoqlar uchun ta’sirchan video kontentga aylantirildi."
+          }
+        ],
+        "analysis": [],
+        "stack": []
+      }
+    },
+    "educationItems": [
+      {
+        "period": "2023 — Hozirgacha",
+        "name": "PDP University",
+        "detail": "Dasturiy injiniring & Biznes-tahlil (4-kurs)"
+      },
+      {
+        "period": "2012 — 2023",
+        "name": "160-ixtisoslashtirilgan maktab",
+        "detail": "Fizika va matematika yo‘nalishi"
+      }
+    ],
+    "skillDetails": {
+      "HTML & CSS": "Semantik HTML5, CSS Grid/Flexbox, tezkor apparat animatsiyalari",
+      "Tailwind CSS": "Dizayn tokenlari, moslashuvchan gridlar, shisha va dark-mode tizimlar",
+      "JS & TypeScript": "Xavfsiz tiplangan arxitektura, asinxron oqimlar, toza funksional kod",
+      "Agile & Scrum": "Sprint rejalash, backlog ustuvorligi, bosqichma-bosqich yetkazib berish",
+      "BPMN & UML": "Biznes jarayonlari xaritasi, ketma-ketlik diagrammalari, tizim mantiqi",
+      "PRD Design": "Mahsulot talablari hujjati, user story’lar, qabul mezonlari va metrikalar",
+      "Figma (UI/UX)": "Wireframe, interaktiv prototiplar, komponent tizimlari va handoff",
+      "Data Analysis & SQL": "Relyatsion so‘rovlar, KPI kuzatuvi, dashboard metrikalari va tahlil",
+      "React_NextJS": "App Router, Server Actions, SSR/statik eksport, tezlik optimizatsiyasi"
+    },
+    "servicesList": [
+      {
+        "num": "01",
+        "name": "Vibe Coding & Frontend",
+        "description": "Next.js va TypeScript asosida g‘oyadan tayyor mahsulotgacha tezkor veb-yechimlar — konversiyali landinglardan tortib to‘liq SaaS MVP’largacha.",
+        "deliverables": [
+          "Landing Page & Promo saytlar",
+          "SaaS & Startap MVP ilovalar",
+          "AI-integratsiyali platformalar",
+          "Interaktiv 3D & E-Commerce kataloglar",
+          "Ko‘p tilli korporativ saytlar (UZ/RU/EN)",
+          "Restoran, Servis & Turizm portallari"
+        ],
+        "examples": "Arlo AI · SkillSwap · Intask · Elit Dekor · OstimGlobal · Moxridin"
+      },
+      {
+        "num": "02",
+        "name": "Biznes-Tahlil & PRD",
+        "description": "Kod yozishdan oldin g‘oyani aniq texnik hujjat, biznes jarayonlar xaritasi va dasturchilarga tayyor vazifalar tizimiga aylantirish.",
+        "deliverables": [
+          "Mahsulot talablari hujjati (PRD)",
+          "BPMN & UML jarayon sxemalari",
+          "User Flow va chekka holatlar xaritasi",
+          "Sprint Backlog & User Story’lar",
+          "Raqobatchilar va KPI tahlili",
+          "Mavjud sayt UX auditi"
+        ],
+        "examples": "PayFintech · Pully · SkillSwap · Greenbyte"
+      },
+      {
+        "num": "03",
+        "name": "Fintech & Analitika Dashboardlar",
+        "description": "To‘lov tizimlari, bank karta vidjetlari, P2P o‘tkazma oqimlari hamda real vaqtli biznes/energiya boshqaruv panellari.",
+        "deliverables": [
+          "Bank va karta boshqaruvi UI",
+          "P2P to‘lov va o‘tkazma oqimlari",
+          "Real-vaqt energiya va KPI panellari",
+          "Admin & CRM boshqaruv tizimlari",
+          "Reyting va baholash platformalari",
+          "Xavfsiz forma va validatsiya mantiqi"
+        ],
+        "examples": "PayFintech · Pully · Greenbyte · Bahola · Garant"
+      },
+      {
+        "num": "04",
+        "name": "UI/UX & Kreativ Motion",
+        "description": "Figma’da editorial dizayn tizimlari hamda 60fps GSAP, Framer Motion, View Transitions va interaktiv Canvas fizikasi.",
+        "deliverables": [
+          "Figma Wireframe & Interaktiv Prototip",
+          "Individual Dizayn Tizimi & Tokenlar",
+          "Dark / Light moslashuvchan mavzular",
+          "GSAP & View Transitions animatsiyalar",
+          "Eski saytlarni zamonaviy redizayn qilish",
+          "Mobilga 100% moslashuvchan interfeys"
+        ],
+        "examples": "Portfolio V2 · VibeCoding · Tozago · TravelZone"
+      }
+    ],
+    "projectDescs": {
+      "Payfintech": "Tranzaksiya oqimlari, karta boshqaruv vidjetlari va xavfsiz moliyaviy formalarga ega zamonaviy bank interfeysi.",
+      "Greenbyte": "Real vaqtli ma’lumotlar vizualizatsiyasi, modulli arxitektura va moslashuvchan dark-mode paneliga ega energiya tahlil platformasi.",
+      "Pully": "Bank hisoblari va elektron hamyonlarni bitta qulay moliyaviy interfeysga birlashtiruvchi P2P to‘lov platformasi.",
+      "Arlo AI": "Muloqot interfeysi, prompt boshqaruvi, ElevenLabs ovoz integratsiyasi va real vaqtli oqimga ega AI yordamchi.",
+      "Intask": "Tartibli doskalar, aqlli eslatmalar va diqqatni jamlovchi toza tuzilishga ega vazifalar boshqaruv maydoni.",
+      "Garant": "Mijozlar sodiqligi va mukofotlar tizimi veb-ilovasi.",
+      "SkillSwap": "AI tekshiruvli talabalar ko‘nikma almashish platformasi.",
+      "VibeCoding": "AI asosidagi interaktiv vibe coding markazi va tezkor studiya.",
+      "Bahola": "Next.js asosidagi baholash va reyting veb-ilovasi.",
+      "Elit Dekor": "Next.js 15 da ganch mahsulotlari katalogi va 3D ko‘rgazma zali.",
+      "OstimGlobal": "Ko‘p tilli korporativ veb-platforma.",
+      "Tozago": "Vite + React + TypeScript xizmatlar va bron qilish platformasi.",
+      "Oxen Travel": "Sayohat va turizm tajribasi raqamli platformasi.",
+      "TravelZone": "Sayohat yo‘nalishlari va turlarni bron qilish sayti.",
+      "3BEY & Moxridin": "Restoran va mehmondo‘stlik veb-saytlari (3BEY & Moxridin).",
+      "SkillSwap_uz": "Universitet autentifikatsiyasi, AI GitHub tekshiruvi va real vaqtli Socket.io chatiga ega talabalar ko‘nikma almashish platformasi."
+    },
+    "categories": {
+      "All": "Barchasi",
+      "Fintech": "Fintech",
+      "AI & Ed-Tech": "AI & Ta’lim",
+      "Web & SaaS": "Veb & SaaS",
+      "Services & Hospitality": "Xizmatlar & Turizm"
+    }
   }
 }

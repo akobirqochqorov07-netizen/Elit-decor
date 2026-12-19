@@ -14,6 +14,7 @@ import {
   allPorezkalar,
   allRamkalar,
   allKupollar,
+  allMoldinglar,
 } from '@/data/extra-bolimlar';
 
 export default function CategoryTiles() {
@@ -44,6 +45,14 @@ export default function CategoryTiles() {
       badge: null,
       href: '/katalog/naqshli-karnizlar/',
       img: '/images/naqshli-karnizlar/nkarniz-001-kok.jpg',
+    },
+    {
+      id: 'moldinglar',
+      title: t('moldinglar_title'),
+      count: allMoldinglar?.length ?? 94,
+      badge: null,
+      href: '/katalog/moldinglar/',
+      img: '/images/moldinglar/molding-001-kok.jpg',
     },
     {
       id: 'rozetkalar',
