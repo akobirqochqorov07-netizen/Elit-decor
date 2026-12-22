@@ -131,7 +131,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 100000
+      "narx_pm": 80000
     },
     {
       "kod": "molding-002",
@@ -147,7 +147,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 100000
+      "narx_pm": 80000
     },
     {
       "kod": "molding-003",
@@ -163,7 +163,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 80000
+      "narx_pm": 64000
     },
     {
       "kod": "molding-004",
@@ -179,7 +179,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 50000
+      "narx_pm": 40000
     },
     {
       "kod": "molding-005",
@@ -195,7 +195,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 37500
+      "narx_pm": 30000
     },
     {
       "kod": "molding-006",
@@ -211,7 +211,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 37000
+      "narx_pm": 29500
     },
     {
       "kod": "molding-007",
@@ -227,7 +227,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 36500
+      "narx_pm": 29000
     },
     {
       "kod": "molding-008",
@@ -243,7 +243,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 30000
+      "narx_pm": 24000
     },
     {
       "kod": "molding-009",
@@ -259,7 +259,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 30000
+      "narx_pm": 24000
     },
     {
       "kod": "molding-010",
@@ -275,7 +275,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 30000
+      "narx_pm": 24000
     },
     {
       "kod": "molding-011",
@@ -291,7 +291,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 30000
+      "narx_pm": 24000
     },
     {
       "kod": "molding-012",
@@ -307,7 +307,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 30000
+      "narx_pm": 24000
     },
     {
       "kod": "molding-013",
@@ -323,7 +323,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 27500
+      "narx_pm": 22000
     },
     {
       "kod": "molding-014",
@@ -339,7 +339,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 27500
+      "narx_pm": 22000
     },
     {
       "kod": "molding-015",
@@ -355,7 +355,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 25000
+      "narx_pm": 20000
     },
     {
       "kod": "molding-016",
@@ -371,7 +371,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 25000
+      "narx_pm": 20000
     },
     {
       "kod": "molding-017",
@@ -387,7 +387,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 21500
+      "narx_pm": 17000
     },
     {
       "kod": "molding-018",
@@ -403,7 +403,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 20000
+      "narx_pm": 16000
     },
     {
       "kod": "molding-019",
@@ -419,7 +419,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 18000
+      "narx_pm": 14000
     },
     {
       "kod": "molding-020",
@@ -435,7 +435,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17500
+      "narx_pm": 14000
     },
     {
       "kod": "molding-021",
@@ -451,7 +451,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17500
+      "narx_pm": 14000
     },
     {
       "kod": "molding-022",
@@ -467,7 +467,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17500
+      "narx_pm": 14000
     },
     {
       "kod": "molding-023",
@@ -483,7 +483,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17500
+      "narx_pm": 14000
     },
     {
       "kod": "molding-024",
@@ -499,7 +499,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17000
+      "narx_pm": 13500
     },
     {
       "kod": "molding-025",
@@ -515,7 +515,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 17000
+      "narx_pm": 13500
     },
     {
       "kod": "molding-026",
@@ -531,7 +531,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 16500
+      "narx_pm": 13000
     },
     {
       "kod": "molding-027",
@@ -547,7 +547,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15500
+      "narx_pm": 12000
     },
     {
       "kod": "molding-028",
@@ -563,7 +563,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-029",
@@ -579,7 +579,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-030",
@@ -595,7 +595,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-031",
@@ -611,7 +611,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-032",
@@ -627,7 +627,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-033",
@@ -643,7 +643,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 15000
+      "narx_pm": 12000
     },
     {
       "kod": "molding-034",
@@ -659,7 +659,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14500
+      "narx_pm": 11500
     },
     {
       "kod": "molding-035",
@@ -675,7 +675,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14500
+      "narx_pm": 11500
     },
     {
       "kod": "molding-036",
@@ -691,7 +691,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14500
+      "narx_pm": 11500
     },
     {
       "kod": "molding-037",
@@ -707,7 +707,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14500
+      "narx_pm": 11500
     },
     {
       "kod": "molding-038",
@@ -723,7 +723,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14000
+      "narx_pm": 11000
     },
     {
       "kod": "molding-039",
@@ -739,7 +739,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14000
+      "narx_pm": 11000
     },
     {
       "kod": "molding-040",
@@ -755,7 +755,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14000
+      "narx_pm": 11000
     },
     {
       "kod": "molding-041",
@@ -771,7 +771,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14000
+      "narx_pm": 11000
     },
     {
       "kod": "molding-042",
@@ -787,7 +787,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 14000
+      "narx_pm": 11000
     },
     {
       "kod": "molding-043",
@@ -803,7 +803,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 13500
+      "narx_pm": 11000
     },
     {
       "kod": "molding-044",
@@ -819,7 +819,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 13000
+      "narx_pm": 10500
     },
     {
       "kod": "molding-045",
@@ -835,7 +835,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 13000
+      "narx_pm": 10000
     },
     {
       "kod": "molding-046",
@@ -851,7 +851,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 13000
+      "narx_pm": 10000
     },
     {
       "kod": "molding-047",
@@ -867,7 +867,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-048",
@@ -883,7 +883,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-049",
@@ -899,7 +899,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-050",
@@ -915,7 +915,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-051",
@@ -931,7 +931,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-052",
@@ -947,7 +947,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-053",
@@ -963,7 +963,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-054",
@@ -979,7 +979,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-055",
@@ -995,7 +995,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-056",
@@ -1011,7 +1011,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12500
+      "narx_pm": 10000
     },
     {
       "kod": "molding-057",
@@ -1027,7 +1027,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12000
+      "narx_pm": 9500
     },
     {
       "kod": "molding-058",
@@ -1043,7 +1043,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 12000
+      "narx_pm": 9500
     },
     {
       "kod": "molding-059",
@@ -1059,7 +1059,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 11500
+      "narx_pm": 9000
     },
     {
       "kod": "molding-060",
@@ -1075,7 +1075,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 11000
+      "narx_pm": 8500
     },
     {
       "kod": "molding-061",
@@ -1091,7 +1091,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 10500
+      "narx_pm": 8500
     },
     {
       "kod": "molding-062",
@@ -1107,7 +1107,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 10000
+      "narx_pm": 8000
     },
     {
       "kod": "molding-063",
@@ -1123,7 +1123,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 10000
+      "narx_pm": 8000
     },
     {
       "kod": "molding-064",
@@ -1139,7 +1139,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 10000
+      "narx_pm": 8000
     },
     {
       "kod": "molding-065",
@@ -1155,7 +1155,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9500
+      "narx_pm": 7500
     },
     {
       "kod": "molding-066",
@@ -1171,7 +1171,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9500
+      "narx_pm": 7500
     },
     {
       "kod": "molding-067",
@@ -1187,7 +1187,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9500
+      "narx_pm": 7500
     },
     {
       "kod": "molding-068",
@@ -1203,7 +1203,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9000
+      "narx_pm": 7000
     },
     {
       "kod": "molding-069",
@@ -1219,7 +1219,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9000
+      "narx_pm": 7000
     },
     {
       "kod": "molding-070",
@@ -1235,7 +1235,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 9000
+      "narx_pm": 7000
     },
     {
       "kod": "molding-071",
@@ -1251,7 +1251,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8500
+      "narx_pm": 6500
     },
     {
       "kod": "molding-072",
@@ -1267,7 +1267,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8500
+      "narx_pm": 6500
     },
     {
       "kod": "molding-073",
@@ -1283,7 +1283,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8500
+      "narx_pm": 6500
     },
     {
       "kod": "molding-074",
@@ -1299,7 +1299,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6500
     },
     {
       "kod": "molding-075",
@@ -1315,7 +1315,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6000
     },
     {
       "kod": "molding-076",
@@ -1331,7 +1331,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6000
     },
     {
       "kod": "molding-077",
@@ -1347,7 +1347,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6000
     },
     {
       "kod": "molding-078",
@@ -1363,7 +1363,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6000
     },
     {
       "kod": "molding-079",
@@ -1379,7 +1379,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 8000
+      "narx_pm": 6000
     },
     {
       "kod": "molding-080",
@@ -1395,7 +1395,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-081",
@@ -1411,7 +1411,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-082",
@@ -1427,7 +1427,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-083",
@@ -1443,7 +1443,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-084",
@@ -1459,7 +1459,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-085",
@@ -1475,7 +1475,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-086",
@@ -1491,7 +1491,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-087",
@@ -1507,7 +1507,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-088",
@@ -1523,7 +1523,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-089",
@@ -1539,7 +1539,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7500
+      "narx_pm": 6000
     },
     {
       "kod": "molding-090",
@@ -1555,7 +1555,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 7000
+      "narx_pm": 5500
     },
     {
       "kod": "molding-091",
@@ -1571,7 +1571,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 6500
+      "narx_pm": 5000
     },
     {
       "kod": "molding-092",
@@ -1587,7 +1587,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 6500
+      "narx_pm": 5000
     },
     {
       "kod": "molding-093",
@@ -1603,7 +1603,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 6500
+      "narx_pm": 5000
     },
     {
       "kod": "molding-094",
@@ -1619,7 +1619,7 @@
       "uzunlik_m": 2,
       "ogirlik_kg": null,
       "material": "Gips G-16",
-      "narx_pm": 5500
+      "narx_pm": 4000
     }
   ]
 }
