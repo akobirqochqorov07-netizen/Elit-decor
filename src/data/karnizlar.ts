@@ -344,7 +344,7 @@ export function getProfilSrc(kod: string): string {
   if (kod.startsWith('porezka-')) return `/images/porezkalar/_profil/${kod}.webp`;
   if (kod.startsWith('ramka-')) return `/images/ramkalar/_profil/${kod}.webp`;
   if (kod.startsWith('kupol-')) return `/images/kupollar/_profil/${kod}.webp`;
-  if (kod.startsWith('molding-')) return `/images/moldinglar/_profil/${kod}.webp`;
+  if (kod.startsWith('molding-')) return `/images/moldinglar/_profil/${kod}.webp?v=2`;
   return `/images/karnizlar/_profil/${kod}.webp`;
 }
 

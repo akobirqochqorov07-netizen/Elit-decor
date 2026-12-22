@@ -167,7 +167,7 @@ for (const folder of folders) {
 
   const group = GROUPS.find((g) => g.test(h)) || GROUPS[1];
   const maxDim = Math.max(h, w);
-  const narx_pm = Math.round(((maxDim / 10) * 2500) / 500) * 500;
+  const narx_pm = Math.round(((maxDim / 10) * 2000) / 500) * 500;
 
   mahsulotlar.push({
     kod,

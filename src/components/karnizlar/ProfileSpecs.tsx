@@ -5,6 +5,7 @@ import { useTranslations, useLocale } from 'next-intl';
 import profiles from '@/data/karniz-profil.json';
 import bortProfiles from '@/data/bortkarniz-profil.json';
 import extraProfiles from '@/data/extra-profil.json';
+import moldingProfiles from '@/data/molding-profil.json';
 import { getProfilSrc, getKarnizByKod, getUnitLabel } from '@/data/karnizlar';
 import { MATERIAL_NAME, MIN_ORDER_PM } from '@/data/karniz-config';
 
@@ -21,7 +22,7 @@ interface Profile {
 
 const NAVY = '#152f40';
 const DRAWING_BG = '#fef6ee'; // dizayner chizmalarining fon rangi
-const data = { ...profiles, ...bortProfiles, ...extraProfiles } as unknown as Record<
+const data = { ...profiles, ...bortProfiles, ...extraProfiles, ...moldingProfiles } as unknown as Record<
   string,
   Profile
 >;
@@ -92,17 +93,17 @@ export default function ProfileSpecs({ kod }: { kod: string }) {
       <div className="grid md:grid-cols-2 gap-5 md:gap-8 items-center">
         {/* Chizma */}
         <div
-          className={`rounded-xl flex items-center justify-center overflow-hidden ${kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') ? 'p-0' : 'p-4'}`}
+          className={`rounded-xl flex items-center justify-center overflow-hidden ${kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') || kod.startsWith('molding-') ? 'p-0' : 'p-4'}`}
           style={{
             backgroundColor:
-              kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') ? '#f8f3e6' : DRAWING_BG,
+              kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') || kod.startsWith('molding-') ? '#f8f3e6' : DRAWING_BG,
           }}
         >
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
             src={getProfilSrc(kod)}
             alt={`${t('tech_drawing')} ${kod}`}
-            className={`block h-auto max-h-[420px] ${kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') ? 'w-full object-contain' : 'w-auto max-w-full'}`}
+            className={`block h-auto max-h-[420px] ${kod.startsWith('bortkarniz-') || kod.startsWith('karniz-') || kod.startsWith('molding-') ? 'w-full object-contain' : 'w-auto max-w-full'}`}
             loading="lazy"
           />
         </div>
